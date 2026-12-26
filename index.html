@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f172a">
+<title>Tremplin</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230f172a'/%3E%3Cpath d='M8 22h9l7-12' stroke='%23fbbf24' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#0f172a;--mut:#64748b;--soft:#f1f5f9;--rule:#e2e8f0;--ok:#10b981;--ok2:#059669;--okbg:#ecfdf5;--warm:#fff7e6;--amber:#f59e0b;--amberbg:#fef3c7;--violet:#6366f1;--violetbg:#eef2ff;--rose:#e11d48;--rosebg:#fff1f2;--sh:0 1px 2px rgba(15,23,42,.04),0 6px 24px rgba(15,23,42,.06)}
+:root[data-theme=dark]{--bg:#0b1120;--card:#131c2e;--ink:#e8edf5;--mut:#94a3b8;--soft:#1b2537;--rule:#24324a;--okbg:#0f2f27;--warm:#2a2214;--amberbg:#3a2c0d;--violetbg:#1e2348;--rosebg:#3a1520;--sh:0 1px 2px rgba(0,0,0,.3),0 8px 28px rgba(0,0,0,.35)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+a{color:inherit}
+.wrap{max-width:1100px;margin:auto;padding:0 max(3.5vw,14px) 60px}
+:focus-visible{outline:3px solid var(--violet);outline-offset:2px;border-radius:8px}
+/* barre du haut */
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.top .in{max-width:1100px;margin:auto;padding:12px max(3.5vw,14px);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:44px;height:44px;border-radius:12px;background:#0f172a;display:grid;place-items:center;flex:none}
+.brand b{font-size:19px;font-weight:800;letter-spacing:-.01em}
+.brand small{display:block;color:var(--mut);font-size:13px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;border-radius:999px;padding:3px 10px;margin-left:8px;vertical-align:2px}
+.pill.on{background:var(--okbg);color:var(--ok2)}.pill.on::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.pill.late{background:var(--amberbg);color:#b45309}.pill.late::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--amber)}
+.tools{display:flex;gap:8px;align-items:center}
+select.day{min-height:44px;border:1px solid var(--rule);background:var(--soft);border-radius:12px;padding:0 14px;font-weight:600}
+.ico{width:44px;height:44px;border-radius:12px;border:1px solid var(--rule);background:var(--card);display:grid;place-items:center;cursor:pointer}
+.ico.dark{background:#0f172a;border-color:#0f172a;color:#fff}
+/* accueil */
+.hero{margin-top:22px;border-radius:24px;padding:clamp(20px,3.5vw,38px);background:radial-gradient(120% 140% at 100% 0%,var(--warm) 0%,transparent 55%),radial-gradient(90% 120% at 70% 100%,var(--okbg) 0%,transparent 60%),var(--card);border:1px solid var(--rule);box-shadow:var(--sh)}
+.chip{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:700;color:#92400e;background:var(--amberbg);border:1px solid #fcd34d55;border-radius:999px;padding:5px 14px}
+:root[data-theme=dark] .chip{color:#fcd34d}
+h1{font-size:clamp(28px,4.6vw,46px);line-height:1.08;letter-spacing:-.02em;margin:14px 0 8px;text-wrap:balance;font-weight:800}
+.lead{color:var(--mut);font-size:clamp(16px,1.9vw,19px);margin:0 0 18px;max-width:46em}
+.lead b{color:var(--ink)}
+.goal{border:1px solid var(--rule);border-radius:18px;padding:16px 20px;background:color-mix(in srgb,var(--card) 80%,transparent)}
+.goal .h{display:flex;justify-content:space-between;gap:10px;align-items:center;font-weight:700;color:var(--mut);font-size:15px}
+.goal .n{background:var(--okbg);color:var(--ok2);border-radius:999px;padding:3px 12px;font-size:14px}
+.bar{height:10px;border-radius:99px;background:var(--soft);margin:12px 0 8px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#fbbf24,#10b981);transition:width .6s}
+.goal p{margin:0;font-size:14px;color:var(--mut)}
+/* tuiles */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 8px}
+.tile{text-align:left;border:1px solid var(--rule);background:var(--card);border-radius:18px;padding:16px 18px;cursor:pointer;box-shadow:var(--sh);transition:transform .15s,border-color .15s}
+.tile:hover{transform:translateY(-2px)}
+.tile[aria-selected=true]{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink) inset,var(--sh)}
+.tile .r{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.tile .em{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-size:19px}
+.tile .c{font-weight:800;font-size:14px;background:var(--soft);border-radius:999px;padding:2px 11px}
+.tile b{display:block;font-size:17px}
+.tile small{color:var(--mut);font-size:13px}
+/* liste */
+.panel{margin-top:18px;background:var(--card);border:1px solid var(--rule);border-radius:20px;padding:18px 20px;box-shadow:var(--sh)}
+.panel h2{margin:0 0 12px;font-size:clamp(22px,2.6vw,28px);letter-spacing:-.01em;font-weight:800}
+.panel h2 span{font-size:15px;color:var(--ok2);font-weight:700;margin-left:8px;letter-spacing:0}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.search{flex:1 1 240px;display:flex;align-items:center;gap:8px;border:1px solid var(--rule);background:var(--soft);border-radius:12px;padding:0 12px;min-height:46px}
+.search input{border:0;background:transparent;outline:0;width:100%;font-size:16px}
+.seg{display:flex;background:var(--soft);border:1px solid var(--rule);border-radius:12px;padding:3px;gap:2px}
+.seg button{border:0;background:transparent;border-radius:9px;min-height:38px;padding:0 12px;font-weight:600;font-size:14px;cursor:pointer;color:var(--mut)}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
+select.sort{min-height:46px;border:1px solid var(--rule);background:var(--soft);border-radius:12px;padding:0 12px;font-weight:600;font-size:14px}
+.list{display:grid;gap:14px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:20px;padding:20px 22px;box-shadow:var(--sh)}
+.card.done{border-color:#6ee7b7;background:linear-gradient(180deg,var(--okbg),var(--card) 70%)}
+.head{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:start}
+.ring{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--c) calc(var(--p)*1%),var(--soft) 0)}
+.ring div{width:48px;height:48px;border-radius:50%;background:var(--card);display:grid;place-items:center;text-align:center;line-height:1;font-weight:800;font-size:18px}
+.ring small{display:block;font-size:10px;color:var(--mut);font-weight:600;margin-top:2px}
+.t{margin:0;font-size:clamp(17px,2vw,20px);font-weight:800;letter-spacing:-.01em;overflow-wrap:anywhere}
+.badge{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 10px;vertical-align:3px;margin-left:6px;background:var(--okbg);color:var(--ok2);border:1px solid #6ee7b7}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin:6px 0 0;color:var(--mut);font-size:14.5px}
+.meta b{color:var(--ink);font-weight:700}
+.meta .k{background:var(--soft);border-radius:8px;padding:1px 9px;font-size:13px;font-weight:600}
+.sum{margin:14px 0 0;background:var(--soft);border:1px solid var(--rule);border-radius:14px;padding:12px 14px;font-size:15px}
+.sum b{font-weight:700}
+.why{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 0;font-size:14px}
+.why>span:first-child{color:#c2410c;font-weight:700}
+:root[data-theme=dark] .why>span:first-child{color:#fdba74}
+.tag{background:var(--amberbg);color:#92400e;border:1px solid #fcd34d77;border-radius:999px;padding:3px 12px;font-weight:600;font-size:13px}
+:root[data-theme=dark] .tag{color:#fde68a}
+.acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px;padding-top:16px;border-top:1px solid var(--rule)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:12px;border:1px solid var(--rule);background:var(--card);font-weight:700;font-size:14.5px;text-decoration:none;cursor:pointer;padding:6px 12px;text-align:center;line-height:1.2}
+.btn:hover{border-color:var(--mut)}
+.btn.go{background:var(--ok);border-color:var(--ok);color:#fff}.btn.go:hover{background:var(--ok2)}
+.btn.soft{background:var(--soft)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn input{width:18px;height:18px;accent-color:var(--ok)}
+.empty{padding:28px;text-align:center;color:var(--mut);border:1px dashed var(--rule);border-radius:16px}
+/* suivi */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:4px}
+.stats div{background:var(--soft);border-radius:16px;padding:14px 16px;color:var(--mut);font-size:14px;font-weight:600}
+.stats b{display:block;font-size:30px;color:var(--ink);font-weight:800;line-height:1.1}
+h3{margin:22px 0 4px;font-size:18px}h3 span{color:var(--mut);font-weight:600;margin-left:6px}
+.state{display:inline-block;font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--soft)}
+.state.g{background:var(--okbg);color:var(--ok2)}.state.r{background:var(--rosebg);color:var(--rose)}.state.a{background:var(--amberbg);color:#b45309}.state.v{background:var(--violetbg);color:var(--violet)}
+.msg{white-space:pre-wrap;font-size:14px;margin:10px 0 0;background:var(--soft);border-radius:12px;padding:10px 12px}
+.foot{margin-top:26px;color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#0f172a;color:#fff;border-radius:14px;padding:12px 16px;font-size:14.5px;box-shadow:var(--sh);max-width:92vw;z-index:9}
+/* connexion */
+.lock{min-height:100dvh;display:grid;place-items:center;padding:20px;background:radial-gradient(80% 60% at 80% 0%,#fff1d6,transparent),radial-gradient(70% 60% at 0% 100%,#dcfce7,transparent),var(--bg)}
+.lock form{width:min(420px,100%);background:var(--card);border:1px solid var(--rule);border-radius:24px;padding:30px;box-shadow:var(--sh);display:grid;gap:14px}
+.lock h1{font-size:30px;margin:6px 0 0}.lock p{margin:0;color:var(--mut)}
+.lock input[type=password]{min-height:50px;border:1px solid var(--rule);border-radius:12px;padding:0 14px;font-size:17px;background:var(--soft)}
+.lock label.r{display:flex;gap:8px;align-items:center;color:var(--mut);font-size:14px}
+.err{color:var(--rose);font-weight:600;font-size:14px;min-height:1.2em}
+[hidden]{display:none!important}
+@media (max-width:860px){.tiles{grid-template-columns:repeat(2,1fr)}.acts{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.top{position:static}.brand small{display:none}.top .in{gap:8px}.tools{width:100%}select.day{flex:1}.head{grid-template-columns:52px minmax(0,1fr);gap:12px}.ring{width:52px;height:52px}.ring div{width:42px;height:42px;font-size:16px}.acts{grid-template-columns:1fr}.card{padding:16px}.panel{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+
+<div class="lock" id="ecranLock">
+  <form id="formLock" autocomplete="on">
+    <div class="logo"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 23h11l9-15" stroke="#fbbf24" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <h1>Tremplin</h1>
+    <p>Ton espace de candidatures est protégé. Entre ton mot de passe.</p>
+    <input type="text" name="username" value="tremplin" autocomplete="username" hidden>
+    <input type="password" id="mdp" autocomplete="current-password" placeholder="Mot de passe" aria-label="Mot de passe" required>
+    <label class="r"><input type="checkbox" id="garder" checked> Rester connectée sur cet appareil</label>
+    <div class="err" id="errLock" role="alert"></div>
+    <button class="btn go" type="submit">Ouvrir Tremplin</button>
+    <p style="font-size:13px"><a href="confidentialite.html">Confidentialité</a></p>
+  </form>
+</div>
+
+<div id="app" hidden>
+<header class="top"><div class="in">
+  <div class="brand">
+    <div class="logo"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 23h11l9-15" stroke="#fbbf24" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div><b>Tremplin</b><span class="pill" id="statut"></span><small id="sousTitre">Veille alternance &amp; stage · Paris, Nantes, Lille, Caen, Toulouse</small></div>
+  </div>
+  <div class="tools">
+    <select class="day" id="jour" aria-label="Choisir le tableau du jour"></select>
+    <button class="ico dark" id="maj" title="Actualiser" aria-label="Actualiser"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></svg></button>
+    <button class="ico" id="theme" title="Mode sombre" aria-label="Basculer le mode sombre"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg></button>
+    <button class="ico" id="sortir" title="Verrouiller" aria-label="Verrouiller"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></button>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="chip" id="chip"></span>
+    <h1 id="bonjour">Bonjour</h1>
+    <p class="lead" id="lead"></p>
+    <div class="goal">
+      <div class="h"><span>🏆 Objectif candidatures du jour</span><span class="n" id="goalN"></span></div>
+      <div class="bar"><i id="goalBar" style="width:0"></i></div>
+      <p id="goalTxt"></p>
+    </div>
+  </section>
+
+  <nav class="tiles" role="tablist" aria-label="Espaces">
+    <button class="tile" role="tab" data-tab="alternance"><div class="r"><span class="em" style="background:var(--violetbg)">🎓</span><span class="c" id="cAlt">0</span></div><b>Alternance</b><small>Toutes tes villes</small></button>
+    <button class="tile" role="tab" data-tab="stage"><div class="r"><span class="em" style="background:var(--amberbg)">💼</span><span class="c" id="cSta">0</span></div><b>Stage</b><small>Île-de-France</small></button>
+    <button class="tile" role="tab" data-tab="spontanees"><div class="r"><span class="em" style="background:var(--okbg)">✉️</span><span class="c" id="cSpo">0</span></div><b>Candidatures spontanées</b><small>Brouillons Gmail prêts</small></button>
+    <button class="tile" role="tab" data-tab="suivi"><div class="r"><span class="em" style="background:var(--rosebg)">🔔</span><span class="c" id="cSui">0</span></div><b>Suivi et relances</b><small>Réponses &amp; relances J+15</small></button>
+  </nav>
+
+  <section class="panel" id="panel">
+    <h2 id="titreListe"></h2>
+    <div class="filters" id="filtres">
+      <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Poste, entreprise, ville…" aria-label="Rechercher"></label>
+      <div class="seg" id="seuil"><button aria-pressed="true" data-s="0">Toutes</button><button aria-pressed="false" data-s="70">70+</button><button aria-pressed="false" data-s="80">80+</button><button aria-pressed="false" data-s="nouv">À faire</button></div>
+      <select class="sort" id="tri" aria-label="Trier"><option value="score">Tri : meilleur score</option><option value="date">Tri : plus récentes</option><option value="ent">Tri : entreprise A→Z</option></select>
+    </div>
+    <div class="list" id="liste"></div>
+  </section>
+
+  <div class="foot" id="foot"></div>
+</main>
+</div>
+<div class="toast" id="toast" hidden role="status"></div>
+
+<script>
+{
+const SEL = hex("acc884bd11465fceffeb2456abbbcca2"), ITER = 600000;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const http = u => /^https?:\/\//i.test(u || "") ? u : null;
+function hex(h){ const a = new Uint8Array(h.length/2); for(let i=0;i<a.length;i++) a[i]=parseInt(h.substr(i*2,2),16); return a; }
+const mois = d => { if(!d) return ""; const [a,m,j] = d.slice(0,10).split("-").map(Number); return new Date(a,m-1,j).toLocaleDateString("fr-FR",{day:"numeric",month:"short"}); };
+const long = d => { const [a,m,j] = d.split("-").map(Number); return new Date(a,m-1,j).toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"}); };
+const court = d => { const [a,m,j] = d.split("-").map(Number); return new Date(a,m-1,j).toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"}); };
+
+let cle = null, D = null, jour = null, onglet = localStorage.getItem("t_onglet") || "alternance", seuil = "0";
+const fait = JSON.parse(localStorage.getItem("t_postule") || "{}");
+
+/* ---------- chiffrement ---------- */
+async function deriver(mdp){
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(mdp), "PBKDF2", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey({name:"PBKDF2", salt:SEL, iterations:ITER, hash:"SHA-256"}, base, {name:"AES-GCM", length:256}, true, ["decrypt"]);
+}
+async function dechiffrer(buf){ const b = new Uint8Array(buf); return crypto.subtle.decrypt({name:"AES-GCM", iv:b.slice(0,12)}, cle, b.slice(12)); }
+async function charger(){
+  const r = await fetch("data.bin?v=" + Date.now(), {cache:"no-store"});
+  if(!r.ok) throw new Error("data");
+  D = JSON.parse(new TextDecoder().decode(await dechiffrer(await r.arrayBuffer())));
+}
+async function ouvrir(k, garder){
+  cle = k; await charger();
+  if(garder){ const raw = await crypto.subtle.exportKey("raw", k); localStorage.setItem("t_cle", btoa(String.fromCharCode(...new Uint8Array(raw)))); }
+  $("ecranLock").hidden = true; $("app").hidden = false; demarrer();
+}
+$("formLock").addEventListener("submit", async e => {
+  e.preventDefault(); $("errLock").textContent = "Ouverture…";
+  try { await ouvrir(await deriver($("mdp").value), $("garder").checked); $("errLock").textContent = ""; }
+  catch(_) { $("errLock").textContent = "Mot de passe incorrect."; }
+});
+(async () => {
+  if(localStorage.getItem("t_theme") === "dark") document.documentElement.dataset.theme = "dark";
+  const s = localStorage.getItem("t_cle");
+  if(s){ try { const k = await crypto.subtle.importKey("raw", Uint8Array.from(atob(s), c => c.charCodeAt(0)), "AES-GCM", true, ["decrypt"]); await ouvrir(k, false); } catch(_) { localStorage.removeItem("t_cle"); } }
+})();
+$("sortir").addEventListener("click", () => { localStorage.removeItem("t_cle"); location.reload(); });
+$("theme").addEventListener("click", () => { const d = document.documentElement; d.dataset.theme = d.dataset.theme === "dark" ? "" : "dark"; localStorage.setItem("t_theme", d.dataset.theme); });
+$("maj").addEventListener("click", async () => { try { await charger(); demarrer(); toast("Page à jour."); } catch(_) { toast("Impossible d'actualiser."); } });
+
+/* ---------- affichage ---------- */
+function toast(t){ const el = $("toast"); el.textContent = t; el.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => el.hidden = true, 3800); }
+const idOffre = o => (o.entreprise + "|" + o.poste).toLowerCase();
+const estFait = o => o.postule || !!fait[idOffre(o)];
+
+function demarrer(){
+  const jours = Object.keys(D.jours).sort().reverse();
+  $("jour").innerHTML = jours.map(j => `<option value="${esc(j)}">Tableau du ${esc(court(j))}</option>`).join("");
+  jour = jours.includes(jour) ? jour : jours[0];
+  if(jour) $("jour").value = jour;
+  const today = new Date().toISOString().slice(0,10), dernier = (D.dernier || "").slice(0,10);
+  const ok = D.etat === "réussi" && dernier >= new Date(Date.now()-36e5*30).toISOString().slice(0,10);
+  $("statut").className = "pill " + (ok ? "on" : "late"); $("statut").textContent = ok ? "Agent actif" : "Passage en retard";
+  $("foot").innerHTML = `<span>Dernier passage : ${esc(D.dernier ? new Date(D.dernier).toLocaleString("fr-FR",{dateStyle:"medium",timeStyle:"short"}) : "—")} · prochain : chaque matin à 7 h 30</span>
+    <a href="${esc(D.notion.alternance)}" target="_blank" rel="noopener">Notion · Offres du jour</a>
+    <a href="${esc(D.notion.stage)}" target="_blank" rel="noopener">Notion · Offres de stage</a>
+    <a href="https://mail.google.com/mail/u/0/#drafts" target="_blank" rel="noopener">Mes brouillons Gmail</a>
+    <a href="confidentialite.html">Confidentialité</a>`;
+  $("bonjour").textContent = `Bonjour ${D.prenom || ""} — ton tremplin du jour`;
+  rendre();
+}
+function lot(){ return D.jours[jour] || {alternance:[], stage:[], spontanees:[]}; }
+function rendre(){
+  const L = lot(), alt = L.alternance || [], sta = L.stage || [], spo = L.spontanees || [];
+  const suivi = D.suivi || [];
+  $("cAlt").textContent = alt.length; $("cSta").textContent = sta.length; $("cSpo").textContent = spo.length; $("cSui").textContent = suivi.length;
+  const total = alt.length + sta.length + spo.length;
+  $("chip").textContent = `⚡ Veille du ${court(jour || new Date().toISOString().slice(0,10))} · ${total} opportunités`;
+  $("lead").innerHTML = `Tremplin a trouvé <b>${alt.length} alternance${alt.length>1?"s":""}</b>, <b>${sta.length} stage${sta.length>1?"s":""}</b> en Île-de-France et préparé <b>${spo.length} candidatures spontanées</b>, chacune avec son CV et sa lettre sur mesure.`;
+  const faits = [...alt, ...sta].filter(estFait).length, obj = D.objectif || 10;
+  $("goalN").textContent = `${faits} / ${obj} envoyées`;
+  $("goalBar").style.width = Math.min(100, faits / obj * 100) + "%";
+  $("goalTxt").textContent = faits >= obj ? "Objectif atteint, bravo ! 🎉" : `Plus que ${obj - faits} candidature${obj-faits>1?"s":""} pour atteindre ton objectif du jour.`;
+  document.querySelectorAll(".tile").forEach(t => t.setAttribute("aria-selected", t.dataset.tab === onglet));
+  $("filtres").hidden = onglet === "suivi";
+  if(onglet === "suivi") return rendreSuivi(suivi);
+  const titres = {alternance:["Offres d'alternance","triées par correspondance"], stage:["Offres de stage","Île-de-France, triées par correspondance"], spontanees:["Candidatures spontanées","brouillons Gmail prêts à envoyer"]};
+  const liste = filtrer(onglet === "alternance" ? alt : onglet === "stage" ? sta : spo);
+  $("titreListe").innerHTML = `${titres[onglet][0]}<span>${liste.length} ${titres[onglet][1]}</span>`;
+  $("liste").innerHTML = liste.length ? liste.map((o, i) => onglet === "spontanees" ? carteSpo(o) : carteOffre(o, i + 1)).join("")
+    : `<div class="empty">Aucune ${onglet === "spontanees" ? "candidature" : "offre"} ici pour ce jour-là.</div>`;
+}
+function filtrer(l){
+  const q = $("q").value.trim().toLowerCase();
+  let r = l.filter(o => !q || [o.poste, o.entreprise, o.ville, o.secteur].join(" ").toLowerCase().includes(q));
+  if(onglet !== "spontanees"){
+    if(seuil === "nouv") r = r.filter(o => !estFait(o)); else r = r.filter(o => (o.score || 0) >= +seuil);
+  }
+  const t = $("tri").value;
+  r = [...r].sort(t === "date" ? (a,b) => (b.publiee||"").localeCompare(a.publiee||"") : t === "ent" ? (a,b) => (a.entreprise||"").localeCompare(b.entreprise||"","fr") : (a,b) => (b.score||0)-(a.score||0));
+  return r;
+}
+function anneau(s){ const c = s >= 80 ? "#10b981" : s >= 65 ? "#f59e0b" : "#6366f1"; return `<div class="ring" style="--p:${+s||0};--c:${c}"><div>${esc(s ?? "–")}<small>/100</small></div></div>`; }
+function boutonDoc(d, texte){ return d ? `<button class="btn go" data-doc="${esc(d.id)}" data-nom="${esc(d.nom)}">⬇ ${texte}</button>` : `<button class="btn go" disabled title="Plus en ligne : retrouve-le dans Notion">⬇ ${texte}</button>`; }
+function carteOffre(o, n){
+  const f = estFait(o), url = http(o.lien);
+  const tags = (o.pourquoi || "").split(/[,;·]/).map(s => s.trim()).filter(Boolean).slice(0,4);
+  const resume = o.resume || "";
+  const quand = o.quand ? `<span class="k">${o.contrat === "Stage" ? "durée" : "début"} : ${esc(o.quand)}</span>` : "";
+  return `<article class="card${f ? " done" : ""}">
+    <div class="head">${anneau(o.score)}<div>
+      <p class="t">${n}. ${esc(o.poste)}${f ? `<span class="badge">✓ Postulé</span>` : ""}</p>
+      <div class="meta"><span>🏢 <b>${esc(o.entreprise)}</b></span><span>📍 ${esc(o.ville || "—")}</span>${o.publiee ? `<span>publiée le ${esc(mois(o.publiee))}</span>` : ""}${quand}</div>
+    </div></div>
+    ${resume ? `<div class="sum"><b>${resume.startsWith("D'après le titre") ? "" : "En bref : "}</b>${esc(resume)}</div>` : ""}
+    ${tags.length ? `<div class="why"><span>✨ Pourquoi ça colle :</span>${tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
+    <div class="acts">
+      ${url ? `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">👁 Voir l'offre</a>` : `<button class="btn" disabled>👁 Voir l'offre</button>`}
+      ${boutonDoc(o.cv, "Télécharger le CV")}${boutonDoc(o.lettre, "Télécharger la lettre")}
+      <label class="btn soft"><input type="checkbox" data-fait="${esc(idOffre(o))}" ${f ? "checked" : ""} ${o.postule ? "disabled" : ""}> ${o.postule ? "Postulé (Notion)" : "Marquer comme postulé"}</label>
+    </div></article>`;
+}
+function carteSpo(o){
+  const lien = o.brouillon ? `https://mail.google.com/mail/u/0/#drafts?compose=${encodeURIComponent(o.brouillon)}` : "https://mail.google.com/mail/u/0/#drafts";
+  return `<article class="card">
+    <div class="head"><div class="ring" style="--p:100;--c:#10b981"><div>✉️</div></div><div>
+      <p class="t">${esc(o.entreprise)}</p>
+      <div class="meta"><span>📍 ${esc(o.ville || "—")}</span>${o.secteur ? `<span class="k">${esc(o.secteur)}</span>` : ""}</div>
+      ${o.email ? `<div class="meta"><span>À : ${esc(o.email)}</span></div>` : ""}
+    </div></div>
+    <div class="acts">
+      <a class="btn" href="${esc(lien)}" target="_blank" rel="noopener">✉️ Ouvrir le brouillon</a>
+      ${boutonDoc(o.cv, "Télécharger le CV")}${boutonDoc(o.lettre, "Télécharger la lettre")}
+      <span class="btn soft" style="cursor:default">Relis, puis « Envoyer »</span>
+    </div></article>`;
+}
+function rendreSuivi(s){
+  const n = g => s.filter(x => x.groupe === g).length;
+  $("titreListe").innerHTML = `Suivi et relances<span>${s.length} candidatures envoyées</span>`;
+  const groupes = [["relance","🔔 Relances à faire"],["entretien","🎯 Entretiens"],["reponse","📬 Réponses reçues"],["attente","⏳ En attente de réponse"]];
+  const etat = x => { const e = x.reponse || x.etat || ""; const c = /refus/i.test(e) ? "r" : /entretien|accept/i.test(e) ? "g" : /relance/i.test(e) || x.groupe === "relance" ? "a" : "v"; return `<span class="state ${c}">${esc(e || "Envoyée")}</span>`; };
+  $("liste").innerHTML = `<div class="stats"><div><b>${s.length}</b>envoyées</div><div><b>${n("attente")+n("relance")}</b>en attente</div><div><b>${n("entretien")}</b>entretiens</div><div><b>${s.filter(x => /refus/i.test(x.reponse||x.etat||"")).length}</b>refus</div></div>` +
+    groupes.map(([g, t]) => { const l = s.filter(x => x.groupe === g); if(!l.length) return "";
+      return `<h3>${t}<span>${l.length}</span></h3>` + l.slice(0, g === "attente" ? 60 : 200).map(x => `<article class="card">
+        <p class="t" style="font-size:17px">${esc(x.entreprise)} ${etat(x)}</p>
+        <div class="meta"><span>${esc(x.poste)}</span><span>📍 ${esc(x.ville || "—")}</span><span class="k">${esc(x.type)}</span>${x.envoi ? `<span>envoyée le ${esc(mois(x.envoi))}</span>` : ""}</div>
+        ${x.message ? `<div class="msg">${esc(x.message)}</div>` : ""}
+        <div class="acts" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+          ${http(x.notion) ? `<a class="btn" href="${esc(x.notion)}" target="_blank" rel="noopener">Ouvrir dans Notion</a>` : ""}
+          ${g === "relance" ? `<a class="btn go" href="https://mail.google.com/mail/u/0/#drafts" target="_blank" rel="noopener">Ouvrir le brouillon de relance</a>` : ""}
+        </div></article>`).join(""); }).join("");
+}
+
+document.querySelectorAll(".tile").forEach(t => t.addEventListener("click", () => { onglet = t.dataset.tab; localStorage.setItem("t_onglet", onglet); rendre(); $("panel").scrollIntoView({behavior:"smooth", block:"start"}); }));
+$("jour").addEventListener("change", e => { jour = e.target.value; rendre(); });
+$("q").addEventListener("input", rendre); $("tri").addEventListener("change", rendre);
+$("seuil").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; seuil = b.dataset.s; $("seuil").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); rendre(); });
+$("liste").addEventListener("change", e => {
+  const c = e.target.closest("input[data-fait]"); if(!c) return;
+  if(c.checked){ fait[c.dataset.fait] = 1; toast("Noté ✓ Pense à cocher « J'ai postulé » dans Notion : ta candidature passera dans ton suivi."); }
+  else delete fait[c.dataset.fait];
+  localStorage.setItem("t_postule", JSON.stringify(fait)); rendre();
+});
+$("liste").addEventListener("click", async e => {
+  const b = e.target.closest("button[data-doc]"); if(!b) return;
+  b.disabled = true; const t = b.textContent; b.textContent = "Préparation…";
+  try {
+    const r = await fetch("docs/" + b.dataset.doc + ".bin"); if(!r.ok) throw 0;
+    const url = URL.createObjectURL(new Blob([await dechiffrer(await r.arrayBuffer())], {type:"application/pdf"}));
+    const a = document.createElement("a"); a.href = url; a.download = b.dataset.nom || "document.pdf"; document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
+  } catch(_) { toast("Téléchargement impossible. Le document est aussi dans Notion."); }
+  b.disabled = false; b.textContent = t;
+});
+}
+</script>
+</body></html>
