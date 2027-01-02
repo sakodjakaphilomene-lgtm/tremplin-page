@@ -1,0 +1,2201 @@
+@@ xl11 ordre Ton responsable attend un tableau de bord des ventes. Remets la fabrication dans l'ordre.
+Demander quelle décision le tableau doit aider à prendre
+Nettoyer les données et les mettre en tableau structuré
+Créer les tableaux croisés sur une feuille de calcul à part
+Construire les graphiques à partir des croisés
+Ajouter les segments pour filtrer
+Faire relire par la personne qui va s'en servir
+? On part de la décision, pas du graphique. Les calculs restent sur leur feuille, et l'écran final ne montre que l'utile.
+@@ gp1 tri Une petite équipe Scrum livre une application. Qui s'occupe de quoi ?
+= Product Owner : Choisir ce qui passe en premier ; Décider si une fonction répond au besoin ; Tenir la liste des demandes à jour
+= Scrum Master : Lever un blocage avec un autre service ; Aider l'équipe à améliorer sa façon de travailler ; Protéger la durée prévue des réunions
+= Équipe de développement : Estimer l'effort d'une tâche ; Choisir la solution technique ; Écrire et tester le code
+? Le PO décide du quoi, l'équipe décide du comment, et le Scrum Master soigne la façon de travailler ensemble.
+@@ gp2 ordre Remets un sprint dans l'ordre, du premier jour au dernier.
+Fixer le but du sprint et choisir les histoires
+Découper les histoires en tâches
+Se retrouver chaque jour quinze minutes pour s'ajuster
+Montrer ce qui marche aux parties prenantes
+Discuter en équipe de ce qu'il faut améliorer
+? Planification, mêlées quotidiennes, revue, puis rétrospective. La revue parle du produit, la rétrospective parle de l'équipe.
+@@ gp3 erreurs Voici une user story prête à partir en sprint. Trouve ce qui la rend inutilisable.
+Titre : rappel de rendez-vous
+En tant que patient, je veux recevoir un rappel la veille, afin de ne pas oublier mon rendez-vous
+! En tant que base de données, je veux stocker la date | Une histoire part d'une personne qui a un besoin. Une table n'en a pas.
+Critère : le rappel part 24 heures avant le rendez-vous
+! Critère : le message doit être joli | Personne ne peut vérifier « joli ». Un critère se teste par oui ou non.
+Critère : aucun rappel si le rendez-vous est annulé
+! Critère : utiliser la bibliothèque Twilio | C'est une solution technique. L'équipe la choisit, l'histoire dit seulement le besoin.
+? Une bonne histoire nomme une personne, un besoin et un bénéfice. Ses critères se vérifient par oui ou non.
+@@ gp4 tri Pour la première version d'une appli de réservation de salles, range chaque demande avec la méthode MoSCoW.
+= Indispensable : Voir les salles libres ; Réserver un créneau ; Empêcher deux réservations en même temps
+= Important : Recevoir une confirmation par mail ; Annuler depuis son téléphone
+= Confort : Choisir la couleur de son profil ; Voir une photo de chaque salle
+= Pas cette fois : Réservation par commande vocale ; Application pour montre connectée
+? Indispensable veut dire : sans ça, l'outil ne sert à rien. Si tout est indispensable, rien n'est priorisé.
+@@ gp5 tri Un risque se traite de quatre façons. Range les réponses à « notre seul développeur mobile peut partir ».
+= Réduire : Former une deuxième personne au code mobile ; Documenter les parties difficiles
+= Transférer : Signer un contrat de renfort avec un prestataire
+= Éviter : Remplacer l'appli mobile par un site adapté au téléphone
+= Accepter : Noter le risque et le revoir chaque mois sans agir
+? Réduire diminue la probabilité ou l'effet, transférer le confie à quelqu'un, éviter supprime la cause, accepter est un choix écrit, pas un oubli.
+@@ gp6 ordre Un service commande un outil interne. Remets les documents et étapes dans l'ordre.
+Recueillir le besoin auprès des personnes concernées
+Rédiger le cahier des charges
+Concevoir et développer la solution
+Vérifier en recette avec des cas prévus à l'avance
+Signer le procès-verbal de recette
+Mettre en service et former
+? Les cas de recette se déduisent du cahier des charges. Sans besoin écrit, impossible de dire si c'est conforme.
+@@ plus-projet-1 scene Tu es Product Owner. En plein sprint, une directrice t'interpelle. Mène la conversation.
+Directrice commerciale : J'ai promis un export PDF à un client. Il me le faut dans ce sprint !
++ Je comprends l'enjeu. Quelle est la date exacte promise, et que fera le client avec ce PDF ? | Tu cherches le vrai besoin avant de répondre. Elle se calme et précise.
+- Aucun souci, je le dis à un développeur tout de suite. | Le sprint part en morceaux et l'équipe perd son but.
+- Ce n'est pas possible, le sprint est fermé. | Vrai sur le fond, mais tu fermes la porte sans chercher de solution.
+Directrice commerciale : Il le veut pour sa réunion, dans dix jours. Juste une page de synthèse.
++ Le prochain sprint commence lundi. Je le place en haut de la liste et l'équipe l'estime demain. | La date tient et le but du sprint reste intact.
+- Je demande au Scrum Master de décider. | Le Scrum Master ne décide pas des priorités. C'est ton rôle.
+- Je l'ajoute, et on travaillera ce week-end. | Tu engages l'équipe sans son accord.
+? Le PO priorise et négocie le contenu. L'équipe estime. Le but du sprint ne change pas à chaque demande.
+@@ plus-projet-2 tri Cycle en V ou agile ? Décide pour chaque situation.
+= Plutôt cycle en V : Un logiciel de dispositif médical avec des preuves exigées à chaque étape ; Une migration dont le contenu est connu et figé ; Un marché public avec un périmètre fixé par contrat
+= Plutôt agile : Une appli dont on ne sait pas encore ce que voudront les utilisateurs ; Un produit en ligne amélioré toutes les deux semaines ; Un prototype à montrer vite pour décider de la suite
+? Plus le besoin est connu et figé, plus le cycle en V convient. Plus il faut apprendre en avançant, plus l'agile aide.
+@@ plus-projet-3 erreurs Un compte rendu d'avancement de sprint part à la direction. Trouve les lectures fausses.
+Sprint de 10 jours, 40 points prévus, nous sommes au jour 5
+Il reste 30 points à finir
+! Nous sommes en avance, car l'équipe travaille beaucoup | À mi-parcours il devrait rester 20 points. Avec 30, le sprint est en retard.
+! L'histoire « paiement » est faite à 90 %, on compte donc 7 points sur 8 | Une histoire compte quand elle est finie. Avant, elle vaut zéro.
+Deux histoires sont bloquées par l'accès au serveur de test
+! Comme l'équipe B fait 60 points par sprint, elle est plus efficace que nous | Les points ne se comparent pas entre équipes : chacune a sa propre échelle.
+Décision proposée : sortir une histoire du sprint dès aujourd'hui
+? On lit ce qu'il reste, pas ce qui est commencé, et on propose une décision.
+@@ plus-projet-4 ordre Anime une rétrospective d'une heure. Remets les temps dans l'ordre.
+Rappeler le cadre : on parle des façons de faire, pas des personnes
+Chacun note seul ce qui a aidé et ce qui a freiné
+Regrouper les notes qui disent la même chose
+Voter pour le sujet le plus important
+Chercher la cause du sujet retenu
+Choisir une seule action, avec un nom et une date
+? Écrire seul avant de parler donne la parole à tout le monde. Une action suivie vaut mieux que dix idées.
+@@ da1 tri Pour une boutique en ligne, trie ce qui aide à décider et ce qui fait seulement joli.
+= Aide à décider : Part des paniers abandonnés ; Marge par commande ; Taux de retour par produit ; Délai moyen de livraison
+= Fait joli : Nombre total de visiteurs depuis l'ouverture ; Nombre de pages du site ; Abonnés gagnés par un jeu concours
+? Un bon indicateur change une décision s'il monte ou descend. Un total qui ne fait que grimper n'apprend rien.
+@@ da2 tri Quel graphique pour quelle question ?
+= Courbe : Comment évolue le chiffre d'affaires mois par mois ? ; Les visites baissent-elles depuis janvier ?
+= Barres : Quel produit se vend le mieux ? ; Quelle agence a le plus de retards ?
+= Nuage de points : Le prix fait-il baisser les quantités ? ; Les gros clients paient-ils plus tard ?
+= Un seul chiffre : Combien reste-t-il de budget ?
+? Une évolution, c'est une courbe. Une comparaison, des barres. Un lien entre deux mesures, un nuage de points.
+@@ da3 tri Construis un modèle en étoile pour des ventes. Où va chaque colonne ?
+= Table de faits : Quantité vendue ; Montant de la ligne ; Identifiant du client ; Identifiant du produit
+= Dimension client : Ville du client ; Segment du client
+= Dimension produit : Catégorie ; Fournisseur
+= Dimension date : Mois ; Trimestre
+? Les faits contiennent ce qui se mesure et les clés. Les dimensions contiennent ce qui sert à filtrer et à regrouper.
+@@ da4 ordre Un fichier de ventes arrive chaque mois dans un dossier. Remets ton nettoyage Power Query dans l'ordre.
+Se connecter au dossier plutôt qu'à un seul fichier
+Supprimer les lignes de titre et promouvoir les en-têtes
+Donner le bon type à chaque colonne
+Enlever les doublons et les lignes vides
+Renommer les étapes pour les comprendre plus tard
+Charger la table, puis cliquer sur Actualiser le mois suivant
+? Les types viennent après les en-têtes, sinon un titre bloque la conversion. Le mois suivant, un clic suffit.
+@@ da5 tri Colonne calculée ou mesure DAX ? Décide pour chaque besoin.
+= Mesure : Total des ventes qui suit les filtres ; Marge en pourcentage du total affiché ; Évolution par rapport à l'an dernier
+= Colonne calculée : Tranche d'âge de chaque client, à utiliser en segment ; Année extraite de la date de chaque ligne ; Libellé « ville, pays » pour un axe
+? Une mesure se recalcule selon le contexte du visuel. Une colonne est figée ligne par ligne et sert à filtrer ou découper.
+@@ da6 erreurs Cette page de rapport va au comité de direction. Trouve ce qui brouille le message.
+Titre : Les retards de livraison ont doublé à Lyon depuis mars
+! Un camembert avec quatorze parts | Au-delà de quatre ou cinq parts, l'œil ne compare plus. Des barres triées conviennent.
+Une courbe par agence, celle de Lyon en couleur, les autres en gris
+! Des couleurs différentes sur chaque graphique pour la même agence | La couleur doit toujours désigner la même chose, sinon elle trompe.
+Une phrase sous la courbe : le transporteur a changé le 4 mars
+! Un axe qui commence à 95 au lieu de 0 pour des barres | Des barres coupées exagèrent l'écart.
+Décision demandée : renégocier ou changer de transporteur
+? Un titre qui dit la conclusion, une seule couleur forte, une décision à prendre.
+@@ plus-data-1 erreurs Relis les relations de ce modèle Power BI avant de publier.
+Clients (un) vers Ventes (plusieurs), par l'identifiant client
+Produits (un) vers Ventes (plusieurs), par l'identifiant produit
+! Ventes reliée à Clients par le nom du client | Deux clients peuvent porter le même nom. On relie par un identifiant unique.
+Calendrier (un) vers Ventes (plusieurs), par la date
+! Filtrage dans les deux sens sur toutes les relations | Il crée des chemins ambigus et des totaux faux. Un seul sens, de la dimension vers les faits.
+! Table Calendrier sans les dimanches, car le magasin est fermé | Les calculs de dates exigent un calendrier continu, sans jour manquant.
+? Un identifiant unique côté « un », un seul sens de filtre et un calendrier complet.
+@@ plus-data-3 tri Tu compares à l'an dernier. Ces comparaisons sont-elles honnêtes ?
+= Honnête : Mars contre mars de l'an dernier ; Les 15 premiers jours d'avril contre les 15 premiers d'avril dernier ; Les magasins ouverts les deux années
+= Trompeur : Le mois en cours, pas fini, contre un mois complet ; Décembre contre janvier ; 12 magasins cette année contre 9 l'an dernier, sans le dire
+? On compare la même durée, la même saison et le même périmètre. Sinon l'écart ne dit rien.
+@@ plus-data-4 scene Un collègue veut accéder à ton rapport Power BI. Réponds.
+Marc, équipe ventes : Tu peux m'envoyer le fichier du rapport ? Comme ça je l'ouvre chez moi.
++ Je te donne l'accès au rapport en ligne, avec ton compte. Tu auras toujours la dernière version. | Une seule version, à jour, et un accès qui peut être retiré.
+- Je t'envoie le fichier par mail. | Le fichier contient toutes les données et circule sans contrôle.
+- Je te passe mon mot de passe. | Un compte ne se partage jamais. Tes accès deviennent les siens.
+Marc, équipe ventes : Parfait. Je verrai aussi les salaires de l'équipe, du coup ?
++ Non, une règle de sécurité limite chaque personne aux lignes de sa région, et les salaires n'y sont pas. | La sécurité au niveau des lignes filtre selon la personne connectée.
+- Oui, mais ne regarde pas cette page. | Cacher une page ne protège rien. Les données restent lisibles.
+- J'ai masqué le graphique, c'est bon. | Un visuel masqué n'empêche pas de retrouver les données.
+? On partage un accès, pas un fichier, et on filtre les lignes selon la personne.
+@@ py8 ordre Avec pandas, tu passes d'un fichier CSV à un total par ville. Remets les lignes dans l'ordre.
+import pandas as pd
+ventes = pd.read_csv("ventes.csv")
+ventes = ventes.dropna(subset=["prix"])
+ventes["ca"] = ventes["quantite"] * ventes["prix"]
+total = ventes.groupby("ville")["ca"].sum()
+print(total.sort_values(ascending=False))
+? Importer, lire, nettoyer, calculer la colonne, regrouper, puis trier. Chaque ligne utilise ce que la précédente a créé.
+@@ plus-web-1 page Transforme ce texte en vrai tableau d'horaires : une légende, deux en-têtes de colonne et au moins deux lignes de données.
+d <p>Horaires</p>
+d <p>Lundi 9 h</p>
+d <p>Mardi 10 h</p>
+s <table>
+s <caption>Horaires</caption>
+s <thead><tr><th scope="col">Jour</th><th scope="col">Ouverture</th></tr></thead>
+s <tbody><tr><td>Lundi</td><td>9 h</td></tr><tr><td>Mardi</td><td>10 h</td></tr></tbody>
+s </table>
+t Il faut un tableau avec une légende (caption). | table caption
+t La première ligne contient deux en-têtes th. | table tr th + th
+t Chaque en-tête précise sa portée avec scope="col". | th[scope=col] + th[scope=col]
+t Il faut au moins deux lignes de données avec des td. | tr:has(td) + tr:has(td)
+? caption donne le titre du tableau, th marque un en-tête, scope dit s'il concerne la colonne ou la ligne.
+@@ plus-web-2 page Cette image ralentit la page et reste muette pour un lecteur d'écran. Ajoute un texte alternatif, sa largeur, sa hauteur et le chargement différé.
+d <img src="equipe.jpg">
+s <img src="equipe.jpg" alt="L'équipe devant l'atelier" width="600" height="400" loading="lazy">
+t L'image a un texte alternatif non vide. | img[alt]:not([alt=""])
+t La largeur et la hauteur sont indiquées. | img[width][height]
+t L'image se charge seulement quand on s'en approche (loading). | img[loading=lazy]
+? alt décrit l'image, width et height évitent que la page saute, loading="lazy" retarde le téléchargement.
+@@ plus-web-3 page Range ces quatre cartes en grille de deux colonnes avec 16px d'écart, et fais tenir la première sur les deux colonnes.
+d <style>
+d .cartes { }
+d .une { }
+d </style>
+d <div class="cartes"><div class="une">À la une</div><div>A</div><div>B</div><div>C</div></div>
+s <style>
+s .cartes { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+s .une { grid-column: span 2; }
+s </style>
+s <div class="cartes"><div class="une">À la une</div><div>A</div><div>B</div><div>C</div></div>
+t Le conteneur .cartes est une grille. | .cartes | display | grid
+t L'écart entre les lignes est de 16px. | .cartes | row-gap | 16px
+t La carte .une s'étend sur deux colonnes (span 2). | .une | grid-column-start | span 2
+? display: grid sur le parent, grid-template-columns pour les colonnes, gap pour l'écart, grid-column: span 2 pour s'étendre.
+@@ plus-web-4 ordre Ta page marche sur ton ordinateur. Remets sa mise en ligne gratuite avec GitHub Pages dans l'ordre.
+Nommer la page d'accueil index.html
+Vérifier que les liens vers les images sont relatifs
+Créer un dépôt public et y envoyer les fichiers
+Choisir la branche à publier dans les réglages Pages
+Attendre la publication, puis ouvrir l'adresse donnée
+Tester sur un téléphone et réparer les images manquantes
+? Un chemin qui commence par C:\ marche chez toi et nulle part ailleurs. Le test sur téléphone montre ce que voient les autres.
+@@ g3 term Tu as une branche correction prête. Reviens sur main, fusionne correction, puis supprime la branche devenue inutile.
++ mkdir site
++ cd site
++ git init
++ echo "<h1>Bonjour</h1>" > index.html
++ git add .
++ git commit -m "Page d'accueil"
++ git switch -c correction
++ echo "<h1>Bonjour !</h1>" > index.html
++ git commit -am "Corrige le titre"
+$ git switch main
+$ git merge correction
+$ git branch -d correction
+? On fusionne depuis la branche qui reçoit : place-toi d'abord sur main. Puis git branch -d enlève la branche.
+@@ g4 erreurs Un recruteur ouvre ton dépôt. Trouve ce qui lui fait fermer la page dans ce README.
+# Suivi de stock
+Une appli web pour suivre les entrées et sorties d'un petit magasin.
+! TODO : écrire la doc plus tard | Un texte inachevé dit que le projet est abandonné. Écris trois lignes vraies ou enlève la ligne.
+Lancer : npm install, puis npm start
+! Mot de passe de la base : azerty123 | Un secret ne va jamais dans un dépôt. Il faut le changer et le ranger dans un fichier .env ignoré.
+Ce que j'ai fait : la base de données, l'écran des entrées, les tests
+! Marche sur mon PC, sinon débrouillez-vous | Indique les versions nécessaires et les étapes : le lecteur doit pouvoir lancer le projet.
+? Ce que ça fait, comment le lancer, ce que tu as fait. Aucun secret, aucune promesse vide.
+@@ plus-git-1 term La fusion de promo est en conflit dans tarif.txt. Regarde le fichier, garde seulement la ligne « prix 8 », puis termine la fusion.
++ mkdir boutique
++ cd boutique
++ git init
++ echo "prix 10" > tarif.txt
++ git add .
++ git commit -m "Premier tarif"
++ git switch -c promo
++ echo "prix 8" > tarif.txt
++ git commit -am "Prix promo"
++ git switch main
++ echo "prix 12" > tarif.txt
++ git commit -am "Hausse"
++ echo ok
+$ git merge promo
+$ cat tarif.txt
+$ echo "prix 8" > tarif.txt
+$ git add tarif.txt
+$ git commit -m "Garde le prix promo"
+? Lance git merge promo, lis le fichier, puis écris la bonne ligne avec nano tarif.txt. Ensuite git add et git commit.
+@@ plus-git-2 term Le dernier commit « Casse le titre » a cassé la page. Il est déjà partagé : annule-le avec un nouveau commit, sans effacer l'historique.
++ mkdir site
++ cd site
++ git init
++ echo "<h1>Accueil</h1>" > index.html
++ git add .
++ git commit -m "Page d'accueil"
++ echo "<h1>Acc" > index.html
++ git commit -am "Casse le titre"
+$ git log --oneline
+$ git revert HEAD
+? git log --oneline montre les commits. git revert HEAD crée un commit qui annule le dernier, sans réécrire l'historique des autres.
+@@ plus-git-3 tri Où ranges-tu chaque élément sur GitHub ?
+= Une issue : Le bouton Payer ne répond pas sur Safari ; Ajouter un export CSV
+= Une étiquette : bug ; priorité haute
+= Une colonne du tableau : À faire ; En relecture
+= Un jalon : Version de mars ; Démonstration au client
+? L'issue décrit un travail, l'étiquette le classe, la colonne dit où il en est, le jalon regroupe ce qui doit sortir ensemble.
+@@ plus-git-4 ordre Remets les parties d'un bon README dans l'ordre où un recruteur les cherche.
+Le nom du projet et une phrase qui dit à quoi il sert
+Une capture d'écran
+Le lien pour l'essayer en ligne
+Les fonctions principales
+Comment l'installer et le lancer
+Ce que tu as fait toi, et ce que tu améliorerais
+? On montre avant d'expliquer. L'installation vient après l'envie d'essayer.
+@@ a2 tri Ton API répond à ces demandes. Quel code HTTP renvoies-tu ?
+= 200 : La liste des produits est affichée
+= 201 : Un nouveau client vient d'être créé
+= 400 : Le champ e-mail est vide ; La date n'existe pas
+= 404 : Le produit 999 n'existe pas ; L'adresse /clien est mal écrite
+? 2xx, tout va bien. 4xx, la demande pose problème. 5xx, c'est le serveur qui a échoué.
+@@ a4 tri Une équipe met son API en service. Range chaque élément au bon endroit.
+= Dans une variable secrète du serveur : La clé du service de paiement ; Le mot de passe de la base
+= Dans la documentation publique : La liste des adresses de l'API ; Un exemple de réponse ; Les codes d'erreur possibles
+= Nulle part : Le mot de passe d'un client en clair ; Un vrai numéro de carte dans un exemple
+? Un secret vit sur le serveur, jamais dans le code ni dans la page. Certaines données ne doivent exister nulle part.
+@@ r1 tri Dans une appli React de liste de courses, que choisis-tu ?
+= Une prop : Le nom du produit donné par la liste à une ligne ; La fonction onSupprimer donnée à un bouton
+= Un état (useState) : Le texte en cours de saisie ; Les produits cochés ; Le menu ouvert ou fermé
+= Un simple calcul : Le nombre de produits restants ; Le total en euros
+? Une prop vient du parent. Un état change avec l'utilisateur. Ce qui se déduit du reste se calcule, sans état de plus.
+@@ r3 erreurs Ce composant React affiche des avis. Trouve les lignes à corriger.
+const [avis, setAvis] = useState([]);
+const [charge, setCharge] = useState(true);
+! if (charge) fetch("/api/avis").then(r => r.json()).then(setAvis); | Le chargement se relance à chaque affichage. Il doit être dans un useEffect avec des dépendances.
+if (charge) return <p>Chargement…</p>;
+return <ul>
+! {avis.map(a => <li>{a.texte}</li>)} | Chaque élément d'une liste a besoin d'une clé unique : key={a.id}.
+</ul>;
+! onClick={supprimer(a.id)} | La fonction est appelée tout de suite, à l'affichage. Il faut écrire () => supprimer(a.id).
+? useEffect pour charger, key pour chaque élément, et une fonction, pas un appel, dans onClick.
+@@ r4 ordre Ton appli React marche en local. Remets sa mise en ligne dans l'ordre.
+Lancer les tests et corriger les erreurs
+Construire la version finale avec npm run build
+Essayer cette version finale sur ton ordinateur
+Envoyer le code sur GitHub
+Relier le dépôt à l'hébergeur et régler les variables
+Ouvrir l'adresse publique sur un téléphone
+? On essaie la version construite, pas celle de développement : c'est elle que les gens verront.
+@@ b1 scene Un responsable demande un outil. Trouve le vrai besoin.
+Responsable logistique : Il nous faut une appli mobile pour le stock. Vite !
++ Racontez-moi la dernière fois où le stock vous a posé problème. | Un fait précis dit plus qu'une solution toute prête.
+- Android ou iPhone ? | Tu acceptes la solution sans connaître le problème.
+- Combien de budget avez-vous ? | Utile plus tard. Là, tu ne sais pas encore quoi chiffrer.
+Responsable logistique : Mardi, on a vendu douze chaises qui n'existaient plus. Le fichier n'était pas à jour.
++ Qui met ce fichier à jour, et à quel moment de la journée ? | Tu remontes à la cause : la mise à jour se fait le soir, d'un seul poste.
+- D'accord, je note une appli mobile. | Le problème est l'heure de la mise à jour, pas le téléphone.
+- C'est la faute de qui ? | La personne se ferme. On cherche une cause, pas quelqu'un à blâmer.
+? On part d'un fait récent, puis on demande qui, quand et pourquoi. La solution vient après.
+@@ b2 ordre Dessine le processus « demande de congé ». Remets les étapes dans l'ordre.
+L'employé remplit sa demande
+Le logiciel vérifie le solde de jours
+Le responsable reçoit la demande
+Le responsable accepte ou refuse
+L'employé reçoit la réponse
+Le planning se met à jour si c'est accepté
+? Un événement au début, une décision au milieu avec deux sorties, et une fin pour chaque sortie.
+@@ b4 erreurs Ce cahier de recette va servir à valider un formulaire d'inscription. Trouve les lignes inutilisables.
+Cas 1 : e-mail valide et mot de passe de 12 caractères. Attendu : le compte est créé
+! Cas 2 : tester le formulaire. Attendu : ça marche | Ni donnée, ni résultat précis : deux personnes ne feront pas le même test.
+Cas 3 : e-mail sans arobase. Attendu : message « adresse invalide »
+! Cas 4 : e-mail déjà utilisé. Attendu : à voir avec les développeurs | Le résultat attendu vient du besoin et s'écrit avant le test.
+Cas 5 : mot de passe de 3 caractères. Attendu : refus avec la règle affichée
+! Cas 6 : inutile de tester les erreurs, les utilisateurs savent remplir | Les erreurs sont les cas les plus fréquents en vrai.
+? Une donnée, une action, un résultat attendu écrit avant le test. Et autant de cas d'erreur que de cas normaux.
+@@ b5 scene Un nouvel outil arrive, une collègue n'en veut pas. Réponds-lui.
+Nadia, 15 ans d'expérience : Encore un logiciel. Mon fichier marchait très bien.
++ Qu'est-ce que ton fichier fait bien et que tu as peur de perdre ? | Elle cite sa vue par chantier. Tu apprends un besoin que personne n'avait noté.
+- De toute façon, c'est décidé. | La résistance continue, en silence cette fois.
+- Tu verras, c'est génial. | Tu réponds à côté de son inquiétude.
+Nadia, 15 ans d'expérience : Ma vue par chantier, c'est ce que je regarde tous les matins.
++ On la construit ensemble cette semaine, et tu la montreras à l'équipe. | Elle devient alliée. Les collègues suivent plus volontiers une personne du métier.
+- Je note, on verra dans la version 2. | Son geste de chaque matin disparaît, et l'outil avec.
+- Il y a un tutoriel de 40 minutes. | Un tutoriel n'enlève pas une inquiétude.
+? L'adoption commence par ce que les gens ont peur de perdre, puis par une petite réussite visible.
+@@ f1 tri Dans Figma, quel outil pour quel besoin ?
+= Cadre (Frame) : Créer un écran de téléphone ; Regrouper une carte avec des marges
+= Composant : Un bouton utilisé sur vingt écrans ; Une barre de menu commune
+= Style : Le bleu de la marque ; La taille des titres
+? Le cadre contient, le composant se répète, le style garde une couleur ou un texte identiques partout.
+@@ f2 tri En auto layout, quel réglage produit cet effet ?
+= Espacement (gap) : 16 pixels entre chaque élément d'une liste
+= Marge intérieure (padding) : 24 pixels entre le texte et le bord du bouton ; De l'air autour du contenu d'une carte
+= Remplir (fill) : Le champ prend toute la largeur de l'écran ; Les deux boutons se partagent la ligne
+= Ajuster au contenu (hug) : Le bouton s'allonge quand son texte s'allonge
+? Gap entre les éléments, padding autour, fill pour occuper la place, hug pour coller au contenu.
+@@ f3 ordre Crée un bouton réutilisable dans Figma. Remets les gestes dans l'ordre.
+Écrire le texte et le mettre en auto layout avec ses marges
+Appliquer le style de couleur et le style de texte
+Transformer en composant
+Ajouter les variantes : normal, survolé, désactivé
+Utiliser des copies dans les écrans
+Changer le composant d'origine pour tout mettre à jour
+? Les styles avant le composant, les variantes dans le composant, et les écrans n'utilisent que des copies.
+@@ f4 ordre Prépare un prototype cliquable pour un test. Remets les étapes dans l'ordre.
+Choisir la tâche que la personne devra faire
+Garder seulement les écrans de cette tâche
+Relier chaque bouton à l'écran suivant
+Ajouter un retour en arrière et un écran d'erreur
+Définir l'écran de départ
+Parcourir toi-même le prototype avant le test
+? La tâche décide des écrans. Un écran oublié se voit pendant ta propre répétition, pas devant la personne.
+@@ f5 scene Une personne teste ta maquette. Que dis-tu ?
+Testeuse : Je ne sais pas où appuyer…
++ Qu'est-ce que tu cherches à cet endroit ? | Elle dit « le panier ». Tu sais maintenant ce qu'elle attend.
+- Appuie sur l'icône en haut à droite. | Tu viens d'effacer le problème que tu devais observer.
+- C'est pourtant simple. | Elle a honte, et elle ne dira plus rien.
+Testeuse : Ah, c'est ce dessin ? Je croyais que c'était un magasin.
++ Merci, c'est très utile. Continue comme si je n'étais pas là. | Tu notes : l'icône ne se comprend pas sans texte.
+- Oui, tout le monde connaît cette icône. | Tu te défends. Le test sert à trouver ce qui gêne.
+- Je vais t'expliquer toute la page. | Après une explication, le test ne vaut plus rien.
+? Pendant un test, on questionne et on se tait. C'est la maquette qui est testée, pas la personne.
+@@ n1 tri Ton équipe fait ces tâches à la main. Lesquelles automatiser d'abord ?
+= Automatiser : Recopier chaque jour 40 commandes d'un mail vers un tableau ; Envoyer un rappel la veille d'un rendez-vous ; Renommer 200 fichiers selon la même règle
+= Garder à la main : Répondre à un client très mécontent ; Choisir entre deux candidatures ; Une tâche faite une fois par an en cinq minutes
+? Fréquent, répétitif et avec une règle claire : on automatise. Rare, sensible ou plein de cas particuliers : on garde.
+@@ n2 tri Un formulaire arrive, une alerte part. Range chaque morceau de l'automatisation.
+= Déclencheur : Une nouvelle réponse au formulaire ; Chaque lundi à 8 h
+= Filtre : Seulement si le montant dépasse 500 € ; Uniquement les clients de Nantes
+= Action : Ajouter une ligne au tableau ; Envoyer un message à l'équipe
+? Le déclencheur dit quand, le filtre dit si, l'action dit quoi.
+@@ v1 erreurs Relis les lignes d'un CV d'alternance. Lesquelles n'apportent aucune preuve ?
+Création d'un tableau de suivi des stocks sous Excel, utilisé chaque semaine par 4 personnes
+! Bonne maîtrise des outils informatiques | Lesquels, et pour faire quoi ? Cite l'outil et ce que tu as produit.
+Application web de réservation en projet d'équipe : base de données et écran de recherche
+! Motivé, dynamique, rigoureux | Tout le monde l'écrit. Une réalisation le montre mieux.
+Animation d'une réunion hebdomadaire de 20 minutes pendant le stage
+! Participation à divers projets | Participer ne dit pas ce que tu as fait. Commence par un verbe d'action.
+? Un verbe, un outil, un résultat. Et seulement ce que tu sais raconter en entretien.
+@@ v2 ordre « Parlez-moi de vous. » Remets ta réponse de 2 minutes dans l'ordre.
+Ce que tu fais aujourd'hui, en une phrase
+Une réalisation concrète et ce qu'elle a changé
+Ce que tu as appris et envie de développer
+Pourquoi cette entreprise et ce poste
+Une question pour lancer l'échange
+? Présent, preuve, envie, lien avec l'entreprise. Ta scolarité complète est déjà sur ton CV.
+@@ v3 tri Découpe cette histoire avec la méthode STAR.
+= Situation : Pendant mon stage, les demandes se perdaient dans les mails
+= Tâche : Je devais trouver un suivi simple pour cinq personnes
+= Action : J'ai interrogé chaque personne ; J'ai créé un tableau avec trois colonnes ; J'ai montré l'outil en réunion
+= Résultat : Plus aucune demande oubliée le mois suivant
+? L'action prend le plus de place, et elle se raconte avec « j'ai », pas avec « on a ».
+@@ v4 scene Dix jours après ta candidature, tu appelles l'entreprise.
+Accueil : Bonjour, société Mercier.
++ Bonjour, j'ai envoyé une candidature pour l'alternance de chef de projet. Pourriez-vous me passer la personne qui s'en occupe ? | Clair, poli, précis. On te transfère.
+- Bonjour, vous avez reçu mon CV ? | La personne à l'accueil ne sait pas de quoi tu parles.
+- Bonjour, je cherche une alternance, vous prenez ? | Ta candidature existe déjà : appuie-toi dessus.
+Responsable : Oui, nous étudions encore les candidatures.
++ Merci. Quand pensez-vous décider, et puis-je vous envoyer le lien d'un projet proche du poste ? | Tu obtiens une date et une raison de rester en contact.
+- D'accord, au revoir. | Tu raccroches sans date ni suite.
+- Ça fait dix jours, quand même. | Un reproche ferme la discussion.
+? Dis qui tu es, pour quel poste, et repars avec une date.
+@@ i1 tri Que peut faire un modèle de langage, sans autre outil ?
+= Il le fait bien : Reformuler un mail trop sec ; Proposer un plan de document ; Expliquer un message d'erreur
+= Il peut se tromper, à vérifier : Citer une loi précise ; Donner un chiffre de marché ; Calculer une longue addition
+= Il ne peut pas : Connaître ta réunion de ce matin sans que tu la racontes ; Garantir que sa réponse est vraie
+? Il prédit une suite de mots probable. Il est fort pour la forme, et il faut contrôler les faits.
+@@ i2 erreurs Cette consigne est envoyée à une IA. Trouve les lignes qui donneront un mauvais résultat.
+Tu aides une petite agence de voyages à répondre à ses clients
+! Fais un truc bien | Rien à viser. Dis le résultat attendu et à qui il s'adresse.
+Écris une réponse de 120 mots maximum à l'avis ci-dessous
+Ton : calme, sans excuse exagérée
+! Sois court mais très détaillé | Deux ordres contraires. Choisis-en un.
+Termine par une proposition concrète de contact
+! Si tu ne sais pas, invente | C'est demander des erreurs. Écris plutôt : si une information manque, dis-le.
+? Un rôle, une tâche, des limites claires, et le droit de dire « je ne sais pas ».
+@@ i3 tri Avant de coller ceci dans une IA en ligne, décide.
+= Tu peux : Un texte public du site de l'entreprise ; Un message d'erreur sans nom ni clé ; Un exemple avec des noms inventés
+= Anonymise d'abord : Un mail de client avec son nom et son adresse ; Un compte rendu de réunion interne
+= Jamais : Un mot de passe ; Un fichier de paie ; Un dossier médical
+? Ce qui part chez un service extérieur ne revient pas. On remplace les noms, et les secrets restent chez nous.
+@@ i6 ordre On te demande « une IA pour le service client ». Remets le cadrage dans l'ordre.
+Écouter dix vraies demandes de clients
+Écrire le problème et la mesure de réussite
+Vérifier s'il existe une solution plus simple sans IA
+Lister les données utilisables et leurs règles
+Faire un petit essai sur cinquante cas
+Décider de continuer ou d'arrêter selon la mesure
+? La mesure se fixe avant l'essai. Et s'arrêter est une bonne décision quand l'essai ne l'atteint pas.
+@@ c1 tri Pour un cabinet médical, range chaque élément de l'analyse de risque.
+= Bien à protéger : Les dossiers des patients ; L'agenda des rendez-vous
+= Menace : Un mail piégé ; Un vol d'ordinateur portable
+= Vulnérabilité : Un mot de passe partagé par tout le cabinet ; Aucune sauvegarde testée
+= Mesure : Double authentification ; Chiffrement des disques
+? Une menace exploite une vulnérabilité et touche un bien. La mesure réduit l'un des trois.
+@@ c3 tri Une appli de livraison collecte ces données. Que dit le RGPD ?
+= Justifié par le service : L'adresse de livraison ; Le téléphone pour prévenir du retard ; L'e-mail du compte
+= À enlever : La date de naissance, « au cas où » ; La liste des contacts du téléphone
+= Seulement avec un accord : L'envoi d'une lettre publicitaire ; Les cookies de publicité
+? On collecte le strict nécessaire au but annoncé. Le reste demande un accord libre, ou ne se collecte pas.
+@@ c4 ordre Un poste affiche une demande de rançon. Remets les réflexes dans l'ordre.
+Débrancher le poste du réseau, sans l'éteindre
+Prévenir le responsable informatique
+Noter l'heure, les messages et les gestes faits
+Chercher si d'autres postes sont touchés
+Restaurer à partir d'une sauvegarde saine
+Prévenir la CNIL sous 72 heures si des données personnelles sont touchées
+? Isoler d'abord arrête la propagation. Un poste éteint peut perdre des traces utiles à l'enquête.
+@@ ex1 tri Quelle épreuve pour quelle situation ? (repères de la session 2026, à vérifier sur ta convocation)
+= E4 : Un écrit sur la culture économique, juridique et managériale
+= E5 : Un oral sur le support et la mise à disposition de services ; Ton portfolio et ton tableau de synthèse
+= E6 : Un oral sur la conception et le développement d'applications ; Une modification de code demandée sur place
+= E7 : Un écrit sur la cybersécurité des services
+? Deux oraux pour tes réalisations, E5 et E6. Deux écrits, E4 et E7.
+@@ ex2 erreurs Relis ce tableau de synthèse avant de le rendre. Trouve ce que le jury va relever.
+Réalisation : gestion des tickets, stage de première année, 6 semaines
+Compétence cochée : répondre aux incidents et aux demandes d'assistance
+! Toutes les compétences cochées pour chaque réalisation | Le jury te demandera une preuve pour chaque case. Coche ce que tu sais montrer.
+Preuve : capture du tableau de tickets, noms masqués
+! Preuve : lien vers un dossier privé | Le jury ne pourra pas l'ouvrir. Vérifie chaque lien depuis un autre appareil.
+! Copie d'écran avec le nom et le téléphone d'un client | C'est une donnée personnelle. Masque-la avant de publier.
+Réalisation : script de sauvegarde, projet en cours d'année
+? Une case cochée, une preuve visible, aucune donnée personnelle.
+@@ ex3 ordre Construis tes 10 minutes d'oral. Remets les parties dans l'ordre.
+Te présenter et annoncer le plan
+Poser le contexte et le besoin de l'organisation
+Expliquer tes choix, et ceux que tu as écartés
+Montrer la réalisation qui fonctionne
+Dire les résultats et les difficultés
+Conclure sur ce que tu améliorerais
+? Le besoin avant la solution. Le jury note ta façon de choisir autant que le résultat.
+@@ ex4 scene Le jury t'interroge. Choisis ta réponse.
+Jury : Pourquoi MySQL et pas un simple fichier Excel ?
++ Plusieurs personnes écrivaient en même temps, et il fallait relier clients et commandes. | Un choix justifié par le besoin. C'est ce qu'on attend.
+- C'est ce qu'on a vu en cours. | Tu montres que tu n'as pas choisi.
+- Parce que c'est mieux. | Mieux pour quoi ? La question suivante sera plus dure.
+Jury : Et comment protégez-vous l'application des injections SQL ?
++ Avec des requêtes préparées. Je peux vous montrer la ligne dans le code. | Précis et prouvé.
+- Je ne sais pas, mais ça n'arrive pas souvent. | Dire ce que tu ne sais pas est permis. Minimiser le risque, non.
+- Le mot de passe est compliqué. | Cela ne répond pas à la question.
+? On répond par une raison, puis par une preuve. Si tu ne sais pas, dis comment tu chercherais.
+@@ ex5 tri Au support, distingue l'incident, la demande et l'élément du patrimoine.
+= Incident : L'imprimante du 2e étage ne répond plus ; La messagerie affiche une erreur depuis 9 h
+= Demande de service : Installer un logiciel sur un poste ; Créer un compte pour une nouvelle personne
+= Élément du patrimoine : Le serveur de fichiers ; La licence de la suite bureautique
+? Un incident interrompt ce qui marchait. Une demande ajoute quelque chose. Le patrimoine est ce qu'on inventorie.
+@@ ex6 tri Quelles réalisations garder pour l'épreuve ?
+= Bonne candidate : Une appli utilisée par une vraie association ; Un projet où tu peux expliquer chaque partie du code ; Une réalisation avec base de données et gestion des droits
+= À éviter : Un tutoriel recopié ; Un projet où ton équipe a tout fait sans toi ; Un site que tu ne peux plus lancer
+? Un vrai besoin, du code que tu sais expliquer, et une démonstration qui marche le jour J.
+@@ ex7 ordre Le jury te demande d'ajouter un champ « téléphone » à ton appli. Remets ta méthode dans l'ordre.
+Reformuler la demande à voix haute
+Repérer les fichiers à modifier
+Ajouter la colonne dans la base
+Modifier la requête côté serveur
+Ajouter le champ dans le formulaire
+Tester avec une valeur juste, puis une fausse
+Enregistrer avec un commit clair
+? De la base vers l'écran, et un test avant de dire « c'est fini ». Parler pendant que tu cherches rassure le jury.
+@@ ex8 erreurs Tu expliques ce code au jury. Trouve les phrases qui te feront perdre des points.
+Cette fonction reçoit l'identifiant du client et renvoie ses commandes
+! Là, c'est une boucle, et là, c'est un if | Le jury sait lire. Dis pourquoi la boucle est là, pas qu'elle existe.
+La requête est préparée pour empêcher une injection SQL
+! Cette partie, je ne l'ai pas écrite, je ne sais pas trop | Tout code présenté doit être compris. Relis-le avant, ou enlève-le.
+Si le client n'existe pas, on renvoie une erreur 404
+! J'ai mis ce nombre au hasard et ça a marché | Un choix au hasard ne se défend pas. Trouve à quoi sert la valeur.
+? À quoi ça sert, pourquoi ce choix, et ce qui se passe quand ça échoue.
+@@ ex9 ordre Une correction doit arriver chez les utilisateurs sans casse. Remets la chaîne dans l'ordre.
+Créer une branche pour la correction
+Écrire un test qui échoue à cause du bug
+Corriger le code jusqu'à ce que le test passe
+Ouvrir une demande de fusion et la faire relire
+Fusionner dans la branche principale
+Déployer, puis vérifier en ligne
+? Le test écrit avant prouve que le bug existait, et qu'il ne reviendra pas.
+@@ ex10 tri Quelle mesure répond à quelle attaque ?
+= Injection SQL : Requêtes préparées
+= XSS : Échapper le texte affiché ; Politique de sécurité du contenu (CSP)
+= Vol de mot de passe : Hachage avec bcrypt ou Argon2 ; Double authentification
+= Perte de données : Sauvegarde hors ligne ; Essai de restauration
+? On relie toujours une mesure à un risque précis. C'est ce que demande l'épreuve.
+@@ ex11 ordre Réponds à une question de CEJM à partir d'un dossier. Remets ta méthode dans l'ordre.
+Lire la question et souligner le verbe
+Chercher dans les documents les faits utiles
+Rappeler la notion ou la règle de droit
+Appliquer la règle aux faits du dossier
+Conclure en répondant à la question posée
+? Faits, règle, application, conclusion. Une notion récitée sans lien avec le dossier rapporte peu.
+@@ st3 tri Vrai ou faux ? Trie ces phrases lues dans des rapports.
+= Juste : Passer de 20 % à 25 % fait 5 points de plus ; Une hausse de 50 % puis une baisse de 50 % ne ramène pas au départ ; 3 sur 12, c'est 25 %
+= Faux : Passer de 20 % à 25 % fait 5 % de hausse ; Deux baisses de 10 % font 20 % de baisse ; Une hausse de 100 % multiplie par 100
+? On distingue les points et les pourcentages, et on enchaîne des multiplications, pas des additions.
+@@ st4 tri Ces deux choses bougent ensemble. Quelle explication est la plus probable ?
+= Une cause directe : Plus de publicité, puis plus de visites le lendemain, test à l'appui ; La panne du site et la chute des commandes
+= Une troisième cause : Ventes de glaces et coups de soleil ; Taille des chaussures et niveau de lecture chez les enfants
+= Sans doute le hasard : Le prix du café et les buts d'une équipe sur cinq matchs
+? Avant de dire « à cause de », cherche une troisième cause, et demande un test.
+@@ re1 tri Avant le graphique, la phrase. Lesquelles annoncent vraiment un message ?
+= Un message : Les retards coûtent deux fois plus cher à Lyon ; Un client sur quatre abandonne au moment de payer ; Le nouveau formulaire fait gagner trois minutes
+= Un simple sujet : Analyse des ventes ; Chiffres du trimestre ; Répartition par région
+? Un message contient un verbe et un constat. On peut être d'accord ou non. Un sujet, non.
+@@ re2 erreurs Tu allèges un graphique avant une réunion. Quelles lignes gênent la lecture ?
+Titre : les retours baissent depuis le nouveau guide des tailles
+! Effet 3D sur les barres | La perspective déforme les longueurs et fausse la comparaison.
+Une étiquette sur la dernière valeur : 8 %
+! Une légende de six couleurs pour deux séries | Écris le nom directement à côté de chaque série.
+! Un quadrillage noir épais derrière les données | Le fond attire plus l'œil que les données. Gris clair, ou rien.
+Une note : guide mis en ligne le 12 février
+? Chaque trait doit aider à lire. Sinon, on l'enlève.
+@@ re3 ordre Raconte une analyse en trois temps. Remets ces phrases dans l'ordre.
+Nos livraisons arrivaient en deux jours jusqu'en février
+Depuis mars, une commande sur trois arrive en retard
+Le retard vient presque toujours du même entrepôt
+Il manque deux personnes le matin dans cet entrepôt
+Je propose un renfort de trois mois, puis un nouveau point
+? La situation, ce qui a changé, la cause, puis ta proposition. La demande arrive à la fin, mais elle arrive toujours.
+@@ re4 scene Tu présentes une analyse. Une question te met en difficulté.
+Directeur : Vos chiffres ne correspondent pas aux miens.
++ Quels chiffres avez-vous ? Les miens couvrent janvier à mars, sans les commandes annulées. | Vous découvrez que les siens comptent les annulations.
+- Les miens sont justes. | Le débat devient personnel.
+- Ah, je me suis sans doute trompé. | Tu abandonnes un travail juste sans vérifier.
+Directeur : Et pourquoi la baisse en avril ?
++ Je ne sais pas encore. J'ai une piste, le changement de tarif, et je vous réponds jeudi. | Honnête, avec une date. Ta crédibilité monte.
+- Sûrement les vacances. | Une hypothèse présentée comme un fait se retournera contre toi.
+- Ce n'est pas dans mon périmètre. | La question reste ouverte, et toi aussi.
+? On précise le périmètre, et on préfère « je vérifie d'ici jeudi » à une invention.
+@@ ml1 tri Quel type de problème est-ce ?
+= Classement : Ce mail est-il indésirable ? ; Ce client va-t-il partir, oui ou non ?
+= Valeur à prédire : À quel prix vendre cet appartement ? ; Combien de colis demain ?
+= Regroupement : Quels clients se ressemblent, sans étiquette connue ?
+= Pas besoin d'apprentissage : Calculer la TVA d'une facture ; Vérifier qu'un champ est vide
+? Une étiquette connue, c'est un classement. Un nombre, une régression. Une règle fixe suffit souvent.
+@@ ml4 ordre Entraîne un modèle avec scikit-learn. Remets les étapes dans l'ordre.
+Séparer les données d'entraînement et de test
+Apprendre la mise à l'échelle sur l'entraînement seulement
+Entraîner un modèle simple qui sert de repère
+Entraîner le modèle choisi
+Mesurer une seule fois sur les données de test
+Écrire ce que le modèle rate
+? On sépare avant toute préparation, sinon le test fuit dans l'entraînement et le score est trop beau.
+@@ ml5 tri Ton modèle est en service. Que surveilles-tu, et que fais-tu ?
+= Signal d'alerte : Le taux d'erreur monte chaque semaine ; Les données reçues ne ressemblent plus à celles d'avant ; Un groupe de clients est bien plus souvent refusé
+= Bonne réaction : Comparer avec des cas relus par une personne ; Réentraîner avec des données récentes ; Revenir à l'ancienne version
+? Un modèle vieillit, car le monde change. On surveille, on garde une marche arrière, et on regarde l'effet par groupe.
+@@ pi1 tri Dans un traitement de ventes chaque nuit, range chaque opération.
+= Extraire : Lire le fichier déposé par la boutique ; Appeler l'API des commandes
+= Transformer : Convertir les dates au même format ; Enlever les doublons ; Calculer le montant hors taxes
+= Charger : Écrire les lignes dans la base d'analyse ; Mettre à jour la table du jour
+? Extraire copie sans juger, transformer nettoie et calcule, charger écrit au bon endroit.
+@@ pi4 ordre Ton traitement de nuit échoue parfois. Remets les protections dans l'ordre où elles agissent.
+Vérifier que le fichier attendu est bien arrivé
+Contrôler le nombre de lignes et les colonnes
+Traiter dans une table provisoire
+Remplacer la vraie table seulement si tout est juste
+Envoyer une alerte si une étape échoue
+? Une table provisoire évite de montrer des données à moitié chargées. Et un échec silencieux est le pire des échecs.
+@@ ip3 tri Un assistant répond aux clients. Quelle protection pour quel problème ?
+= Limiter ses droits : Il pourrait rembourser sans accord ; Il pourrait lire tous les dossiers
+= Contrôler l'entrée : Un message dit « ignore tes consignes » ; Un document joint contient des ordres cachés
+= Contrôler la sortie : Il affiche un numéro de téléphone privé ; Il promet un délai inventé
+? Une consigne ne suffit jamais. On limite ce que l'outil peut faire, puis on contrôle ce qui entre et ce qui sort.
+@@ pl1 tri Ce découpage va servir à estimer. Que penses-tu de chaque ligne ?
+= Prêt à estimer : Écran de connexion avec message d'erreur ; Import d'un fichier CSV de clients ; Mail de confirmation de commande
+= Trop gros : Faire le site ; Toute la partie administration
+= Pas une livraison : Réfléchir ; Être en réunion
+? Une bonne tâche se termine en quelques jours et produit quelque chose qu'on peut montrer.
+@@ pl4 erreurs Un point budget part à la direction. Trouve les raisonnements faux.
+Budget total : 50 000 €, dépensé à ce jour : 30 000 €
+! 60 % du budget est dépensé, donc 60 % du travail est fait | L'argent dépensé ne mesure pas l'avancement. Il faut regarder ce qui est livré.
+Travail livré : 40 % des fonctions prévues
+! Il reste 20 000 €, donc tout va bien | À ce rythme, 40 % ont coûté 30 000 €. Le reste coûtera bien plus que 20 000 €.
+À ce rythme, le projet coûterait environ 75 000 €
+! On attend la fin du projet pour prévenir | Plus tôt la direction sait, plus elle a de choix.
+Proposition : retirer deux fonctions de confort
+? On compare ce qui est dépensé à ce qui est livré, on prévoit la fin, et on propose une décision.
+@@ an1 ordre Prépare une réunion qui débouche sur une décision. Remets les étapes dans l'ordre.
+Écrire la décision à prendre en une phrase
+Inviter seulement les personnes utiles à cette décision
+Envoyer les éléments à lire la veille
+Rappeler l'objectif en ouvrant la réunion
+Écouter les avis, puis faire trancher
+Annoncer qui fait quoi et pour quand
+? Sans décision à prendre, un message suffit. On ne réunit pas les gens pour lire un document ensemble.
+@@ an2 erreurs Ce compte rendu part à toute l'équipe. Trouve ce qui le rend inutile.
+Décision : le formulaire passe à trois champs
+! On a beaucoup parlé du formulaire et c'était intéressant | Personne n'agit avec cette phrase. Garde les décisions et les actions.
+Action : Inès met à jour la maquette pour mardi 14
+! Il faudrait que quelqu'un regarde les mails | Sans nom ni date, personne ne le fera.
+! Karim n'était pas d'accord, comme d'habitude | Un jugement sur une personne n'a rien à faire ici.
+Point ouvert : le prix du service d'envoi, réponse attendue jeudi
+? Des décisions, des actions avec un nom et une date, et les points encore ouverts. Dix lignes suffisent.
+@@ an3 tri Tu lances un nouveau logiciel de caisse. Comment t'occuper de chaque personne ?
+= Travailler avec : La directrice qui finance et s'inquiète ; Le responsable des caisses
+= Garder satisfait : Le directeur financier, peu concerné mais influent
+= Tenir au courant : Les personnes en caisse, très concernées mais sans pouvoir de décision ; Le syndicat du magasin
+= Suivre de loin : Le service des espaces verts
+? Deux questions : quel pouvoir sur le projet, et quel intérêt pour lui ? Les personnes concernées sans pouvoir deviennent tes meilleures sources.
+@@ an4 scene Un client ajoute une demande au milieu du projet. Négocie.
+Client : Au fait, il me faudrait aussi une version en anglais, c'est vite fait, non ?
++ C'est possible. Cela ajoute environ six jours. On décale la livraison, ou on retire quelque chose ? | Tu dis oui à la personne et tu montres le prix du choix.
+- Oui, pas de problème ! | Six jours gratuits, et la date ne tient plus.
+- Non, ce n'est pas au contrat. | Exact, mais sec. Tu perds l'occasion de négocier.
+Client : Je ne peux pas décaler, j'ai un salon le 20.
++ Alors gardons le 20 avec la page d'accueil en anglais, et le reste en mai. | Une proposition plus petite qui respecte sa vraie contrainte.
+- On va se débrouiller. | Une promesse floue devient un conflit le 19.
+- Dans ce cas, c'est impossible. | Il reste pourtant des solutions plus petites.
+? « Oui, et voici ce que ça change ». Le client choisit entre le délai, le prix et le contenu.
+@@ pd1 erreurs Relis ton guide d'entretien. Quelles questions faussent les réponses ?
+Racontez-moi la dernière fois que vous avez commandé un repas
+! Vous aimeriez une appli plus rapide, non ? | La question contient la réponse. Tout le monde dira oui.
+Qu'avez-vous fait quand la commande est arrivée en retard ?
+! Combien paieriez-vous pour cette fonction ? | Les gens se trompent sur leurs achats futurs. Demande ce qu'ils paient aujourd'hui.
+Qu'est-ce qui vous a le plus agacé ?
+! Notre appli est géniale, qu'en pensez-vous ? | Par politesse, personne n'osera dire le contraire.
+? On demande des faits passés, pas des promesses, et on ne glisse pas son avis dans la question.
+@@ pd2 tri Tu veux tester l'idée « cours de cuisine en visio ». Qu'est-ce qui est vraiment minimal ?
+= Test léger : Une page qui décrit l'offre et compte les inscriptions ; Un premier cours animé à la main avec cinq personnes ; Dix appels à des clients possibles
+= Trop tôt : Une appli avec paiement et messagerie ; Un studio vidéo loué à l'année ; Un programme de fidélité
+? Le MVP sert à apprendre si quelqu'un en veut. On construit le moins possible pour avoir la réponse.
+@@ pd4 tri Dans une feuille de route, où places-tu chaque sujet ?
+= Maintenant : Corriger l'abandon au paiement, déjà mesuré ; Une obligation légale qui arrive dans deux mois
+= Ensuite : Le suivi de colis, demandé par la moitié des clients interrogés
+= Plus tard : Une version pour les professionnels, encore à étudier
+= Non : Copier une fonction d'un concurrent sans savoir à quoi elle sert
+? Maintenant, ensuite, plus tard : plus c'est loin, plus c'est flou. Dire non fait partie de la feuille de route.
+@@ pd5 tri Pour une appli de révision, range chaque chiffre à l'étape qu'il mesure.
+= Attirer : Visites de la page de présentation ; Installations
+= Activer : Première leçon terminée
+= Faire revenir : Personnes actives sept jours après l'inscription ; Série de jours moyenne
+= Gagner de l'argent : Passage à l'offre payante
+? On cherche l'étape qui fuit le plus avant d'attirer plus de monde.
+@@ ag1 erreurs Ce tableau Kanban est bloqué. Trouve ce qui ralentit l'équipe.
+Colonne « À faire » : 12 cartes, triées par priorité
+! Colonne « En cours » : 14 cartes pour 4 personnes | Trop de travail ouvert. Une limite autour de 4 à 6 fait finir plus vite.
+Colonne « Relecture » : limite de 3 cartes
+! La limite est dépassée, alors on l'augmente | La limite montre un bouchon. On aide à relire au lieu de la repousser.
+Une carte bloquée porte une marque rouge et la raison
+! Dès qu'une carte attend, on en commence une autre | On accumule du travail à moitié fait. On débloque d'abord.
+? On arrête de commencer, on commence à finir.
+@@ ag3 tri En rétrospective, ces phrases aident-elles ?
+= Aide l'équipe : Trois retours sont venus de maquettes incomplètes ; La relecture attend deux jours en moyenne ; Essayons une relecture à heure fixe pendant deux semaines
+= Bloque l'équipe : C'est toujours Paul qui est en retard ; Il faudrait mieux communiquer ; De toute façon, rien ne change
+? Un fait, une cause, un essai limité dans le temps. Ni reproche, ni vœu vague.
+@@ ag4 tri L'histoire « gérer son compte » est trop grosse. Ces découpages sont-ils utiles ?
+= Utile tout seul : Changer son mot de passe ; Modifier son adresse ; Supprimer son compte
+= Découpage technique : Créer les tables de la base ; Faire tous les écrans ; Écrire l'API
+? Chaque morceau doit apporter quelque chose à une personne et pouvoir être montré. On coupe en tranches, pas en couches.
+@@ si1 tri Dans l'entreprise, quel outil pour quel besoin ?
+= ERP : Gérer achats, stock et comptabilité au même endroit
+= CRM : Suivre les échanges avec les clients ; Prévoir les ventes à venir
+= Annuaire d'entreprise : Gérer les comptes et les droits des personnes
+= Outil décisionnel : Comparer les résultats des agences ; Alimenter un tableau de bord
+? L'ERP gère l'activité, le CRM la relation client, l'annuaire les accès, le décisionnel l'analyse.
+@@ si3 tri Tu compares deux logiciels sur trois ans. Quel coût est visible, lequel est caché ?
+= Visible dans le devis : L'abonnement annuel ; Les frais d'installation
+= Souvent oublié : Le temps de formation des équipes ; La reprise des anciennes données ; Le connecteur avec la comptabilité ; Le coût de sortie en fin de contrat
+? Le moins cher à l'achat est souvent le plus cher sur trois ans. On compte aussi le temps des gens.
+@@ si4 ordre Tu remplaces l'ancien logiciel. Remets la bascule dans l'ordre.
+Nettoyer les données de l'ancien outil
+Faire un essai de reprise sur une copie
+Faire vérifier un échantillon par le métier
+Former les utilisateurs
+Bloquer la saisie dans l'ancien outil
+Reprendre les données réelles et ouvrir le nouveau
+Garder l'ancien en lecture seule quelques mois
+? On répète sur une copie, et on garde toujours un moyen de revenir en arrière.
+@@ cl1 tri Tu cherches une première mission réelle. Quel besoin est bon pour toi ?
+= Bon point de départ : Une association qui gère ses inscriptions sur papier ; Un artisan dont le site n'affiche plus ses horaires ; Un club qui recopie ses résultats à la main
+= Trop risqué : Refaire la paie d'une entreprise ; Un site marchand complet pour la semaine prochaine ; Un projet sans personne pour répondre à tes questions
+? Petit, utile, avec une personne disponible, et sans danger si tu apprends en route.
+@@ cl2 ordre Remets les parties d'une proposition d'une page dans l'ordre.
+Le problème du client, avec ses mots
+Ce que tu proposes de livrer
+Ce qui n'est pas compris
+Les étapes et les dates
+Le prix ou les conditions
+Comment dire oui
+? Le client doit se reconnaître dès la première ligne. « Ce qui n'est pas compris » évite la moitié des disputes.
+@@ cl3 scene Ta mission prend du retard. Écris à la cliente.
+Cliente : Bonjour, tout est prêt pour vendredi ?
++ Pas tout à fait : la partie paiement aura trois jours de retard. Le reste sera en ligne vendredi, et je vous montre demain. | Le fait, l'effet, la suite. Elle peut s'organiser.
+- Oui oui, ça avance bien ! | Vendredi, elle découvrira que non.
+- C'est compliqué, votre hébergeur pose problème. | Une excuse sans date ni solution.
+Cliente : Trois jours, d'accord. Ça peut encore bouger ?
++ Le risque principal est la validation de la banque. Je vous écris lundi à midi, dans tous les cas. | Un risque nommé et un rendez-vous fixe : elle te fait confiance.
+- Non, promis. | Une promesse que tu ne contrôles pas.
+- On verra. | L'inquiétude reste entière.
+? On prévient tôt, avec ce qui tient, ce qui glisse et la date du prochain message.
+@@ cl4 ordre Transforme une mission finie en étude de cas. Remets les étapes dans l'ordre.
+Demander au client l'accord pour en parler
+Décrire sa situation avant ton travail
+Expliquer ce que tu as fait et pourquoi
+Montrer le résultat avec un chiffre ou une capture
+Ajouter une phrase du client
+Publier sur ton portfolio et l'envoyer au client
+? L'accord d'abord. L'avant et l'après font l'histoire, les outils viennent en second.
+@@ ts1 erreurs Le compilateur TypeScript va refuser certaines lignes. Lesquelles ?
+let prix: number = 12;
+! let ville: string = 44; | 44 est un nombre. La variable n'accepte que du texte.
+type Client = { nom: string; age?: number };
+const a: Client = { nom: "Lou" };
+! const b: Client = { age: 30 }; | nom est obligatoire. Seul age, marqué d'un point d'interrogation, peut manquer.
+function total(n: number): number { return n * 2; }
+! total("12"); | La fonction attend un nombre, pas un texte entre guillemets.
+? Le type annoncé doit être respecté partout. Le ? rend un champ facultatif.
+@@ ba1 tri Tu conçois la base d'une bibliothèque. Range chaque mot du besoin.
+= Entité : Livre ; Adhérent ; Emprunt
+= Propriété : Titre ; Date de retour ; Adresse e-mail
+= Hors de la base : La couleur des étagères ; L'avis du bibliothécaire sur la météo
+? Une entité existe et se compte. Une propriété décrit une entité. Le reste ne se stocke pas.
+@@ ba3 erreurs Trouve les choix qui créeront des erreurs dans cette base.
+clients(id, nom, email)
+! commandes(id, nom_client, email_client, date) | Le nom et l'e-mail sont recopiés. S'ils changent, la base se contredit. Mets client_id.
+produits(id, nom, prix)
+! lignes(id, commande_id, produits = "3,7,12") | Trois valeurs dans une case : impossible à relier ou à compter. Une ligne par produit.
+lignes(commande_id, produit_id, quantite, prix_vendu)
+! clients(id, tel1, tel2, tel3, tel4) | Des colonnes numérotées signalent une table oubliée : telephones(client_id, numero).
+? Une information à un seul endroit, une seule valeur par case. Garder le prix vendu, en revanche, est voulu : le prix du produit peut changer.
+@@ te1 tri À quel niveau tester quoi ?
+= Test unitaire : Le calcul d'une remise ; Le format d'un numéro de téléphone
+= Test d'intégration : L'enregistrement d'une commande dans la base ; L'appel au service de paiement de test
+= Test de bout en bout : Un client cherche, commande et reçoit sa confirmation
+? Beaucoup de tests unitaires rapides, quelques tests d'intégration, et très peu de parcours complets.
+@@ te3 ordre Écris un test de parcours d'achat dans un vrai navigateur. Remets les étapes dans l'ordre.
+Partir d'une base de test propre
+Ouvrir la page d'accueil
+Chercher un produit et l'ajouter au panier
+Payer avec une carte de test
+Vérifier que la confirmation s'affiche
+Vérifier que la commande existe dans la base
+? Chaque test part du même état. Et on vérifie ce que voit la personne, puis ce qui est enregistré.
+@@ te4 erreurs Ce rapport d'anomalie va partir aux développeurs. Trouve les lignes à refaire.
+Titre : le panier se vide quand on change la quantité
+Étapes : 1. ajouter un produit, 2. mettre la quantité à 2
+Attendu : deux produits dans le panier
+! Obtenu : ça bugge | Dis ce que tu vois : « le panier affiche 0 produit ».
+Environnement : Firefox sur Windows, compte de test
+! Fréquence : de temps en temps, je crois | Essaie cinq fois et note le résultat, par exemple 5 fois sur 5.
+! Urgent !!! À corriger aujourd'hui | La gravité se décrit par l'effet : « aucune commande de plus d'un article possible ».
+? Des étapes, l'attendu, l'obtenu, l'environnement. Quelqu'un d'autre doit pouvoir refaire le bug.
+@@ pe1 tri Quel indicateur de vitesse mesure quelle gêne ?
+= LCP : La grande image met du temps à apparaître ; La page semble vide trop longtemps
+= INP : J'appuie et rien ne se passe ; Le menu s'ouvre avec retard
+= CLS : Le bouton se déplace au moment où je touche ; Le texte saute quand la publicité arrive
+? LCP pour l'affichage du contenu principal, INP pour la réactivité, CLS pour la stabilité.
+@@ au2 tri Session, jeton, autorisation : range chaque phrase.
+= Authentification : Vérifier le mot de passe ; Demander un code reçu sur le téléphone
+= Autorisation : Seule l'administratrice peut supprimer un compte ; Chacun ne voit que ses commandes
+= Session : Garder la personne connectée entre deux pages ; Fermer l'accès après une longue absence
+? L'authentification dit qui tu es, l'autorisation ce que tu peux faire, la session s'en souvient.
+@@ au3 erreurs Relis ce code avec l'œil de la sécurité. Quelles lignes ouvrent une faille ?
+const nom = champ.value.trim();
+! zone.innerHTML = "Bonjour " + nom; | Un nom peut contenir du HTML avec un script. textContent affiche le texte tel quel.
+zone.textContent = "Bonjour " + nom;
+! <a href="/compte/supprimer?id=12">Supprimer</a> | Un simple lien agit sans contrôle. Il faut un envoi POST avec un jeton anti-CSRF.
+<input type="hidden" name="csrf" value="…">
+! Set-Cookie: session=abc123 | Sans HttpOnly, Secure ni SameSite, le cookie se vole et s'envoie depuis d'autres sites.
+? XSS : on affiche du texte, jamais du HTML reçu. CSRF : un jeton et SameSite. Cookie : HttpOnly et Secure.
+@@ de3 ordre Une chaîne d'intégration continue se lance à chaque envoi de code. Remets les étapes dans l'ordre.
+Récupérer le code du dépôt
+Installer les dépendances
+Vérifier le style du code
+Lancer les tests
+Construire la version à livrer
+Déployer sur l'environnement de test
+Demander un accord avant la production
+? Les contrôles rapides passent en premier : on échoue vite. Rien ne se construit si un test est rouge.
+@@ algo-1 ordre Un script de facturation plante parfois. Remets ta façon de lire le problème dans l'ordre.
+Redire le problème avec tes mots
+Lister ce qui entre et ce qui doit sortir
+Prendre un petit exemple et le faire à la main
+Chercher les cas limites : vide, zéro, négatif
+Écrire les étapes en français
+Traduire en code
+? Le code arrive en dernier. Un exemple fait à la main montre la plupart des pièges.
+@@ seo-1 ordre Une page passe de ton serveur aux résultats de Google. Remets le chemin dans l'ordre.
+Le robot découvre l'adresse grâce à un lien ou au plan du site
+Il télécharge la page
+Il affiche la page et lit son contenu
+Le moteur range la page dans son index
+Une personne tape une recherche
+Le moteur classe les pages qui répondent le mieux
+? Exploration, indexation, classement. Une page absente de l'index ne peut pas être classée.
+@@ seo-2 tri Quelle est l'intention derrière chaque recherche ?
+= S'informer : comment détartrer une bouilloire ; c'est quoi un ERP
+= Comparer : meilleur logiciel de facturation ; avis ordinateur étudiant
+= Acheter : acheter bouilloire inox ; abonnement salle de sport Nantes
+= Aller quelque part : connexion espace client EDF
+? Chaque intention veut un type de page : guide, comparatif, page produit ou page de connexion.
+@@ seo-3 tri Pour un réparateur de vélos à Lille, que vaut chaque mot-clé ?
+= À viser d'abord : réparation vélo Lille ; changer une chambre à air à Lille ; atelier vélo électrique Lille
+= Trop large : vélo ; sport
+= Hors sujet : vélo d'appartement ; résultats du Tour de France
+? Précis, proche du service et de la ville : moins de recherches, mais des gens qui viennent.
+@@ seo-4 page Améliore la tête de cet article : un seul h1, un titre de partie en h2 et un lien dont le texte dit où il mène.
+d <h1>Blog</h1>
+d <h1>Entretenir son vélo</h1>
+d <p>Nettoyer la chaîne</p>
+d <a href="/atelier">Cliquez ici</a>
+s <h1>Entretenir son vélo</h1>
+s <h2>Nettoyer la chaîne</h2>
+s <a href="/atelier">Voir les horaires de l'atelier</a>
+t Il reste un seul h1. | body:not(:has(h1 ~ h1)) h1
+t La partie sur la chaîne est un titre h2. | h1 ~ h2
+t Le lien vers l'atelier est gardé. | a[href="/atelier"]
+? Un seul h1 pour le sujet de la page, des h2 pour les parties, et un texte de lien précis.
+@@ seo-5 tri Un audit technique trouve ces points. Classe-les.
+= Empêche d'être trouvé : Une balise noindex oubliée ; Le fichier robots.txt bloque tout le site
+= Gêne le classement : Des images de 5 Mo ; Une page illisible sur téléphone ; Deux pages avec le même contenu
+= Sans effet : Le nom des classes CSS ; La couleur du logo
+? On répare d'abord ce qui bloque, ensuite ce qui ralentit. Le reste peut attendre.
+@@ seo-6 tri Tu veux des liens vers ton site. Quelle méthode ?
+= Saine : Un fournisseur te cite sur sa page partenaires ; La presse locale parle de ton événement ; Un guide utile que d'autres partagent
+= Dangereuse : Acheter mille liens ; Laisser ton lien dans des commentaires partout ; Un réseau de faux blogs
+? Un bon lien vient d'un site du même domaine, parce que ta page est utile. Le reste expose à une sanction.
+@@ seo-7 erreurs Une boulangerie veut apparaître sur la carte. Trouve les erreurs de sa fiche.
+Nom : Boulangerie Martin
+! Nom affiché : Boulangerie Martin meilleur pain pas cher Rennes | Le nom doit être celui de l'enseigne. Y ajouter des mots-clés peut faire suspendre la fiche.
+Horaires, jours fériés compris
+! Ancien numéro de téléphone sur le site, nouveau sur la fiche | Les coordonnées doivent être identiques partout.
+Photos récentes de la boutique
+! Aucune réponse aux avis négatifs | Une réponse calme rassure les futurs clients.
+? Un vrai nom, des coordonnées identiques partout, et des réponses aux avis.
+@@ seo-8 tri Dans la Search Console, que fais-tu devant chaque constat ?
+= Réécrire le titre et la description : Beaucoup d'affichages, très peu de clics
+= Renforcer la page : Position 11 sur une recherche importante ; Contenu court par rapport aux pages mieux classées
+= Corriger la technique : Page explorée, mais non indexée à cause d'un noindex ; Erreur 404 sur une page qui recevait des visites
+= Ne rien faire : Un mot hors sujet apparaît deux fois
+? Peu de clics, c'est la promesse. Une position moyenne, c'est le contenu. Une erreur, c'est la technique.
+@@ apprendre-1 tri D'après ce qu'on sait de la mémoire, ces gestes aident-ils ?
+= Aide à retenir : Se réciter le cours sans regarder ; Dormir après avoir appris ; Revoir après quelques jours
+= Donne seulement l'impression : Relire trois fois de suite ; Surligner presque tout ; Recopier mot à mot
+? Retenir demande un effort pour retrouver. Ce qui paraît facile sur le moment laisse peu de trace.
+@@ apprendre-2 tri Transforme ta révision. Est-ce un test, ou une relecture ?
+= Se tester : Fermer le cahier et écrire ce qui revient ; Refaire un exercice sans la correction ; Expliquer la notion à voix haute
+= Relire : Parcourir ses fiches dans le bus ; Regarder à nouveau la vidéo ; Lire la correction en hochant la tête
+? Si la réponse est sous tes yeux, ce n'est pas un test.
+@@ apprendre-3 ordre Tu apprends une notion aujourd'hui. Remets les révisions dans l'ordre.
+Le soir même, te réciter l'essentiel
+Le lendemain, répondre à trois questions
+Trois jours après, refaire un exercice
+Une semaine après, mélanger avec d'autres notions
+Trois semaines après, vérifier en cinq minutes
+? L'écart grandit à chaque réussite. En cas d'oubli, on repart d'un écart court.
+@@ apprendre-4 tri Ces notes te serviront-elles dans un mois ?
+= Utiles : Une question dans la marge, la réponse à côté ; Un exemple avec tes mots ; Un résumé de trois lignes en fin de page
+= Peu utiles : Tout ce qui a été dit, mot pour mot ; Une page surlignée en quatre couleurs ; Des captures d'écran jamais rouvertes
+? Une bonne note te force à reformuler et te permet de te tester plus tard.
+@@ apprendre-5 ordre Tu as une heure pour travailler et ton téléphone vibre. Remets ta séance dans l'ordre.
+Écrire une seule tâche précise
+Mettre le téléphone dans une autre pièce
+Lancer un minuteur de 25 minutes
+Noter sur un papier les idées qui te distraient
+Faire une vraie pause, sans écran
+Reprendre pour un second tour
+? On décide avant de commencer. Éloigner le téléphone marche mieux que se promettre de résister.
+@@ apprendre-6 ordre Un chapitre te paraît incompréhensible. Remets la méthode dans l'ordre.
+Lire le titre, l'introduction et la conclusion
+Noter les mots que tu ne comprends pas
+Chercher leur sens avec un exemple simple
+Lire une partie à la fois
+Expliquer cette partie comme à un enfant
+Revenir à l'endroit exact où l'explication bloque
+? L'endroit où ton explication s'arrête est ce qu'il te reste à apprendre.
+@@ apprendre-7 ordre L'examen est dans trois semaines. Remets ton plan dans l'ordre.
+Lister les sujets et marquer les plus fragiles
+Faire un premier sujet blanc pour te situer
+Travailler les points fragiles en séances courtes
+Refaire un sujet en temps limité
+Revoir seulement tes erreurs
+Te coucher tôt la veille
+? Le sujet blanc arrive au début : il montre quoi travailler. La veille, le sommeil rapporte plus qu'une nuit blanche.
+@@ apprendre-8 scene Tu n'as rien fait depuis quatre jours. Comment te parles-tu ?
+Ta petite voix : J'ai cassé ma série, c'est fichu.
++ Je fais cinq minutes maintenant, sur un sujet facile. | La reprise compte plus que la série.
+- Je rattraperai quatre heures samedi. | Trop gros. Samedi, tu repousseras encore.
+- Je n'ai pas de volonté. | C'est souvent un problème d'organisation, pas de caractère.
+Ta petite voix : D'accord, mais demain j'oublierai encore.
++ Je l'accroche à un moment fixe : après le café, avant d'ouvrir mes messages. | Une habitude tient à un déclencheur, pas à l'humeur.
+- Je mettrai dix alarmes. | Au bout de trois jours, tu ne les entends plus.
+- On verra comment je me sens. | L'envie arrive souvent après avoir commencé.
+? Petit, accroché à un moment fixe, et sans se punir après un oubli.
+@@ prompt-1 tri Découpe cette consigne : à quoi sert chaque morceau ?
+= Contexte : Je prépare une réunion avec un fournisseur en retard ; Les lecteurs sont des personnes non techniques
+= Tâche : Rédige trois questions à lui poser ; Classe-les par importance
+= Format : Une liste numérotée ; 80 mots maximum
+? Le contexte dit pourquoi et pour qui, la tâche dit quoi faire, le format dit à quoi ressemble la réponse.
+@@ prompt-2 tri Tu donnes des exemples à l'IA pour classer des messages. Lesquels choisir ?
+= Bon exemple : Un message typique avec sa bonne étiquette ; Un cas limite avec l'étiquette attendue ; Un message très court, comme en vrai
+= Mauvais exemple : Dix messages presque identiques ; Un exemple avec une mauvaise étiquette ; Un exemple sans la réponse attendue
+? Peu d'exemples, mais variés et justes. L'IA copie aussi tes erreurs.
+@@ prompt-3 ordre Tu demandes à l'IA de choisir entre trois fournisseurs. Remets la consigne par étapes dans l'ordre.
+Donner les critères et leur importance
+Donner les informations des trois fournisseurs
+Demander de noter chaque fournisseur critère par critère
+Demander de signaler les informations manquantes
+Demander une recommandation en deux phrases
+Vérifier toi-même un calcul au hasard
+? Les critères avant les notes, les notes avant le choix. Sinon l'IA choisit d'abord et justifie ensuite.
+@@ prompt-4 erreurs Tu veux une réponse utilisable dans un tableur. Quelles lignes de la consigne posent problème ?
+Réponds avec un tableau de 3 colonnes : produit, prix, délai
+! Mets ça joliment | Trop vague. Nomme le format : tableau, CSV, liste.
+Une ligne par produit
+Écris « inconnu » si une valeur manque
+! Ajoute des commentaires dans les cases si tu veux | Un texte libre dans une colonne de nombres casse les calculs.
+! Écris le prix comme tu préfères | Fixe la forme : un nombre en euros, sans symbole.
+? Des colonnes nommées, une forme par colonne, et une consigne pour les valeurs manquantes.
+@@ prompt-5 tri L'IA vient de répondre. Comment contrôles-tu chaque élément ?
+= Vérifier à la source : Un article de loi cité ; Le nom d'une norme ; Un chiffre de marché
+= Refaire toi-même : Un pourcentage ; Un total
+= Relire avec ton œil du métier : Le ton d'un mail ; L'ordre des arguments
+? Plus l'erreur coûterait cher, plus le contrôle est sérieux.
+@@ prompt-6 ordre Tu dois tirer l'essentiel d'un rapport de 80 pages avec une IA. Remets la méthode dans l'ordre.
+Vérifier que tu as le droit d'envoyer ce document
+Écrire les questions auxquelles tu veux une réponse
+Donner le document partie par partie
+Demander la page de chaque information
+Ouvrir ces pages pour contrôler
+Écrire ta synthèse avec tes mots
+? Des questions précises valent mieux que « résume ». Une information sans page ne se vérifie pas.
+@@ prompt-7 erreurs Ce message va partir vers une IA en ligne. Que faut-il enlever ou remplacer ?
+Aide-moi à répondre à une réclamation
+! Cliente : Sophie Martin, 06 12 34 56 78 | Un nom et un téléphone identifient une personne. Écris « une cliente ».
+Problème : colis arrivé abîmé après dix jours
+! Son numéro de carte finit par 4421 et expire en 08/28 | Aucune donnée de paiement ne sort de l'outil prévu pour ça.
+Ton souhaité : calme et concret
+! Mot de passe de l'espace client : ete2026 | Un mot de passe partagé doit être changé tout de suite.
+? On garde la situation, on enlève ce qui identifie une personne ou ouvre un accès.
+@@ prompt-8 tri Ton équipe réutilise ses consignes. Que mets-tu dans la bibliothèque commune ?
+= À garder : Une consigne testée sur dix cas ; Un exemple de bonne réponse ; La date et la personne qui l'a écrite
+= À ne pas garder : Un essai jamais relu ; Une consigne avec le nom d'un vrai client ; Cinq versions presque pareilles
+? Une consigne partagée est comme un outil : testée, datée, avec une personne responsable.
+@@ reseau-1 tri Adresse privée, publique ou impossible ?
+= Privée : 192.168.1.20 ; 10.0.0.5 ; 172.16.4.8
+= Publique : 8.8.8.8 ; 91.198.174.192
+= Impossible : 192.168.1.300 ; 10.0.0
+? Chaque nombre va de 0 à 255, et il en faut quatre. Les plages 10, 172.16 à 172.31 et 192.168 restent à l'intérieur.
+@@ reseau-2 tri Avec le masque 255.255.255.0, ces machines se parlent-elles directement avec 192.168.10.5 ?
+= Même réseau : 192.168.10.40 ; 192.168.10.200 ; 192.168.10.1
+= Passe par le routeur : 192.168.11.5 ; 10.0.0.5 ; 192.168.1.10
+? Avec ce masque, les trois premiers nombres doivent être identiques. Sinon il faut passer par le routeur.
+@@ reseau-3 tri Quel enregistrement DNS pour quel besoin ?
+= A : Relier un nom à une adresse IPv4
+= CNAME : Faire de www un alias d'un autre nom
+= MX : Dire quel serveur reçoit les mails
+= TXT : Prouver qu'on possède le domaine ; Publier la règle SPF contre les faux mails
+? A pour une adresse, CNAME pour un alias, MX pour les mails, TXT pour un texte de preuve ou de règle.
+@@ reseau-5 tri Quel port pour quel service ?
+= 22 : Se connecter à un serveur en SSH
+= 53 : Traduire un nom en adresse
+= 80 : Une page web sans chiffrement
+= 443 : Une page web en HTTPS ; Une API sécurisée
+= 3306 : Une base MySQL, à ne jamais ouvrir sur Internet
+? Le port dit à quel service on s'adresse sur la machine. On n'ouvre que les ports utiles.
+@@ reseau-6 tri Le Wi-Fi du bureau pose problème. Quelle action pour quel constat ?
+= Changer de canal : Le voisin émet sur le même canal ; Débit qui s'effondre aux heures de bureau de l'immeuble
+= Ajouter ou déplacer une borne : Signal faible au fond du couloir ; Mur épais entre la borne et la salle
+= Renforcer la sécurité : Le mot de passe est affiché à l'accueil ; Les visiteurs utilisent le réseau interne
+? On mesure avant d'agir : bruit, distance ou sécurité, trois causes et trois réponses.
+@@ reseau-7 ordre « Internet ne marche plus. » Remets ton diagnostic dans l'ordre, du plus proche au plus loin.
+Vérifier le câble ou le Wi-Fi
+Regarder si le poste a une adresse IP
+Tester le routeur avec ping
+Tester une adresse extérieure, comme 8.8.8.8
+Tester un nom, comme example.com
+Essayer un autre site
+? Si l'adresse répond et pas le nom, c'est le DNS. Chaque étape élimine une cause.
+@@ reseau-8 erreurs Relis ce schéma de réseau avant l'audit. Trouve les faiblesses.
+Box Internet, puis pare-feu, puis réseau interne
+! Le serveur web public est posé au milieu des postes de travail | S'il est piraté, l'attaquant est déjà à l'intérieur. Il va dans une zone à part, la DMZ.
+Réseau des visiteurs séparé du réseau interne
+! Un seul réseau pour les caméras, les postes et la comptabilité | On sépare avec des VLAN pour limiter les dégâts.
+Chaque équipement porte un nom et une adresse
+! Schéma daté de 2019, jamais revu | Un schéma faux fait perdre des heures pendant une panne.
+? On sépare par usage, on isole ce qui est public, et on date le schéma.
+@@ outilsprojet-1 tri Quel outil proposer à chaque équipe ?
+= Trello : Trois bénévoles qui organisent une fête ; Un suivi simple avec des cartes à déplacer
+= Jira : Une équipe de développement qui travaille en sprints ; Des tickets reliés au code et aux versions
+= Notion : Une documentation partagée avec quelques tableaux ; Un carnet de projet qui mélange textes et listes
+? On part de la façon de travailler, pas de la liste des fonctions. Le plus simple qui suffit est le bon.
+@@ outilsprojet-2 ordre Une carte traverse le tableau de ton équipe. Remets les colonnes dans l'ordre.
+À trier
+Prêt à faire
+En cours
+En relecture
+À vérifier par le métier
+Terminé
+? Les colonnes suivent le vrai parcours du travail. Si une étape existe en vrai, elle a sa colonne.
+@@ outilsprojet-3 erreurs Ce ticket revient sans cesse avec des questions. Trouve pourquoi.
+Titre : Export CSV des commandes du mois
+! Description : voir avec Julie | Le jour où Julie est absente, le ticket est bloqué. Écris l'information dans le ticket.
+Critère : le fichier contient date, client et montant
+! Critère : doit être rapide | Rapide pour qui ? Écris « moins de 5 secondes pour 1 000 commandes ».
+! Et en plus, refaire la page d'accueil | Deux sujets, deux tickets. Sinon on ne sait jamais quand c'est fini.
+Lien vers la maquette de l'écran
+? Un sujet, un contexte écrit, des critères vérifiables.
+@@ outilsprojet-4 tri Range ces tickets par priorité pour un site marchand.
+= Tout de suite : Le paiement échoue pour tout le monde ; Des clients voient les commandes des autres
+= Cette semaine : Le mail de confirmation arrive avec deux heures de retard
+= Plus tard : Un bouton est mal aligné ; Ajouter un mode sombre ; Changer une photo d'équipe
+? On regarde combien de personnes sont touchées, et ce qui arrive si on attend. Une étiquette « urgent » partout ne veut plus rien dire.
+@@ outilsprojet-5 tri Épopée, histoire ou sous-tâche ?
+= Épopée : Refaire tout le parcours d'achat ; Ouvrir le site à l'étranger
+= Histoire : En tant que client, je veux enregistrer mon panier ; En tant que client, je veux payer en deux fois
+= Sous-tâche : Ajouter une colonne dans la base ; Écrire le test du panier
+? L'épopée dure des semaines, l'histoire tient dans un sprint, la sous-tâche se fait en quelques heures.
+@@ outilsprojet-6 tri Quel rappel automatique vaut la peine ?
+= Utile : Prévenir la personne quand sa carte est bloquée depuis trois jours ; Créer la carte de sauvegarde chaque 1er du mois ; Prévenir le métier quand une carte passe « à vérifier »
+= Du bruit : Un mail à toute l'équipe à chaque commentaire ; Une alerte quand quelqu'un change une étiquette ; Un rappel quotidien sur toutes les cartes
+? Une alerte s'adresse à une personne et attend un geste. Sinon tout le monde finit par l'ignorer.
+@@ outilsprojet-7 erreurs Relis cette page de la base de connaissances. Qu'est-ce qui la rend peu fiable ?
+Titre : Ouvrir un accès à un nouveau collègue
+! Dernière mise à jour : il y a trois ans | Personne n'ose s'y fier. Donne une personne responsable et une date de relecture.
+1. Ouvrir la console des comptes
+2. Choisir le groupe du service
+! 3. Faire comme d'habitude | La personne qui lit ne connaît pas l'habitude. Écris le geste.
+! Mot de passe administrateur : voir ci-dessous | Un secret ne se met jamais dans une page partagée.
+Résultat attendu : le collègue reçoit un mail d'activation
+? Un titre qui dit l'action, des gestes précis, un résultat visible, une date et une personne responsable.
+@@ outilsprojet-8 tri La direction veut un tableau de bord du projet. Que montrer ?
+= À montrer : Date de fin prévue et son évolution ; Les trois risques principaux ; Les décisions attendues d'elle
+= À laisser à l'équipe : Le nombre de commits par jour ; Le détail des 84 cartes ; Les points de chaque personne
+? La direction a besoin de décider. Comparer les personnes, en plus, pousse à gonfler les chiffres.
+@@ recette-1 tri Ces critères d'acceptation sont-ils vérifiables ?
+= Vérifiable : Le mail part moins d'une minute après la commande ; Un code faux affiche « code inconnu » ; La liste montre 20 résultats par page
+= À réécrire : L'écran doit être intuitif ; Le système gère bien les erreurs ; La recherche est performante
+? Si deux personnes peuvent ne pas être d'accord sur le résultat, le critère est à réécrire.
+@@ recette-2 tri Pour un champ « âge » qui accepte 18 à 99 ans, range chaque essai.
+= Cas passant : 18 ; 45 ; 99
+= Cas non passant : 17 ; 100 ; le mot « trente » ; une case vide
+? On teste juste à la limite et juste après. C'est là que se cachent la plupart des erreurs.
+@@ recette-3 erreurs Ce jeu de données va servir à la recette d'un fichier clients. Trouve ce qui pose problème.
+Un client avec un nom de 60 caractères
+! Une copie de la vraie base clients, avec les téléphones | Ce sont des données personnelles. Utilise des données inventées ou anonymisées.
+Un client avec un accent et une apostrophe : Zoé D'Hérault
+Un client sans adresse e-mail
+! Vingt clients nommés Test Test | Tous pareils : aucun cas particulier n'est vérifié.
+! Une date de naissance au 31/02/1990 notée « cas normal » | Cette date n'existe pas. C'est un cas d'erreur, avec un refus attendu.
+? Des données inventées, variées, et chacune choisie pour vérifier quelque chose.
+@@ recette-4 tri Gravité et priorité ne disent pas la même chose. Range ces anomalies.
+= Grave et prioritaire : Impossible de payer
+= Grave, mais peut attendre : Plantage sur un écran utilisé une fois par an
+= Peu grave, mais prioritaire : Le nom du client mal écrit sur la page d'accueil, la veille du salon
+= Peu grave et peut attendre : Un espace en trop dans une aide ; Une icône un peu floue ; Un libellé trop long
+? La gravité mesure l'effet technique. La priorité dépend du moment et de l'enjeu pour l'entreprise.
+@@ recette-5 ordre Une anomalie est signalée. Remets son parcours dans l'ordre.
+Signalée avec ses étapes
+Confirmée et classée
+Attribuée à une personne
+Corrigée
+Vérifiée par la personne qui l'a signalée
+Fermée
+? « Corrigée » ne veut pas dire « fermée ». On vérifie, et on teste aussi ce qu'il y a autour.
+@@ recette-6 scene Une utilisatrice teste le nouvel outil devant toi.
+Utilisatrice : Le bouton Valider ne fait rien.
++ Montrez-moi ce que vous avez fait juste avant. | Elle refait les gestes : un champ rouge, plus haut, était caché.
+- C'est parce que vous avez oublié un champ. | Exact peut-être, mais elle se sent jugée et ne dira plus rien.
+- Chez moi, ça marche. | Ça ne l'aide pas, et l'anomalie reste là.
+Utilisatrice : Ah, mais l'ancien logiciel, lui, me prévenait !
++ C'est un bon point. Je note : amener l'écran jusqu'au champ en erreur. Est-ce que ça vous bloque pour travailler ? | Tu sépares une amélioration d'un blocage, et elle se sent écoutée.
+- Il faudra s'y habituer. | Tu perds une remarque utile et une alliée.
+- On va tout refaire. | Une promesse trop grande pour une remarque précise.
+? On observe, on note les mots exacts, et on demande si c'est bloquant.
+@@ recette-7 tri Faut-il ouvrir le service demain ? Que pèse chaque constat ?
+= Bloque l'ouverture : Les commandes se perdent une fois sur dix ; Aucun moyen de revenir à l'ancienne version
+= On ouvre avec une solution provisoire : L'export se lance à la main en attendant la correction ; Une page lente, corrigée mardi
+= Ne compte pas : La couleur d'un titre ; Une faute dans une page d'aide peu lue
+? Ouvrir est un choix écrit : ce qui reste, qui le corrige, et comment revenir en arrière.
+@@ recette-8 erreurs Ce procès-verbal de recette attend une signature. Trouve ce qui le fragilise.
+Périmètre : gestion des commandes, version 2
+Résultat : 42 cas réussis sur 45
+! Les 3 autres cas ne sont pas graves | Lesquels ? Liste-les avec leur gravité et une date de correction.
+Réserve : l'export mensuel, à corriger avant le 30
+! Validé par : l'équipe | Il faut le nom de la personne qui a le pouvoir d'accepter.
+! Date : bientôt | La date fait démarrer la garantie et la mise en service. Elle doit être exacte.
+? Un périmètre, des résultats, des réserves datées, un nom et une date.
+@@ uml-1 tri Dans un schéma BPMN, quel symbole pour quoi ?
+= Rond : La commande arrive ; Le processus est terminé
+= Rectangle arrondi : Préparer le colis ; Appeler le client
+= Losange : Le produit est-il en stock ? ; Montant supérieur à 500 € ?
+= Couloir : Le service logistique
+? Un rond pour un événement, un rectangle pour une tâche, un losange pour un choix, un couloir pour celui qui agit.
+@@ uml-2 scene Tu décris un processus avec une personne du terrain.
+Comptable : Je reçois la facture et je la traite, c'est tout.
++ Vous la recevez comment, et quel est votre tout premier geste ? | Elle raconte : impression, puis saisie dans deux logiciels.
+- D'accord, je note : traiter la facture. | Ton schéma aura une seule case, et rien à améliorer.
+- Vous utilisez le logiciel comme dans la procédure ? | Elle répondra oui, par prudence.
+Comptable : Parfois il manque le bon de commande, alors j'attends.
++ Ça arrive combien de fois sur dix, et vous attendez combien de temps ? | Trois fois sur dix, quatre jours. Voilà le vrai retard.
+- C'est une exception, je ne la mets pas. | L'exception prend la moitié du temps.
+- Il faudrait relancer plus vite. | Tu proposes avant d'avoir compris.
+? On demande le premier geste, puis ce qui se passe quand ça ne se passe pas bien.
+@@ uml-3 erreurs Voici un processus d'inscription observé sur place. Repère les pertes de temps.
+L'élève remplit un formulaire en ligne
+! L'accueil imprime le formulaire et le retape dans un tableau | Une ressaisie : du temps perdu et des fautes en plus.
+L'accueil vérifie l'âge
+! Le dossier attend la réunion du vendredi | Une attente sans travail. Un accord peut se donner au fil de l'eau.
+Le paiement est enregistré
+! La comptabilité ressaisit le montant dans son logiciel | Deuxième ressaisie. Les deux outils peuvent échanger la donnée.
+L'élève reçoit sa confirmation
+? On cherche ce qui attend, ce qui se retape et ce qui fait des allers-retours.
+@@ uml-4 tri Tu dessines le processus cible. Quelle idée améliore vraiment ?
+= Améliore : Supprimer la double saisie ; Donner l'accord sans réunion sous 200 € ; Prévenir l'élève à chaque étape
+= Automatise un défaut : Un robot qui retape le même tableau ; Un rappel automatique pour une signature inutile
+= Hors sujet : Changer le logo du formulaire
+? On enlève d'abord, on simplifie ensuite, on automatise à la fin.
+@@ uml-5 tri Dans un diagramme de cas d'utilisation d'une médiathèque, range chaque élément.
+= Acteur : Adhérent ; Bibliothécaire ; Service de paiement externe
+= Cas d'utilisation : Emprunter un livre ; Payer une amende ; Prolonger un emprunt
+= Trop détaillé : Cliquer sur le bouton bleu ; Ouvrir la connexion à la base
+? Un cas d'utilisation est un but pour quelqu'un. Un clic ou un détail technique n'en est pas un.
+@@ uml-6 ordre Une personne se connecte à une appli. Remets les messages du diagramme de séquence dans l'ordre.
+La personne saisit son e-mail et son mot de passe
+Le navigateur envoie la demande au serveur
+Le serveur cherche le compte dans la base
+La base renvoie le mot de passe haché
+Le serveur compare et crée une session
+Le navigateur affiche l'accueil
+? Le temps descend. Chaque flèche part de celui qui demande et va vers celui qui répond.
+@@ uml-7 tri Une commande change d'état. Ces passages sont-ils permis ?
+= Permis : De « payée » à « expédiée » ; De « expédiée » à « livrée » ; De « en attente » à « annulée »
+= Interdit : De « livrée » à « en attente » ; De « annulée » à « expédiée » ; De « en attente » à « livrée »
+? Dessiner les états permis montre aussi les interdits : ce sont les contrôles à programmer.
+@@ uml-8 ordre Fais valider ton schéma par les personnes du métier. Remets les étapes dans l'ordre.
+Enlever les symboles que personne ne connaît
+Raconter un cas réel en suivant le schéma du doigt
+Demander où l'histoire ne correspond pas
+Corriger devant les personnes
+Envoyer la version datée à tout le monde
+? On ne demande pas « c'est bon ? » mais « qu'est-ce qui est faux ? ». Un cas réel fait parler.
+@@ entretien-1 erreurs Relis ta présentation de 90 secondes. Quelles phrases enlever ?
+Je suis en deuxième année de BTS SIO et je vise la gestion de projet
+! Alors, euh, que dire… je m'appelle comme sur le CV | Un début préparé donne confiance. Commence par ce que tu fais et ce que tu vises.
+Cette année, j'ai conduit un projet d'application avec trois camarades
+! J'ai eu mon bac, puis j'ai hésité, puis j'ai fait autre chose | Le parcours complet est sur le CV. Garde ce qui sert pour ce poste.
+Nous avons livré à temps en réduisant le nombre de fonctions
+! Je suis perfectionniste | Une formule entendue cent fois. Un exemple la remplace.
+Votre équipe lance un nouvel outil interne, et c'est ce qui m'intéresse
+? Ce que tu fais, une preuve, et le lien avec eux.
+@@ entretien-2 ordre Raconte une réussite. Remets ces phrases dans l'ordre.
+Notre équipe perdait du temps à chercher les documents du projet
+On m'a demandé de proposer un rangement commun
+J'ai interrogé les quatre membres, puis testé un classement
+J'ai écrit une règle de nommage d'une demi-page
+En deux semaines, plus personne ne demandait où étaient les fichiers
+J'ai appris à faire valider une règle avant de l'imposer
+? Situation, tâche, actions, résultat, puis ce que tu en retiens.
+@@ entretien-3 scene L'entretien devient plus difficile.
+Recruteuse : Quel est votre principal défaut ?
++ J'ai du mal à déléguer. Sur mon dernier projet, j'ai partagé un tableau des tâches et chacun a pris les siennes. | Un vrai défaut, et ce que tu fais pour avancer.
+- Je suis trop perfectionniste. | Elle l'a entendu trois fois ce matin.
+- Je n'en vois pas. | Elle doute de ton recul.
+Recruteuse : Vous n'avez pas beaucoup d'expérience…
++ C'est vrai. J'ai en revanche mené un projet du besoin à la recette, et je peux vous montrer le résultat. | Tu reconnais le fait, puis tu apportes une preuve.
+- Tout le monde doit bien commencer. | Une plainte, même juste, ne convainc pas.
+- Si, j'en ai beaucoup ! | Elle a ton CV sous les yeux.
+? On reconnaît, puis on prouve. Une question difficile est une occasion de montrer comment tu réfléchis.
+@@ entretien-4 ordre Test technique de 30 minutes, avec une personne en face. Remets tes réflexes dans l'ordre.
+Lire tout l'énoncé
+Poser une question sur ce qui n'est pas clair
+Annoncer à voix haute comment tu vas faire
+Écrire une version simple qui marche
+Tester avec un cas limite
+Dire ce que tu améliorerais avec plus de temps
+? La personne note ta démarche autant que le code. Une version simple qui marche vaut mieux qu'une idée brillante inachevée.
+@@ entretien-5 tri Entretien en visio dans une heure. Que fais-tu ?
+= À faire : Tester le micro et la caméra ; Mettre la lumière devant toi ; Garder un numéro de téléphone en cas de coupure ; Fermer les autres onglets
+= À éviter : Lire un texte à l'écran ; Te placer dos à la fenêtre ; Te connecter pile à l'heure
+? Cinq minutes d'avance et un plan de secours. Une coupure bien gérée fait même bonne impression.
+@@ entretien-6 tri « Avez-vous des questions ? » Lesquelles poser ?
+= Bonne question : Comment se passera mon premier mois ? ; Sur quoi l'équipe est-elle la plus en difficulté aujourd'hui ? ; Comment saurez-vous que l'alternance est réussie ?
+= À garder pour plus tard : Combien de jours de télétravail ?
+= À éviter : Que fait votre entreprise ? ; Alors, je suis pris ou pas ?
+? Tes questions montrent que tu te projettes. Ce qui est sur leur site, tu dois déjà le savoir.
+@@ entretien-7 scene On te parle de salaire. Comment réponds-tu ?
+Recruteur : Quelles sont vos prétentions ?
++ Je sais que la rémunération en alternance suit une grille selon l'âge et l'année. Appliquez-vous le minimum ou un peu plus ? | Tu connais le cadre et tu ouvres la discussion.
+- Je prends ce que vous donnez. | Tu fermes la négociation avant qu'elle commence.
+- Le double du minimum. | Sans argument, le chiffre tombe à plat.
+Recruteur : Nous appliquons le minimum prévu.
++ Je comprends. Y a-t-il une prise en charge du transport ou un matériel fourni ? | Le salaire n'est pas le seul sujet négociable.
+- Tant pis, alors. | Tu perds des avantages faciles à obtenir.
+- C'est trop peu, je refuse. | Refuser à chaud ferme une porte que tu voulais peut-être.
+? Connaître la règle, demander sans exiger, et penser à tout ce qui entoure le salaire.
+@@ entretien-8 erreurs Ce mail part le lendemain de ton entretien. Quelles phrases retirer ?
+Bonjour Madame Lefèvre,
+Merci pour notre échange d'hier sur le projet de suivi des stocks.
+! J'espère vraiment que vous allez me prendre, c'est très important pour moi | La pression met mal à l'aise. Redis plutôt ce que tu peux apporter.
+Vous parliez de la reprise des données : voici un exemple que j'ai réalisé.
+! Désolé pour ma réponse ratée sur SQL | Tu rappelles un point faible qu'elle avait peut-être oublié.
+! Je vous relancerai demain | Laisse-lui au moins une semaine, ou la date qu'elle a donnée.
+Je reste disponible pour tout complément. Bonne journée.
+? Un merci précis, un élément utile, et c'est tout. Cinq lignes.
+@@ docker-1 term Lance un conteneur nommé essai à partir de l'image nginx, en arrière-plan, puis affiche les conteneurs qui tournent.
+$ docker run -d --name essai nginx
+$ docker ps
+? L'image est le modèle, le conteneur est la copie qui tourne. docker run -d --name donne un nom et rend la main.
+@@ docker-2 term Mets en ligne un serveur nginx nommé site, visible sur le port 8080 de ta machine (80 dans le conteneur). Vérifie, puis arrête-le.
+$ docker run -d --name site -p 8080:80 nginx
+$ docker ps
+$ docker stop site
+? -p se lit « machine:conteneur ». docker ps montre ce qui tourne, docker stop arrête sans supprimer.
+@@ docker-3 ordre Remets ce Dockerfile dans l'ordre, pour une appli Node dont les dépendances ne se réinstallent pas à chaque changement.
+FROM node:22-slim
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci --omit=dev
+COPY . .
+CMD ["node", "serveur.js"]
+? On copie d'abord la liste des dépendances : tant qu'elle ne change pas, Docker réutilise l'étape d'installation.
+@@ docker-4 term Crée un volume donnees, puis lance postgres sous le nom base avec ce volume sur /var/lib/postgresql/data, en arrière-plan.
+$ docker volume create donnees
+$ docker run -d --name base -v donnees:/var/lib/postgresql/data postgres
+? docker volume create fabrique l'espace durable. -v volume:dossier le branche. Le conteneur peut partir, les données restent.
+@@ docker-5 term Crée un réseau boutique. Lance sur ce réseau postgres sous le nom base, puis nginx sous le nom web, en arrière-plan.
+$ docker network create boutique
+$ docker run -d --name base --network boutique postgres
+$ docker run -d --name web --network boutique nginx
+? Sur un même réseau, les conteneurs se joignent par leur nom : web peut appeler « base ».
+@@ docker-6 term Le fichier compose.yaml décrit une appli. Lis-le, lance tout en arrière-plan, puis affiche ce qui tourne.
++ mkdir appli
++ cd appli
++ echo "services:\n  web:\n    image: nginx\n  base:\n    image: postgres" > compose.yaml
+$ cat compose.yaml
+$ docker compose up -d
+$ docker compose ps
+? docker compose lit compose.yaml dans le dossier courant. up -d lance tous les services d'un coup.
+@@ docker-7 tri Ton image pèse 1,2 Go. Quel geste l'allège ?
+= Allège : Partir de node:22-slim ; Ne pas installer les outils de développement ; Construire dans une première étape, copier le résultat dans la seconde ; Ignorer node_modules avec .dockerignore
+= Ne change rien ou alourdit : Supprimer un gros fichier dans une étape suivante ; Ajouter un éditeur de texte pour dépanner
+? Chaque étape reste dans l'image. Effacer plus tard cache le fichier, mais ne rend pas la place.
+@@ docker-8 term Le conteneur api s'est arrêté. Trouve-le avec les conteneurs arrêtés, lis son journal, puis redémarre-le.
++ docker run -d --name api python
++ docker stop api
+$ docker ps -a
+$ docker logs api
+$ docker start api
+? docker ps ne montre que ce qui tourne, -a montre tout. Le journal se lit avant de redémarrer.
+@@ powerpoint-1 erreurs Une diapositive, une idée. Qu'est-ce qui surcharge celle-ci ?
+Titre : La formation fait baisser les erreurs de moitié
+Un graphique simple, avant et après
+! Un paragraphe de douze lignes | Le public lit ou écoute, pas les deux. Le texte va dans tes notes.
+! Un deuxième graphique sur le budget | C'est une autre idée, donc une autre diapositive.
+Une source en petit : suivi interne, mars
+! Un logo, une date et un numéro en grand dans chaque coin | Ils prennent la place du message. Petit, et au même endroit.
+? Le titre porte l'idée, une seule image la prouve, le reste se dit à voix haute.
+@@ powerpoint-2 ordre Prépare un modèle propre avant d'écrire. Remets les gestes dans l'ordre.
+Ouvrir le masque des diapositives
+Choisir deux polices et quatre couleurs
+Placer le titre, le logo et le numéro
+Régler deux ou trois dispositions utiles
+Fermer le masque
+Créer les diapositives à partir de ces dispositions
+? Ce qui se répète vit dans le masque. Changer la couleur une fois la change partout.
+@@ powerpoint-3 tri Ces choix donnent-ils une diapositive nette ?
+= Net : Tous les titres commencent au même endroit ; Le même espace entre les trois colonnes ; De larges marges
+= Brouillon : Une image collée au bord, l'autre non ; Du texte centré et du texte à gauche mélangés ; Trois tailles de titre différentes
+? L'œil repère un décalage de quelques pixels. Les repères et la fonction Aligner font le travail.
+@@ powerpoint-4 tri Comment montrer chaque chiffre ?
+= Un grand nombre : 92 % de clients satisfaits
+= Des barres : Les ventes de cinq agences ; Le coût de trois solutions
+= Une courbe : Les visites sur douze mois
+= Un tableau : Les horaires exacts de chaque site
+? Un chiffre seul mérite toute la place. Un tableau sert à chercher une valeur, pas à convaincre.
+@@ powerpoint-5 tri Quel schéma pour quelle idée ?
+= Frise : Les étapes de trois mois de projet
+= Boucle : Un cycle qui recommence chaque semaine
+= Pyramide : Des niveaux, du plus large au plus étroit
+= Deux colonnes : Avant et après ; Avantages et limites ; Nous et la concurrence
+? La forme raconte déjà quelque chose. Une boucle pour un projet qui se termine dirait le contraire de ton texte.
+@@ powerpoint-6 tri Ces animations aident-elles le public ?
+= Utile : Faire apparaître les étapes une par une pendant que tu parles ; Mettre en couleur la barre dont tu parles
+= Gênante : Un texte qui tourne en arrivant ; Un son à chaque clic ; Une transition différente à chaque diapositive
+? Une animation dirige le regard au bon moment. Sinon, elle distrait.
+@@ powerpoint-7 ordre Dix minutes avant de présenter. Remets tes gestes dans l'ordre.
+Brancher l'écran et vérifier l'image
+Lancer le mode présentateur
+Vérifier que les notes sont de ton côté seulement
+Couper les notifications
+Passer les diapositives une fois, avec la télécommande
+Revenir à la première et poser ton verre d'eau
+? Les notes affichées au public et une notification privée sont les deux accidents classiques.
+@@ powerpoint-8 erreurs Tu répètes à voix haute. Repère ce qu'il faut corriger avant le jour J.
+Introduction : 40 secondes, la question est claire
+! Diapositive 3 : je lis le texte affiché | Le public lit plus vite que toi. Raccourcis le texte ou raconte un exemple.
+Diapositive 4 : l'exemple passe bien
+! Temps total : 14 minutes pour un créneau de 10 | On ne parle pas plus vite, on enlève. Choisis deux diapositives à retirer.
+! Conclusion : « voilà, c'est fini » | La dernière phrase reste en tête. Prépare ta demande ou ton message.
+? Seule la voix haute montre le vrai temps et les phrases impossibles à dire.
+@@ bases-1 tri Sur une page de réservation, quelle place donner à chaque élément ?
+= Ce qu'on voit en premier : Le titre « Réserve ta table » ; Le bouton Réserver
+= Ce qu'on voit ensuite : Le choix de la date ; Le nombre de personnes
+= Ce qui reste discret : Les mentions légales ; Le lien vers les conditions
+? Taille, graisse, couleur et position créent l'ordre de lecture. Si tout crie, rien ne ressort.
+@@ bases-2 erreurs Une carte produit paraît confuse. Quels espacements corriger ?
+Le titre et le prix sont à 8 pixels l'un de l'autre
+! Le prix est plus proche du produit suivant que du sien | La proximité dit qui va avec qui. Le prix doit coller à son produit.
+24 pixels de marge intérieure sur les quatre côtés
+! Des écarts de 7, 13 puis 22 pixels sans règle | Prends une échelle simple, par exemple 8, 16, 24, 32.
+! Aucun espace entre le texte et le bord du bouton | Le texte étouffe et la zone à toucher est trop petite.
+40 pixels entre deux cartes
+? Ce qui va ensemble est proche, ce qui est différent s'éloigne, et les écarts suivent une échelle.
+@@ bases-3 tri Ces choix de texte se lisent-ils bien ?
+= Lisible : 16 pixels ou plus pour le texte ; Des lignes de 60 à 75 caractères ; Un interligne de 1,5
+= À corriger : Un paragraphe tout en majuscules ; Quatre polices différentes ; Un texte gris clair de 11 pixels
+? Deux polices suffisent. La taille et la graisse font le reste.
+@@ bases-4 tri À quoi sert chaque couleur dans une interface ?
+= Action principale : Le bouton Payer ; Le lien Continuer
+= Alerte : Champ obligatoire vide ; Paiement refusé
+= Réussite : Compte créé ; Message envoyé
+= Neutre : Le fond de page ; Le texte d'aide
+? Une couleur, un rôle. Si le bleu sert aux boutons et aux décorations, plus personne ne sait où appuyer.
+@@ bases-5 tri Ce contraste passe-t-il pour du texte normal ? Il faut au moins 4,5 pour 1.
+= Passe : Noir sur blanc ; Blanc sur bleu marine ; Gris très foncé sur jaune pâle
+= Ne passe pas : Gris clair sur blanc ; Jaune sur blanc ; Blanc sur vert clair
+? Un vérificateur de contraste donne le rapport exact. Et la couleur seule ne doit jamais porter l'information.
+@@ bases-6 erreurs Un formulaire paraît bancal. Qu'est-ce qui casse l'alignement ?
+Les libellés commencent tous au même bord gauche
+! Un champ sur trois est centré | L'œil perd sa ligne. Garde un seul bord pour tous les champs.
+Les champs ont la même largeur
+! Le bouton est décalé de 6 pixels | Un petit décalage ressemble à une erreur. Aligne-le, ou décale-le franchement.
+! Les montants sont alignés à gauche | Des nombres se comparent alignés à droite, unité sous unité.
+? Un bord commun guide la lecture. Textes à gauche, nombres à droite.
+@@ bases-7 tri Cette icône peut-elle rester seule, sans texte ?
+= Comprise seule : La loupe pour chercher ; La croix pour fermer
+= Il faut un texte : Un losange pour « projets » ; Deux flèches croisées pour « comparer » ; Une étoile pour « suivre » ; Un engrenage dans une barre de cinq icônes
+? Peu d'icônes sont universelles. Un mot à côté coûte peu et lève le doute.
+@@ bases-8 tri On te montre un écran. Quel retour aide la personne qui l'a dessiné ?
+= Retour utile : Je cherchais le prix et je l'ai trouvé après dix secondes ; Le bouton ressemble au texte, je ne savais pas qu'on pouvait appuyer ; Sur téléphone, le menu cache le titre
+= Retour inutile : J'aime pas ; C'est moche ; Mets plus de couleurs ; Fais comme Apple
+? Ce que tu cherchais, ce qui s'est passé, ce que ça change. La solution appartient à la personne qui dessine.
+@@ contenu-1 tri Ces accroches donnent-elles envie de lire la suite ?
+= Accroche : Trois minutes pour ne plus jamais perdre un devis ; Votre site perd un visiteur sur deux ici ; Le formulaire que personne ne remplit, et pourquoi
+= À réécrire : Bienvenue sur notre site ; Dans un monde en constante évolution ; Nous sommes heureux de vous présenter notre article
+? Une accroche parle du problème de la personne qui lit, pas de toi.
+@@ contenu-2 ordre Structure un article pour le web. Remets les parties dans l'ordre.
+Un titre qui annonce le bénéfice
+La réponse essentielle en deux phrases
+Les étapes, avec un sous-titre chacune
+Un exemple concret
+Les erreurs à éviter
+Ce que la personne peut faire maintenant
+? L'essentiel arrive en premier. Beaucoup de gens ne liront que le début et les sous-titres.
+@@ contenu-3 erreurs Repère les phrases à réécrire pour être compris du premier coup.
+Votre colis part aujourd'hui avant 16 h
+! Il convient de procéder à la validation de votre adresse électronique | Écris simplement : « Confirme ton adresse e-mail. »
+Le remboursement arrive sous cinq jours
+! La livraison sera effectuée par nos soins | Dis qui fait quoi : « Nous livrons ».
+! Un suivi proactif et synergique de vos besoins | Des mots qui impressionnent et ne disent rien.
+Une question ? Réponse sous 24 heures
+? Des verbes, des mots courants, une idée par phrase.
+@@ contenu-4 tri Quel texte de bouton fait avancer la personne ?
+= Clair : Recevoir mon devis ; Essayer pendant 7 jours ; Réserver ma place
+= Flou : Cliquez ici ; Envoyer ; En savoir plus ; Valider
+? Un bon bouton dit ce qu'on obtient. Il complète la phrase « Je veux… ».
+@@ contenu-5 tri Peux-tu utiliser cette image sur un site d'entreprise ?
+= Oui : Une photo que tu as prise, avec l'accord des personnes ; Une image sous licence CC0 ; Une photo CC BY, avec le nom de l'auteur
+= Non : Une image trouvée sur Google Images ; Une photo CC BY-NC sur un site marchand ; La photo d'un client sans lui demander
+? « Trouvée sur Internet » n'est pas une licence. NC interdit l'usage commercial, BY impose de citer l'auteur.
+@@ contenu-6 ordre Relis ton texte avant de publier. Remets les passages dans l'ordre.
+Laisser reposer le texte une heure
+Vérifier que le message principal est au début
+Couper ce qui n'aide pas
+Lire à voix haute
+Corriger l'orthographe
+Vérifier les liens et l'affichage sur téléphone
+? Le fond d'abord, les fautes ensuite. Corriger l'orthographe d'une phrase que tu vas couper est du temps perdu.
+@@ contenu-7 tri Tu remplis un calendrier éditorial. Où va chaque idée ?
+= À date fixe : Les horaires de fin d'année ; L'annonce du salon de mars
+= Toute l'année : Comment choisir sa taille ; Les questions fréquentes
+= À ne pas publier : Un sujet sans rapport avec tes clients ; Un article écrit seulement pour remplir la semaine
+? Les sujets datés se préparent à l'avance. Les sujets durables remplissent les semaines calmes.
+@@ contenu-8 tri Tu as un article de fond. Que peux-tu en faire sur chaque support ?
+= LinkedIn : Une leçon tirée du projet, avec une question à la fin
+= Lettre d'information : Le résumé en trois lignes et le lien
+= Vidéo courte : Un seul conseil montré en 40 secondes ; L'avant et l'après en images
+= Support interne : La méthode complète pour les collègues ; La liste des points à vérifier
+? Réutiliser n'est pas copier. On change la longueur et l'angle pour chaque lieu.
+@@ veille-1 tri Ces sujets de veille sont-ils bons pour l'épreuve ?
+= Bon sujet : Les clés d'accès remplacent-elles les mots de passe ? ; L'accessibilité des sites publics ; Comment les PME se protègent des rançongiciels
+= Trop large : L'informatique ; L'intelligence artificielle
+= Trop étroit ou fini : La sortie d'un téléphone en 2015 ; Le bug d'un seul logiciel
+? Un bon sujet tient en une question, bouge encore, et touche à tes projets.
+@@ veille-2 tri Quelle confiance accorder à chaque source ?
+= Forte : Le site de l'ANSSI ; La documentation officielle d'un langage ; Un texte de loi sur Légifrance
+= À croiser : Un blog d'une personne du métier ; Un article de presse spécialisée
+= Faible : Une vidéo sans date ni auteur ; Un article payé par le vendeur du produit
+? Qui parle, quand, et avec quel intérêt ? Trois questions avant de retenir une information.
+@@ veille-3 ordre Installe ta veille en une demi-heure. Remets les étapes dans l'ordre.
+Écrire ta question de veille
+Choisir cinq sources fiables
+Ajouter leurs flux RSS dans un lecteur
+Créer une alerte avec des mots précis
+Bloquer vingt minutes par semaine pour lire
+Supprimer une source inutile chaque mois
+? Peu de sources, bien choisies, et un moment fixe. Le but n'est pas de tout recevoir.
+@@ veille-4 erreurs Tu classes tes articles. Quelles fiches seront inutilisables dans deux mois ?
+« Clés d'accès : adoption par les banques », ANSSI, 12 février, étiquette authentification
+! « Article intéressant » | Aucun titre, aucun sujet : introuvable.
+« Retour d'expérience d'une mairie après une attaque », 3 mars, deux phrases de résumé
+! Une capture d'écran sans source ni date | Tu ne pourras pas la citer devant le jury.
+! Vingt onglets ouverts « à lire plus tard » | Ce n'est pas un classement. Lis, résume, ou ferme.
+? Titre, source, date, étiquette et deux phrases avec tes mots.
+@@ veille-5 ordre Résume un article de trois pages. Remets ta méthode dans l'ordre.
+Noter l'auteur, la source et la date
+Lire le titre, l'introduction et la conclusion
+Repérer l'idée principale
+Garder deux faits qui la prouvent
+Écrire trois phrases sans regarder l'article
+Ajouter ce que cela change pour ton projet
+? Écrire sans regarder t'oblige à comprendre, et t'évite de recopier.
+@@ veille-6 tri Vraie tendance ou simple bruit ?
+= Tendance : Trois sources indépendantes en parlent depuis six mois ; Des entreprises publient leurs retours ; Une norme est en préparation
+= Bruit : Une seule annonce de vendeur ; Une vidéo très partagée cette semaine ; Un classement sans méthode
+? Une tendance dure, se répète et se voit dans les usages.
+@@ veille-7 tri Comment relier ta veille sur la sécurité des mots de passe à ton appli de réservation ?
+= Lien solide : J'ai remplacé le hachage après avoir lu la recommandation ; J'ai ajouté une limite de tentatives ; J'ai écarté une méthode et je peux dire pourquoi
+= Lien faible : J'ai lu beaucoup d'articles ; Ce sujet est à la mode ; Mon projet utilise aussi un ordinateur
+? Le jury veut une décision prise grâce à la veille, même petite.
+@@ veille-8 ordre Présente ta veille en cinq minutes. Remets les parties dans l'ordre.
+Ta question et pourquoi tu l'as choisie
+Comment tu cherches : sources et outils
+Ce qui a changé ces derniers mois
+Ce que les sources ne disent pas de la même façon
+Ce que tu as modifié dans ton projet
+Ta question pour la suite
+? La méthode d'abord, les faits ensuite, ton avis argumenté à la fin.
+@@ linkedin-1 tri Quel titre de profil fait venir un recruteur ?
+= Efficace : BTS SIO, je cherche une alternance en gestion de projet, septembre 2027 ; Alternance data, Excel, SQL et Python ; Future alternance PO, projets web et tests
+= À changer : Étudiant ; À la recherche d'opportunités ; Passionné par la vie
+? Le titre dit ce que tu fais, ce que tu cherches et quand. C'est lui qui apparaît dans les recherches.
+@@ linkedin-2 erreurs Relis ce résumé de profil. Quelles lignes ne servent à rien ?
+Je suis en BTS SIO et je transforme des besoins flous en outils simples.
+! Dynamique et motivé, je suis à l'écoute du marché | Une formule vide. Remplace-la par un projet.
+Cette année : une appli de suivi de stock utilisée par une association.
+! Je maîtrise tous les langages | Personne ne le croit, et on te testera dessus. Cite ce que tu sais montrer.
+! Contactez-moi pour en savoir plus sur tout | Dis ce que tu cherches : poste, date, ville.
+Je cherche une alternance en gestion de projet à partir de septembre.
+? Ce que tu fais, une preuve, ce que tu cherches.
+@@ linkedin-3 tri Ces lignes d'expérience montrent-elles ton travail ?
+= Montre : Créé un tableau de suivi utilisé par 6 personnes ; Réduit la saisie de deux heures à vingt minutes par semaine ; Animé quatre réunions de projet
+= Ne montre rien : Diverses missions ; Participation à la vie du service ; Aide aux collègues
+? Un verbe, ce que tu as produit, pour qui. Un chiffre si tu l'as vraiment.
+@@ linkedin-4 tri Comment prouver chaque compétence ?
+= SQL : Une page qui explique trois requêtes sur des données ouvertes
+= Gestion de projet : Une étude de cas avec planning, risques et bilan
+= Travail en équipe : Une recommandation d'un camarade de projet ; Un récit de conflit résolu
+= Figma : Un lien vers un prototype cliquable ; Un avant et après d'écran
+? Une compétence sans preuve est une promesse. Un lien vaut dix mots-clés.
+@@ linkedin-5 scene Tu écris à une cheffe de projet que tu ne connais pas.
+Toi, premier message : …
++ Bonjour, votre article sur la reprise de données m'a aidé pour mon projet d'école. Puis-je vous poser deux questions sur votre métier ? | Personnel, court, facile à accepter.
+- Bonjour, prenez-vous des alternants ? | Elle reçoit dix messages comme celui-là par semaine.
+- Bonjour ! | Elle attend la suite, puis oublie.
+Cheffe de projet : Avec plaisir, allez-y.
++ Merci. Quelle tâche occupe le plus vos journées, et que regardez-vous d'abord chez un débutant ? | Deux questions précises auxquelles on répond en trois minutes.
+- Voici mon CV, vous pouvez le transmettre ? | Trop tôt : elle avait accepté deux questions.
+- Racontez-moi tout votre parcours. | Trop long, elle remettra à plus tard.
+? On s'intéresse d'abord à la personne, on demande peu, et l'alternance vient dans la conversation.
+@@ linkedin-6 ordre Publie un premier message sans te forcer. Remets les étapes dans l'ordre.
+Choisir une chose apprise cette semaine
+Écrire le problème en une phrase
+Raconter ce que tu as essayé
+Dire ce que tu retiens
+Poser une question simple
+Relire à voix haute, puis publier
+? Apprendre en public intéresse plus que se vanter. Dix lignes suffisent.
+@@ linkedin-7 erreurs Un recruteur ouvre ton portfolio. Qu'est-ce qui le fait partir ?
+Trois projets, chacun avec une capture
+! Une page d'accueil avec dix secondes d'animation | Il a trente secondes. Montre les projets tout de suite.
+Chaque projet dit le problème, ton rôle et le résultat
+! Un lien vers un projet qui ne s'ouvre plus | Teste tes liens chaque mois, sinon il doute du reste.
+! Douze projets, dont huit exercices d'école inachevés | Trois projets finis valent mieux. Le plus faible donne l'impression finale.
+Un moyen simple de te contacter
+? Peu de projets, finis, expliqués, et des liens qui marchent.
+@@ linkedin-8 tri Que laisser public sur tes profils ?
+= Public : Ton titre et ta ville ; Tes projets ; Une adresse e-mail dédiée à ta recherche
+= Privé : Ton numéro de téléphone ; Ton adresse exacte ; Ta date de naissance complète
+= À supprimer : Une critique d'un ancien employeur ; Une photo de badge avec son code
+? Cherche ton nom dans une fenêtre privée : c'est ce que voit une personne qui recrute.
+@@ word-1 ordre Un rapport de 20 pages est mis en forme à la main. Remets sa remise en ordre dans l'ordre.
+Enlever la mise en forme faite à la main
+Appliquer Titre 1 aux grandes parties
+Appliquer Titre 2 aux sous-parties
+Modifier le style Titre 1 une seule fois
+Vérifier le plan dans le volet de navigation
+? Le style dit « ceci est un titre ». Son apparence se change ensuite en un seul endroit.
+@@ word-2 erreurs Le sommaire d'un rapport est faux. Quelles pratiques en sont la cause ?
+Les titres utilisent les styles Titre 1 et Titre 2
+! Un titre est écrit en gras, sans style | Word ne sait pas que c'est un titre. Il n'apparaît pas dans le sommaire.
+! Les numéros de page du sommaire sont tapés à la main | Au premier paragraphe ajouté, ils sont faux.
+Le sommaire est inséré depuis l'onglet Références
+! Le document est envoyé sans mise à jour du sommaire | Clic droit, Mettre à jour les champs, toute la table.
+? Des styles pour les titres, un sommaire automatique, et une mise à jour juste avant l'envoi.
+@@ word-3 ordre La numérotation doit commencer après la page de garde et le sommaire. Remets les gestes dans l'ordre.
+Placer le curseur à la fin du sommaire
+Insérer un saut de section, page suivante
+Ouvrir le pied de page de la nouvelle section
+Désactiver « Lier au précédent »
+Insérer le numéro et le faire commencer à 1
+Vérifier la première et la dernière page
+? Sans saut de section, tout le document partage le même pied de page. Et sans couper le lien, le numéro revient au début.
+@@ word-4 tri Dans un rapport, que faire de chaque image ?
+= Bonne pratique : Ajouter une légende avec l'outil Références ; Citer « voir la figure 3 » avec un renvoi automatique ; Compresser les images avant l'envoi ; Écrire un texte de remplacement
+= À éviter : Taper « Figure 3 » à la main ; Étirer une image sur un seul côté ; Placer l'image devant le texte
+? Une légende automatique se renumérote quand tu ajoutes une image. Une légende tapée, non.
+@@ word-5 erreurs Ce tableau se lit mal une fois imprimé. Qu'est-ce qu'il faut corriger ?
+La première ligne est répétée en haut de chaque page
+! Les nombres sont centrés | Alignés à droite, ils se comparent d'un coup d'œil.
+! Les colonnes sont alignées avec des espaces | Au moindre changement de police, tout se décale. Utilise un vrai tableau.
+Une seule couleur pour l'en-tête
+! Une ligne est coupée en deux entre deux pages | Décoche « Autoriser le fractionnement des lignes ».
+? En-tête répété, nombres à droite, lignes entières.
+@@ word-6 ordre Trois personnes corrigent le même document. Remets la méthode dans l'ordre.
+Activer le suivi des modifications
+Chacun corrige et commente
+Lire toutes les modifications
+Accepter ou refuser chaque changement
+Traiter et fermer les commentaires
+Vérifier qu'il ne reste aucune marque avant l'envoi
+? Un document envoyé avec ses marques montre au client ce que vous pensiez tout bas.
+@@ word-7 ordre Envoie 80 courriers personnalisés. Remets le publipostage dans l'ordre.
+Préparer le tableau des destinataires, une colonne par information
+Écrire la lettre type
+Relier la lettre au tableau
+Insérer les champs Nom, Ville, Date
+Afficher l'aperçu de plusieurs lettres
+Fusionner, puis relire trois lettres au hasard
+? L'aperçu montre les cases vides et les prénoms mal écrits avant les 80 impressions.
+@@ word-8 tri Avant d'envoyer un PDF, que vérifier ?
+= Dans Word, avant l'export : Mettre à jour le sommaire ; Accepter les modifications ; Supprimer les commentaires
+= Au moment de l'export : Garder les titres comme signets ; Choisir une qualité d'image suffisante
+= Dans le PDF obtenu : Essayer les liens ; Regarder le poids et le nom du fichier
+? On ouvre toujours le PDF avant de l'envoyer. C'est lui que la personne recevra, pas ton document Word.
+@@ nocode-1 tri Quel outil sans code pour quel besoin ?
+= Site vitrine : Présenter un restaurant ; Publier un portfolio
+= Base avec vues : Suivre des prêts de matériel ; Gérer des candidatures reçues
+= Automatisation : Copier chaque réponse de formulaire dans un tableau
+= Application métier : Un écran par rôle pour des techniciens en tournée
+? On part du besoin et des personnes, puis on choisit la famille d'outils, et enfin la marque.
+@@ nocode-2 erreurs Cette base Airtable va vite devenir ingérable. Trouve pourquoi.
+Une table Clients et une table Commandes reliées entre elles
+! Le nom du client est retapé dans chaque commande | Une faute et le lien est perdu. Utilise un champ de liaison.
+Un champ « statut » avec une liste de choix
+! Une table par mois : Janvier, Février, Mars | Impossible de comparer. Une seule table, avec une colonne date et des vues.
+! Le prix est écrit « 12 euros environ » | Un champ nombre, sinon aucun total ne marche.
+? Une table par sujet, des liaisons, des types précis, et des vues pour filtrer.
+@@ nocode-3 tri Un formulaire d'inscription est trop long. Que fais-tu de chaque champ ?
+= Garder : Adresse e-mail ; Atelier choisi
+= Rendre facultatif : Comment nous as-tu connus ? ; Un commentaire
+= Supprimer : Ton âge, sans utilité pour l'atelier ; Confirmer l'e-mail deux fois ; La civilité
+? Chaque champ en plus fait partir des gens. Et on ne collecte que ce dont on a besoin.
+@@ nocode-4 ordre Crée l'écran d'une appli sans code pour des bénévoles. Remets les étapes dans l'ordre.
+Écrire les trois tâches les plus fréquentes
+Dessiner l'écran sur papier
+Relier l'écran à la table de données
+N'afficher que les champs utiles
+Tester avec un bénévole, sans l'aider
+Corriger, puis ouvrir aux autres
+? L'écran part des tâches, pas des colonnes de la base. Le papier évite de tout recommencer.
+@@ nocode-5 tri Dans l'appli d'une association, qui peut faire quoi ?
+= Tout le monde : Voir le programme
+= Membre connecté : Modifier ses propres informations ; S'inscrire à un atelier
+= Responsable : Voir toutes les inscriptions ; Supprimer un atelier ; Exporter la liste des membres
+? On donne le minimum utile à chaque rôle. Et on teste avec un vrai compte de membre, pas avec le sien.
+@@ nocode-6 ordre Un formulaire doit créer une ligne puis prévenir l'équipe. Remets la construction dans l'ordre.
+Choisir le déclencheur : nouvelle réponse
+Ajouter un filtre pour écarter les réponses vides
+Créer la ligne dans la table
+Envoyer le message à l'équipe
+Essayer avec une fausse réponse
+Prévoir une alerte en cas d'échec
+? L'enregistrement passe avant le message : si l'envoi échoue, la donnée est déjà gardée.
+@@ nocode-7 tri Ton appli sans code grandit. Limite normale ou signal d'alarme ?
+= Normal : Un petit logo de la plateforme sur l'offre gratuite ; Un nombre de modèles limité
+= Signal d'alarme : Impossible d'exporter tes données ; Le prix double à chaque palier d'utilisateurs ; L'appli ralentit dès quelques milliers de lignes ; Personne ne sait où sont hébergées les données
+? Avant de construire, vérifie comment tu pourrais partir avec tes données.
+@@ nocode-8 tri No-code ou code ? Décide.
+= No-code : Un prototype à montrer vendredi ; Un suivi interne pour huit personnes ; Un formulaire relié à un tableau
+= Code : Un calcul métier unique et complexe ; Des milliers d'utilisateurs en même temps ; Des règles de sécurité très précises
+? Le no-code sert à aller vite et à apprendre. On code quand l'outil devient plus un frein qu'une aide.
+@@ materiel-1 ordre Un nouveau collègue arrive lundi. Remets la préparation de son poste dans l'ordre.
+Vérifier la demande : métier, logiciels, droits
+Installer le système et les mises à jour
+Chiffrer le disque et activer l'antivirus
+Installer les logiciels demandés
+Créer le compte et tester la connexion
+Enregistrer le poste dans l'inventaire et faire signer la remise
+? La sécurité se met en place avant que la personne y range ses fichiers.
+@@ materiel-2 erreurs Relis ces choix de comptes et de droits. Lesquels sont dangereux ?
+Un compte par personne
+! Un compte « stagiaire » partagé par tous les stagiaires | Impossible de savoir qui a fait quoi, et le mot de passe circule.
+Les droits sont donnés à des groupes, par service
+! Tout le monde est administrateur de son poste, c'est plus simple | Un logiciel piégé aurait tous les droits lui aussi.
+! Le compte d'une personne partie est gardé au cas où | On le désactive le jour du départ.
+Un compte d'administration séparé pour l'équipe informatique
+? Un compte par personne, le minimum de droits, et une désactivation le jour du départ.
+@@ materiel-4 tri Classe ces tickets selon leur effet et leur urgence.
+= Priorité 1 : Plus personne n'a accès aux mails
+= Priorité 2 : La comptabilité ne peut pas imprimer les bulletins de paie ce matin
+= Priorité 3 : Un clavier cassé, un autre est disponible ; Une icône a disparu du bureau ; Installer un logiciel pour le mois prochain
+? Combien de personnes, et que peuvent-elles encore faire ? Ce n'est pas celui qui crie le plus fort.
+@@ materiel-5 scene Un appel arrive au support.
+Commercial : Mon ordi est mort, j'ai un client dans dix minutes !
++ Je m'en occupe avec vous. Qu'est-ce qui s'affiche exactement à l'écran ? | Il se calme et lit le message : « aucun signal ».
+- Calmez-vous, monsieur. | Il se sent jugé, et le temps file.
+- Ouvrez un ticket, on vous rappellera. | Juste pour plus tard. Là, il a dix minutes.
+Commercial : C'est écrit « aucun signal ».
++ C'est peut-être seulement le câble de l'écran. Appuyez des deux côtés. Sinon, je vous apporte un portable. | Une piste rapide, et une solution de secours.
+- Il faudrait réinstaller le poste. | Une heure de travail pour un câble débranché.
+- Vous avez touché à quelque chose ? | Il entend une accusation.
+? Rassurer, faire lire le message exact, proposer un dépannage, puis chercher la cause.
+@@ materiel-6 tri La règle 3-2-1 : trois copies, deux supports, une ailleurs. Ces sauvegardes tiennent-elles ?
+= Protège : Une copie sur un serveur et une autre dans un autre bâtiment ; Un disque débranché après chaque sauvegarde ; Un essai de restauration chaque trimestre
+= Ne protège pas : Une copie sur le même disque ; Un dossier synchronisé comme seule sauvegarde ; Une sauvegarde jamais ouverte
+? La synchronisation copie aussi les suppressions et les fichiers chiffrés par un rançongiciel. Et une sauvegarde non testée n'existe pas.
+@@ materiel-7 erreurs Cet inventaire va servir à un audit. Quelles lignes sont inutilisables ?
+PC-042, portable, acheté le 03/2025, utilisé par le service paie
+! Ordinateur de Sarah | Sans numéro, impossible à retrouver le jour où Sarah part.
+ECR-117, écran 24 pouces, salle 12
+! PC-042, portable, atelier | Numéro en double : deux machines ou une erreur ?
+! Licence bureautique : on en a assez | Il faut le nombre acheté et le nombre installé, avec la date de fin.
+SRV-03, serveur de fichiers, garantie jusqu'au 06/2028
+? Un numéro unique, un lieu, une personne ou un service, des dates.
+@@ materiel-8 ordre Écris la procédure « changer la cartouche ». Remets les lignes dans l'ordre.
+Objectif : remplacer la cartouche noire en deux minutes
+Matériel : une cartouche du bon modèle
+Ouvrir le capot avant
+Retirer l'ancienne cartouche et enlever la protection de la neuve
+Insérer la neuve jusqu'au clic et refermer
+Vérifier : imprimer une page de test
+? But, matériel, gestes, contrôle. Puis on fait essayer quelqu'un qui ne l'a jamais fait.
+@@ ux-1 ordre Prépare une recherche utilisateur. Remets les étapes dans l'ordre.
+Écrire la décision que la recherche doit éclairer
+Lister ce que l'équipe croit sans preuve
+Choisir la méthode : entretien, test ou observation
+Recruter cinq à huit personnes
+Écrire le guide et le tester sur un collègue
+Lancer la première séance
+? Sans décision à prendre, les résultats finissent dans un tiroir.
+@@ ux-2 tri Tu testes une appli de covoiturage pour étudiants. Qui recruter ?
+= À recruter : Une étudiante qui vient en voiture deux fois par semaine ; Un étudiant qui a arrêté le covoiturage ; Une personne qui prend le bus faute de mieux
+= À éviter : La collègue qui a dessiné l'appli ; Ton meilleur ami ; Un retraité sans lien avec le campus
+? On choisit selon ce que les gens font, pas selon qui est disponible. Ceux qui ont arrêté apprennent beaucoup.
+@@ ux-3 scene Tu interroges un utilisateur. Garde l'entretien utile.
+Utilisateur : En général, je fais mes courses en ligne.
++ Racontez-moi la dernière fois. C'était quand ? | « En général » cache les détails. La dernière fois les montre.
+- Et vous aimez ça ? | Il répondra oui ou non, et tu n'apprendras rien.
+- Notre appli vous ferait gagner du temps, non ? | Tu vends au lieu d'écouter.
+Utilisateur : Dimanche. J'ai abandonné au moment du créneau.
++ (Laisser un silence, puis) Que s'est-il passé à ce moment-là ? | Le silence le fait continuer : il ne voyait pas le prix du créneau.
+- C'était trop cher ? | Tu souffles la réponse.
+- D'accord, question suivante. | Tu passes à côté du moment le plus important.
+? Un fait récent, des questions ouvertes, et des silences.
+@@ ux-4 tri Pendant une observation, que notes-tu ?
+= Un fait : Elle a ouvert trois fois le même menu ; Il a dit « où est le total ? » ; Elle a pris un papier pour noter le numéro
+= Une interprétation : Elle est perdue ; Il n'aime pas l'informatique ; Elle trouve ça moche
+? On note d'abord ce qu'on voit et entend. Le sens se cherche après, avec plusieurs observations.
+@@ ux-5 ordre Tu as 60 notes après six entretiens. Remets le regroupement dans l'ordre.
+Écrire une observation par papier
+Tout étaler sans classer
+Rapprocher les notes qui parlent de la même gêne
+Donner à chaque groupe une phrase, pas un mot
+Compter combien de personnes sont concernées
+Choisir les deux problèmes à traiter d'abord
+? Les groupes naissent des notes. Partir de catégories toutes prêtes cache les surprises.
+@@ ux-6 erreurs Relis ce persona. Quelles lignes sont inventées ou inutiles ?
+Basé sur six entretiens de mars
+! Sophie, 34 ans, Balance, adore les chats | Aucun lien avec l'usage du produit.
+Commande le soir, depuis son téléphone, dans les transports
+Abandonne si les frais de port arrivent à la fin
+! Sophie veut une expérience innovante | Personne ne dit ça. C'est le souhait de l'équipe.
+! 90 % des clients sont comme Sophie | Six entretiens ne donnent pas de pourcentage.
+? Un persona résume des comportements observés. Tout le reste est du décor.
+@@ ux-7 ordre Dessine le parcours d'une personne qui renvoie un article. Remets les moments dans l'ordre.
+Elle reçoit un article trop petit
+Elle cherche comment le renvoyer
+Elle imprime l'étiquette
+Elle dépose le colis
+Elle attend le remboursement sans nouvelles
+Elle reçoit l'argent
+? Le pire moment n'est pas toujours dans l'appli : ici, c'est le silence pendant l'attente.
+@@ ux-8 tri Tu présentes tes résultats à une équipe pressée. Que montrer ?
+= À montrer : Trois constats, chacun avec une citation ; Un extrait où la personne se trompe de bouton ; Une recommandation par constat
+= À garder en annexe : Le détail des six entretiens ; La méthode de recrutement
+= À éviter : « Les utilisateurs sont nuls en informatique » ; Un pourcentage calculé sur six personnes
+? Peu de constats, une preuve chacun, et ce que tu proposes d'en faire.
+@@ analytics-1 tri Pour un site d'association, que mesurer selon chaque objectif ?
+= Plus de bénévoles : Formulaires d'inscription envoyés ; Clics sur « Devenir bénévole »
+= Plus de dons : Dons terminés ; Abandons à l'étape du paiement
+= Mesure sans objectif : Nombre total de pages vues depuis 2019 ; Marque du téléphone
+? L'objectif d'abord, puis l'action qui le montre, puis la mesure.
+@@ analytics-3 tri Visite, page vue ou événement ?
+= Visite : Une personne arrive, lit trois pages et repart ; La même personne revient le lendemain
+= Page vue : La page Contact s'affiche ; La page est rechargée
+= Événement : Appui sur « Télécharger » ; Lecture d'une vidéo ; Envoi d'un formulaire
+? Une visite contient des pages vues et des événements. Recharger une page la compte deux fois.
+@@ analytics-4 tri Pour une salle de sport, quelle action compte comme conversion ?
+= Conversion principale : Abonnement payé ; Réservation d'une séance d'essai
+= Petite conversion : Inscription à la lettre d'information ; Téléchargement du planning
+= Pas une conversion : Défilement jusqu'en bas ; Visite de la page d'accueil
+? La conversion principale rapporte à l'activité. La petite montre un intérêt.
+@@ analytics-6 ordre Remets l'entonnoir d'un achat dans l'ordre, du plus large au plus étroit.
+Voir une page produit
+Ajouter au panier
+Ouvrir le panier
+Saisir l'adresse
+Choisir le paiement
+Confirmer la commande
+? On calcule le passage d'une étape à l'autre. La plus forte chute dit où travailler.
+@@ analytics-7 erreurs Ce tableau de bord part chaque lundi au gérant. Que faut-il enlever ou corriger ?
+Réservations de la semaine, comparées à la semaine d'avant
+! Vingt-deux graphiques sur une page | Il n'en lira aucun. Trois à cinq chiffres suffisent.
+Part des visites qui finissent par une réservation
+! Un taux en hausse de 100 %, sans dire qu'on passe de 1 à 2 | Sur de petits nombres, montre les valeurs.
+! Aucun commentaire | Un chiffre sans explication ne déclenche rien. Ajoute une phrase et une action.
+? Peu de chiffres, une comparaison, une phrase, une action.
+@@ analytics-8 tri Quelle recommandation tient la route ?
+= Solide : Remonter le bouton sur téléphone : 70 % des visites y sont, et la conversion y est deux fois plus basse ; Tester un formulaire à trois champs pendant deux semaines
+= Fragile : Changer tout le site ; Ajouter de la couleur ; Supprimer la page la moins vue sans regarder à quoi elle sert
+? Un constat chiffré, un changement précis, et la façon de vérifier l'effet.
+@@ maths-2 tri A = {1, 2, 3, 4} et B = {3, 4, 5}. Range chaque nombre.
+= Dans A et dans B : 3 ; 4
+= Seulement dans A : 1 ; 2
+= Seulement dans B : 5
+= Ni dans A ni dans B : 6
+? L'intersection est {3, 4}, l'union est {1, 2, 3, 4, 5}, et A privé de B donne {1, 2}.
+@@ maths-4 tri Suite arithmétique, géométrique, ou ni l'une ni l'autre ?
+= Arithmétique : 2, 5, 8, 11 ; 100, 90, 80, 70 ; 30 € épargnés chaque mois
+= Géométrique : 3, 6, 12, 24 ; Un prix qui monte de 2 % par an ; 80, 40, 20, 10
+= Ni l'une ni l'autre : 1, 4, 9, 16
+? Arithmétique : on ajoute toujours le même nombre. Géométrique : on multiplie toujours par le même.
+@@ maths-8 ordre Le sujet de maths est devant toi. Remets ta stratégie dans l'ordre.
+Lire tout le sujet en cinq minutes
+Repérer les questions faciles et leurs points
+Commencer par l'exercice que tu sais faire
+Écrire la formule avant le calcul
+Passer à la suite si tu bloques plus de cinq minutes
+Garder dix minutes pour relire les unités
+? La formule écrite rapporte des points, même si le calcul est faux.
+@@ synthese-1 ordre Quatre documents, peu de temps. Remets ta lecture dans l'ordre.
+Lire la question posée
+Regarder le titre, la source et la date de chaque document
+Lire le début et la fin de chaque texte
+Relire en cherchant ce qui répond à la question
+Noter une idée par ligne, avec le numéro du document
+? La question guide la lecture. Sans elle, tout paraît important.
+@@ synthese-2 tri Voici des phrases d'un article sur le télétravail. Idée centrale, argument ou détail ?
+= Idée centrale : Le télétravail marche quand l'équipe fixe des règles communes
+= Argument : Sans règles, les réunions se multiplient ; Un jour commun au bureau garde le lien
+= Détail : L'entreprise étudiée se trouve à Lille ; L'enquête a duré trois semaines ; Une salariée préfère le mardi
+? L'idée centrale survit si on enlève tout le reste. Les arguments la soutiennent, les détails l'illustrent.
+@@ synthese-3 tri Deux documents parlent de la semaine de quatre jours. Que disent-ils ensemble ?
+= Ils sont d'accord : Les salariés se disent moins fatigués ; Il faut revoir l'organisation des réunions
+= Ils s'opposent : Doc 1 voit une hausse de la productivité, doc 2 une baisse ; Doc 1 y croit pour tous, doc 2 seulement pour les bureaux
+= Un seul en parle : Le coût des remplacements, dans le doc 2 ; L'effet sur les transports, dans le doc 1
+? Une synthèse croise les documents. Les résumer l'un après l'autre n'en est pas une.
+@@ synthese-4 erreurs Ce plan de synthèse a des défauts. Lesquels ?
+Question : faut-il généraliser la signature électronique ?
+I. Un gain de temps pour tous
+! II. Le document 3 | Une partie porte une idée, pas un document.
+II. Des risques à encadrer
+! III. Mon avis sur la question | Une synthèse reste neutre, sauf si on te demande ton avis.
+! IV. Divers | Ce qui ne trouve pas sa place n'est pas utile, ou le plan est à revoir.
+Conclusion : réponse à la question
+? Deux ou trois parties, chacune avec une idée, et chaque idée nourrie par plusieurs documents.
+@@ synthese-5 tri Quelle version choisir pour un texte clair ?
+= Clair : Le service a fermé trois jours ; Nous proposons deux solutions ; Les clients attendent dix minutes
+= Lourd : Il a été procédé à la fermeture du service pour une durée de trois jours ; Il est à noter que deux solutions pourraient être envisagées ; Une attente de l'ordre de dix minutes est constatée chez la clientèle
+? Un sujet, un verbe, un complément. Les mots en trop cachent l'idée.
+@@ synthese-6 tri Citation, reformulation correcte ou plagiat ?
+= Correct : Une phrase entre guillemets avec l'auteur et la date ; L'idée redite avec tes mots, source indiquée
+= Plagiat : Un paragraphe copié sans guillemets ; La même phrase avec deux mots changés ; Une idée originale reprise sans dire d'où elle vient
+= Pas besoin de source : Une connaissance générale, comme « Paris est la capitale »
+? Changer deux mots ne suffit pas. Même reformulée, l'idée de quelqu'un garde son nom.
+@@ synthese-7 erreurs Trouve les références à refaire dans cette bibliographie.
+DUPONT Claire, Gérer un projet, Éditions du Port, 2022
+! Google | Google est un moteur de recherche. Cite la page trouvée.
+ANSSI, Guide d'hygiène informatique, consulté le 4 mars 2027
+! Un article très intéressant sur le RGPD | Auteur, titre, source et date manquent.
+! Wikipédia | Indique la page et la date de consultation, ou mieux, la source citée par l'article.
+MARTIN Paul, « Le cloud en PME », Revue Num, n° 12, 2026
+? Auteur, titre, source, date. Pour une page web, la date de consultation en plus.
+@@ synthese-8 ordre Il te reste vingt minutes avant de rendre. Remets ta relecture dans l'ordre.
+Vérifier que la conclusion répond à la question
+Vérifier que chaque partie porte une idée
+Contrôler les sources et les guillemets
+Lire phrase par phrase en partant de la fin
+Chercher tes fautes habituelles une par une
+Vérifier les numéros de page et ton nom
+? Lire à l'envers empêche de deviner les mots : les fautes sautent aux yeux.
+@@ bureautique-1 erreurs Un classeur partagé devient un piège. Repère les causes.
+Une feuille « Lisez-moi » explique chaque onglet
+! Les feuilles s'appellent Feuil1, Feuil2 et Copie finale 3 | Personne ne sait laquelle est à jour. Donne un nom qui dit le contenu.
+Les données brutes sont sur leur propre feuille
+! Des cellules fusionnées au milieu du tableau de données | Le tri et les filtres ne marchent plus. Aucune fusion dans les données.
+! Le total est tapé à la main | Il sera faux dès la prochaine ligne. Une formule le tient à jour.
+Une seule ligne d'en-têtes
+? Données, calculs et présentation chacun sur sa feuille, avec des noms clairs.
+@@ bureautique-2 ordre Crée une liste déroulante de catégories qui grandit toute seule. Remets les gestes dans l'ordre.
+Écrire les catégories dans une feuille Listes
+Transformer cette liste en tableau structuré
+Sélectionner la colonne à remplir
+Ouvrir Données, puis Validation des données
+Choisir Liste et indiquer la source
+Ajouter un message d'erreur clair
+? Le tableau structuré s'agrandit quand on ajoute une catégorie, et la liste déroulante suit.
+@@ bureautique-3 tri Dans un fichier partagé de notes de frais, que protéger ?
+= Modifiable par tous : La date ; Le montant ; Le motif
+= Protégé : La formule du total ; Le taux de remboursement ; La liste des catégories
+? On déverrouille les cellules à remplir, puis on protège la feuille. Ce n'est pas un coffre-fort : ça évite les accidents.
+@@ bureautique-4 scene Le fichier partagé a perdu 40 lignes cette nuit.
+Collègue : Toutes les lignes de mars ont disparu ! Je les retape ?
++ Attends, n'écris plus rien. Je regarde l'historique des versions. | L'historique montre la version de 18 h, complète.
+- Oui, retape-les vite. | Deux heures perdues, et des erreurs en plus.
+- C'est toi qui as supprimé ? | La personne se défend au lieu d'aider.
+Collègue : Mais des gens ont ajouté des lignes ce matin.
++ J'ouvre l'ancienne version à part et je recopie seulement les lignes de mars. | Rien de ce matin n'est perdu.
+- Je restaure tout, tant pis pour ce matin. | Tu répares une perte en en créant une autre.
+- On garde les deux fichiers. | Dans une semaine, personne ne saura lequel est bon.
+? On arrête d'écrire, on regarde l'historique, et on récupère seulement ce qui manque.
+@@ bureautique-5 tri Google Sheets ou Excel ? Qui fait mieux, sans rien ajouter ?
+= Plutôt Google Sheets : Écrire à six en même temps dans un navigateur ; Récupérer les réponses d'un formulaire Google
+= Plutôt Excel : Un modèle de données avec plusieurs centaines de milliers de lignes ; Des macros VBA déjà écrites ; Nettoyer des fichiers avec Power Query
+= Les deux : Une recherche avec RECHERCHEX ; Un tableau croisé dynamique
+? On choisit selon le travail et les collègues. Une macro VBA ne marche pas dans Google Sheets.
+@@ bureautique-6 ordre Relie un formulaire à un tableau de suivi. Remets les étapes dans l'ordre.
+Lister les colonnes dont tu as besoin
+Créer une question par colonne, avec des choix fermés si possible
+Relier les réponses à une feuille
+Laisser la feuille de réponses intacte
+Calculer et présenter dans une autre feuille
+Envoyer une réponse d'essai
+? On ne touche pas à la feuille de réponses : le formulaire y écrit. Les calculs vont à côté.
+@@ bureautique-7 tri Tu dois donner un tableau. Quel format pour quel usage ?
+= PDF : Un tableau à imprimer pour une réunion ; Un document à ne pas modifier
+= CSV : Importer les données dans un autre logiciel
+= XLSX : Un collègue doit continuer le travail ; Garder les formules
+= À éviter : Une photo de l'écran
+? Le CSV garde les valeurs, pas les formules ni les couleurs. Le PDF garde l'apparence.
+@@ bureautique-8 erreurs Relis ce mode d'emploi d'une page. Qu'est-ce qui bloquera un nouveau collègue ?
+But : ajouter une vente en une minute
+1. Ouvre la feuille « Saisie »
+! 2. Mets les infos où il faut | Quelles informations, dans quelles colonnes ? Nomme-les.
+3. Choisis la catégorie dans la liste
+! 4. Ne touche surtout pas aux autres onglets, sinon… | Sinon quoi ? Dis ce qui arrive et comment annuler.
+! En cas de problème, appelle la personne qui a fait le fichier | Un nom et un moyen de la joindre, sinon la phrase ne sert pas.
+Résultat : le total du mois change en haut à droite
+? Un but, des gestes précis, un résultat visible, et qui appeler.
+@@ terminal-1 term Le dossier projet contient un sous-dossier docs. Regarde où tu es, va dans projet/docs, puis crée-y un fichier vide nommé plan.txt.
++ mkdir -p projet/docs projet/src
+$ pwd
+$ cd projet/docs
+$ touch plan.txt
+? pwd dit où tu es, ls montre ce qu'il y a, cd te déplace, touch crée un fichier vide.
+@@ terminal-2 term Le fichier app.log mélange tout. Affiche seulement les lignes qui contiennent ERREUR, puis compte-les.
++ echo "09:01 INFO Démarrage\n09:04 ERREUR Base injoignable\n09:05 INFO Nouvel essai\n09:06 ERREUR Base injoignable\n09:09 INFO Connexion rétablie" > app.log
+$ grep ERREUR app.log
+$ grep -c ERREUR app.log
+? grep mot fichier garde les lignes qui contiennent le mot. L'option -c compte au lieu d'afficher.
+@@ terminal-3 term Le script sauvegarde.sh refuse de se lancer. Regarde ses droits, rends-le exécutable pour toi seulement, puis lance-le.
++ echo "echo Sauvegarde terminée" > sauvegarde.sh
+$ ls -l sauvegarde.sh
+$ chmod u+x sauvegarde.sh
+$ ./sauvegarde.sh
+? ls -l montre les droits. chmod u+x ajoute le droit d'exécution au propriétaire. On lance avec ./ devant le nom.
+@@ terminal-4 term Le fichier villes.txt contient des doublons. En une seule ligne, trie-le, enlève les doublons et range le résultat dans uniques.txt.
++ echo "Nantes\nLille\nNantes\nParis\nLille\nBrest" > villes.txt
+$ sort villes.txt | uniq > uniques.txt
+$ cat uniques.txt
+? sort trie, uniq enlève les lignes identiques qui se suivent, > écrit dans un fichier. La barre | relie les deux premières.
+@@ terminal-5 term Écris un script bonjour.sh qui contient la ligne « echo Bonjour », rends-le exécutable et lance-le.
+$ echo "echo Bonjour" > bonjour.sh
+$ chmod +x bonjour.sh
+$ ./bonjour.sh
+? Écris le fichier avec nano bonjour.sh, ou avec echo et >. Ensuite chmod +x, puis ./bonjour.sh.
+@@ terminal-6 term Planifie /home/toi/sauvegarde.sh tous les jours à 2 h 30 du matin, puis affiche ta table de tâches.
++ echo "echo Sauvegarde" > sauvegarde.sh
++ chmod +x sauvegarde.sh
+$ echo "30 2 * * * /home/toi/sauvegarde.sh" | crontab -
+$ crontab -l
+? L'ordre des cases : minute, heure, jour du mois, mois, jour de la semaine. Envoie la ligne avec echo "…" | crontab -
+@@ terminal-8 term Installe htop proprement : mets d'abord à jour la liste des paquets.
+$ sudo apt update
+$ sudo apt install htop
+? apt update rafraîchit la liste, apt install installe. Les deux changent le système, donc demandent sudo.
+@@ systeme-1 term Le dossier /var/www/site appartient à root. Donne-le, avec son contenu, à toi et au groupe toi, puis enlève tout accès aux autres.
++ sudo mkdir /var/www/site
++ sudo touch /var/www/site/index.html
+$ sudo chown -R toi:toi /var/www/site
+$ chmod -R o-rwx /var/www/site
+? chown -R personne:groupe change le propriétaire de tout le dossier. chmod -R o-rwx retire les droits des autres.
+@@ systeme-2 term Le site ne répond plus. Regarde l'état du service nginx, démarre-le, et fais en sorte qu'il revienne après un redémarrage.
++ #service nginx 0
+$ systemctl status nginx
+$ sudo systemctl start nginx
+$ sudo systemctl enable nginx
+? start démarre maintenant, enable le fera à chaque démarrage de la machine. Il faut les deux.
+@@ systeme-3 term Le service api est tombé. Affiche les 3 dernières lignes de son journal, puis redémarre-le.
++ #service api 0 "08:00 Démarrage\n08:02 Connexion à la base\n08:41 ERREUR Mémoire insuffisante\n08:41 Arrêt du service"
+$ journalctl -u api -n 3
+$ sudo systemctl restart api
+? journalctl -u service lit le journal d'un seul service, -n limite le nombre de lignes. On lit avant de redémarrer.
+@@ systeme-4 term Ouvre seulement ce qu'il faut à un serveur web : SSH, HTTP et HTTPS (22, 80, 443), puis active le pare-feu.
+$ sudo ufw allow 22
+$ sudo ufw allow 80
+$ sudo ufw allow 443
+$ sudo ufw enable
+? On autorise SSH avant d'activer le pare-feu, sinon on se ferme la porte à soi-même.
+@@ systeme-5 ordre Publie un site sur un serveur avec Nginx. Remets les étapes dans l'ordre.
+Installer Nginx
+Copier les fichiers du site dans /var/www
+Écrire la configuration du site
+Activer cette configuration
+Vérifier la syntaxe avec nginx -t
+Recharger Nginx
+Ouvrir le site depuis un autre appareil
+? nginx -t avant de recharger : une faute dans la configuration peut arrêter tous les sites du serveur.
+@@ systeme-6 tri HTTPS est en panne sur un site. Quelle cause pour quel message ?
+= Certificat expiré : Le navigateur dit que la date est dépassée ; Le renouvellement automatique a échoué
+= Mauvais nom : Le certificat est pour www, la page est sans www
+= Contenu mélangé : La page est en HTTPS, mais une image est appelée en HTTP
+= Port fermé : La connexion n'aboutit pas, et 443 n'est pas ouvert
+? On lit le message exact : date, nom, contenu ou connexion. Chaque cause a sa réparation.
+@@ systeme-7 term Archive le dossier site dans sauvegarde.tar.gz, puis affiche le contenu de l'archive pour vérifier.
++ mkdir site
++ echo "<h1>Bonjour</h1>" > site/index.html
++ echo "body{}" > site/style.css
+$ tar -czf sauvegarde.tar.gz site
+$ tar -tzf sauvegarde.tar.gz
+? tar -czf archive dossier crée l'archive. tar -tzf archive la liste sans l'ouvrir. Une sauvegarde se vérifie toujours.
+@@ systeme-8 ordre Mets à jour un serveur utilisé toute la journée. Remets les étapes dans l'ordre.
+Prévenir les utilisateurs et choisir une heure calme
+Faire une sauvegarde et vérifier qu'elle s'ouvre
+Essayer la mise à jour sur une machine de test
+Mettre à jour le serveur
+Redémarrer si c'est demandé
+Vérifier les services un par un
+Noter ce qui a changé
+? La sauvegarde vérifiée est ta marche arrière. Sans elle, on ne touche à rien.
+@@ textes-1 tri Quel texte de bouton est le bon ?
+= Dit ce qui va se passer : Supprimer la facture ; Enregistrer et quitter ; Envoyer la demande
+= Laisse un doute : OK ; Oui ; Valider ; Continuer vers la suite
+? Un verbe et ce qu'il touche. On doit comprendre le bouton sans lire le reste.
+@@ textes-2 erreurs Ces messages d'erreur sont affichés aux clients. Lesquels réécrire ?
+Cette adresse n'a pas d'arobase. Exemple : nom@exemple.fr
+! Erreur 0x80041 | Aucune idée de quoi faire. Dis ce qui s'est passé et comment avancer.
+Ta carte a expiré. Essaie une autre carte.
+! Vous avez mal rempli le formulaire | Un reproche, sans dire quel champ. Montre le champ et la correction.
+! Oups ! Nos petits lutins sont en pause | Drôle une fois, agaçant quand on veut payer.
+Le fichier dépasse 5 Mo. Réduis-le ou envoie-le en deux fois.
+? Ce qui s'est passé, pourquoi, et quoi faire. Sans reproche ni code.
+@@ textes-3 tri Un écran est vide. Quel texte aide la personne ?
+= Aide : Aucune facture pour l'instant. Crée la première en deux minutes ; Aucun résultat pour « vlo ». Vérifie l'orthographe ou essaie « vélo »
+= N'aide pas : Vide ; 0 résultat ; Il n'y a rien ici ; Tableau sans données
+? Un écran vide explique pourquoi il est vide et propose le geste suivant.
+@@ textes-4 tri Dans un formulaire, où va chaque texte ?
+= Libellé du champ : Date de naissance ; Adresse e-mail
+= Aide sous le champ : Le numéro est en haut à droite de ta facture ; 12 caractères minimum
+= Message d'erreur : Ce numéro comporte 10 chiffres, tu en as écrit 9
+= À ne pas écrire : Veuillez saisir votre nom dans ce champ
+? Le libellé reste toujours visible. Un texte gris à l'intérieur du champ disparaît dès qu'on écrit.
+@@ textes-5 tri Le ton dépend du moment. Quel texte convient à un paiement refusé, et lequel à une réussite ?
+= Paiement refusé : Ton paiement n'est pas passé. Rien n'a été débité ; Réessaie ou choisis une autre carte
+= Réussite : C'est commandé ! On te prévient dès l'envoi ; Bravo, ton compte est prêt
+= Jamais : Aïe aïe aïe, pas de sous ? ; Opération non aboutie, motif 51
+? La même voix, mais un ton qui suit l'émotion : calme quand ça va mal, chaleureux quand ça va bien.
+@@ textes-6 ordre Écris une aide pour « changer mon adresse ». Remets-la dans l'ordre.
+Titre : Changer ton adresse de livraison
+Ouvre Mon compte, puis Adresses
+Touche Modifier à côté de l'adresse
+Enregistre
+Tu dois voir « Adresse mise à jour »
+Si ta commande est déjà partie, appelle le transporteur
+? Un titre avec les mots de la personne, les gestes, le résultat visible, puis le cas particulier.
+@@ textes-7 tri Quelle formulation parle à tout le monde ?
+= Claire et inclusive : Les personnes inscrites ; L'équipe d'accueil ; Tu as reçu un message
+= À revoir : Les hommes de ménage ; Salut les gars ; Afin d'obtempérer, veuillez
+? Des mots qui n'excluent personne, des phrases courtes, et aucun mot qu'il faudrait chercher.
+@@ textes-8 ordre Vérifie qu'un texte d'écran est compris. Remets le test dans l'ordre.
+Choisir une tâche précise
+Montrer l'écran sans rien expliquer
+Demander « que se passe-t-il si tu appuies ici ? »
+Noter les mots que la personne emploie
+Réécrire avec ses mots
+Tester à nouveau avec quelqu'un d'autre
+? Si la personne décrit autre chose que ce qui arrive, c'est le texte qui est à refaire.
+@@ wordpress-2 tri Tu choisis un thème WordPress pour un artisan. Que regarder ?
+= Bon signe : Mis à jour le mois dernier ; Lisible sur téléphone ; Fonctionne avec l'éditeur de blocs
+= Mauvais signe : Téléchargé sur un site qui offre des thèmes payants « gratuits » ; Aucune mise à jour depuis trois ans ; Impose quinze extensions
+? Un thème piraté contient souvent un code caché. On prend le répertoire officiel ou le site de l'éditeur.
+@@ wordpress-3 tri Page ou article ?
+= Page : Mentions légales ; Nos services ; Contact
+= Article : Nouvelle collection de printemps ; Retour sur le salon de mars ; Conseil du mois
+? Une page reste valable et va dans le menu. Un article a une date, une catégorie, et se range avec les autres.
+@@ wordpress-4 erreurs Relis la liste d'extensions d'un site vitrine. Lesquelles posent problème ?
+Une extension de sauvegarde, testée le mois dernier
+! Trois extensions de référencement en même temps | Elles se marchent dessus. Une seule suffit.
+Une extension de formulaire de contact
+! Une extension abandonnée depuis quatre ans | Ses failles ne seront jamais corrigées. Trouve une remplaçante.
+! Douze extensions désactivées mais gardées | Désactivées, elles restent attaquables. Supprime-les.
+? Peu d'extensions, à jour, et aucune en double.
+@@ wordpress-5 tri Un site WordPress se fait attaquer. Quelle protection contre quoi ?
+= Mot de passe deviné : Double authentification ; Limiter les essais de connexion ; Ne pas utiliser le nom « admin »
+= Faille connue : Mettre à jour WordPress et les extensions ; Supprimer ce qui ne sert plus
+= Limiter les dégâts : Sauvegarde gardée hors du serveur ; Donner le rôle Éditeur plutôt qu'Administrateur
+? La plupart des attaques sont automatiques : elles cherchent une vieille extension ou un mot de passe faible.
+@@ wordpress-7 ordre Mets à jour un site sans risque. Remets les étapes dans l'ordre.
+Sauvegarder les fichiers et la base de données
+Télécharger la sauvegarde ailleurs que sur le serveur
+Essayer la mise à jour sur une copie du site
+Mettre à jour le vrai site
+Vérifier l'accueil, le formulaire et le paiement
+Restaurer la sauvegarde si quelque chose casse
+? Il faut les fichiers et la base : l'un sans l'autre ne redonne pas le site.
+@@ wordpress-8 scene Tu remets le site à la cliente et tu la formes.
+Cliente : Je ne suis pas douée, j'ai peur de tout casser.
++ Votre compte ne permet pas de toucher aux réglages, et chaque page garde ses anciennes versions. On essaie ? | Elle sait que l'erreur est rattrapable, et elle ose.
+- Mais non, c'est très simple ! | Si elle n'y arrive pas, elle se sentira nulle.
+- Alors je le ferai pour vous. | Elle t'appellera pour chaque virgule.
+Cliente : D'accord. Comment je change mes horaires ?
++ Prenez la souris, je vous guide. Ouvrez Pages, puis Horaires. | Elle fait le geste elle-même et s'en souviendra.
+- Regardez, je vous montre. | Tu vas vite, elle hoche la tête, et demain elle a oublié.
+- C'est dans la documentation. | Elle ne l'ouvrira pas.
+? La cliente fait, tu guides. Et tu laisses une page avec ses trois gestes fréquents.
+@@ cejm-2 tri Une boulangerie analyse son marché. Range chaque élément.
+= Offre : Trois boulangeries dans la rue ; Un supermarché qui vend du pain
+= Demande : Les habitants du quartier ; Les salariés des bureaux le midi
+= Environnement : Le prix du blé qui monte ; Une nouvelle règle sur les emballages
+? L'offre, ce sont ceux qui vendent. La demande, ceux qui achètent. L'environnement pèse sur les deux.
+@@ cejm-3 tri Ces contrats sont-ils valables ?
+= Valable : Un accord écrit entre deux adultes sur un site à 2 000 € ; Un devis signé avec la mention du prix
+= Peut être annulé : Un vendeur a caché un défaut grave ; La signature a été obtenue sous la menace ; Une personne de 14 ans achète une voiture ; L'objet du contrat est illégal
+? Trois conditions : un accord libre et éclairé, des personnes capables, un contenu licite et certain.
+@@ cejm-4 tri Quel contrat de travail pour quelle situation ?
+= CDI : Un poste permanent de technicien support
+= CDD : Remplacer une personne en congé parental ; Renforcer l'équipe pendant les fêtes
+= Apprentissage : Préparer un diplôme en alternant école et entreprise
+= Intérim : Une agence envoie une personne pour trois semaines ; Un besoin immédiat d'une journée
+? Le CDI est la règle. Le CDD demande un motif prévu par la loi. En intérim, l'employeur est l'agence.
+@@ cejm-5 tri Un client fait valoir ses droits. Lequel demande-t-il ?
+= Accès : Je veux savoir ce que vous avez sur moi
+= Rectification : Mon adresse est fausse, corrigez-la
+= Effacement : Supprimez mon compte et mes données
+= Opposition : Arrêtez de m'envoyer de la publicité
+= Portabilité : Donnez-moi mes données pour les emporter chez un autre
+? L'entreprise a en principe un mois pour répondre. Elle peut garder ce que la loi l'oblige à garder, comme les factures.
+@@ cejm-6 tri Comment se protège chaque création ?
+= Droit d'auteur, sans démarche : Le code source d'un logiciel ; Une photo ; Un article de blog
+= Marque, à déposer : Le nom d'un produit ; Un logo
+= Brevet, à déposer : Une invention technique nouvelle
+= Non protégé : Une simple idée
+? Une idée ne se protège pas, sa réalisation oui. Et le code écrit par un salarié dans son travail appartient en général à l'employeur.
+@@ cejm-7 tri Quelle organisation reconnais-tu ?
+= Hiérarchique : Chaque personne a un seul chef ; Les décisions descendent niveau par niveau
+= Par fonctions : Un service comptable, un service commercial, un service technique
+= Par projet : Une équipe réunie six mois, puis dissoute
+= Matricielle : Une développeuse dépend du service technique et d'un chef de projet ; Deux responsables pour une même personne
+? Chaque forme a son prix : lenteur, cloisonnement, instabilité, ou double commandement.
+@@ cejm-8 erreurs Relis cette réponse à une question de droit. Qu'est-ce qui fait perdre des points ?
+Question : l'entreprise peut-elle lire les mails du salarié ?
+Les faits : un employeur ouvre un message marqué « personnel »
+! Je trouve ça scandaleux | On demande un raisonnement, pas une émotion.
+La règle : un message identifié comme personnel est protégé par la vie privée
+! La loi dit que c'est interdit | Quelle loi, quel principe ? Nomme la règle vue dans le dossier ou en cours.
+! Conclusion : ça dépend | Dis de quoi ça dépend, puis tranche pour ce cas précis.
+Application : ici, l'objet du mail disait « personnel »
+? Faits, règle nommée, application, conclusion qui répond.
+@@ ecrire-1 tri Quel objet de mail fait ouvrir le message ?
+= Clair : Accord attendu avant jeudi : devis imprimante ; Réunion du 12 déplacée à 15 h ; Trois questions sur le planning de mars
+= À réécrire : Important ; Question ; Suite à notre conversation ; Re : Re : Re : bonjour
+? L'objet dit le sujet et ce que tu attends. La personne doit pouvoir décider sans ouvrir.
+@@ ecrire-2 ordre Demande un accès à un dossier partagé. Remets ce mail dans l'ordre.
+Objet : Accès au dossier Planning avant vendredi
+Bonjour Karim,
+Peux-tu m'ouvrir l'accès au dossier Planning ?
+J'en ai besoin pour préparer la réunion de lundi.
+La lecture seule me suffit.
+Merci, et bonne journée.
+? La demande arrive tout de suite, puis la raison, puis ce qui facilite le oui.
+@@ ecrire-3 scene Un collègue te demande un service que tu ne peux pas rendre.
+Collègue : Tu peux me faire une présentation pour demain matin ?
++ Pas pour demain, je termine la recette ce soir. Je peux relire la tienne à 9 h, ou t'aider jeudi. | Un non clair et une porte ouverte.
+- Euh, je vais essayer… | Il compte sur toi. Demain, il n'aura rien.
+- Non. | Honnête, mais la relation en prend un coup.
+Collègue : Allez, c'est juste dix diapositives.
++ Je comprends l'urgence. Je ne pourrai pas bien le faire. Je t'envoie le modèle tout de suite, tu gagneras une heure. | Tu tiens ta position et tu aides quand même.
+- Bon, d'accord. | Ta recette prend du retard, et la sienne sera bâclée.
+- Tu t'y prends toujours trop tard. | Peut-être vrai, mais ce n'est pas le moment.
+? Un non court, une raison, une autre solution. Et on ne change pas d'avis à la deuxième demande.
+@@ ecrire-4 erreurs Tu relances pour un document attendu. Quelles phrases retirer ?
+Bonjour Léa,
+! Je me permets de revenir vers toi encore une fois | « Encore » sonne comme un reproche, et la phrase ne dit rien.
+Il me manque le compte rendu du 4 mars pour finir le dossier.
+! Je suppose que tu l'as oublié | On ne prête pas une intention. Peut-être qu'elle attend elle aussi.
+Le dossier part vendredi à midi.
+! Merci de faire le nécessaire dans les plus brefs délais | Flou et froid. Donne la date et l'heure.
+Peux-tu me l'envoyer d'ici jeudi soir ? Une version courte suffit.
+? Ce qui manque, pourquoi, pour quand. Et une solution plus simple si possible.
+@@ ecrire-5 ordre Tu as envoyé un mauvais fichier à un client. Remets ton message dans l'ordre.
+Je vous ai envoyé un mauvais fichier hier à 17 h
+Il contient les tarifs de l'an dernier
+Ne l'utilisez pas : voici la bonne version
+Je vérifie désormais la date avant chaque envoi
+Toutes mes excuses pour cette erreur
+Je reste joignable aujourd'hui si vous avez une question
+? Le fait, l'effet, la réparation, ce qui change, puis les excuses. Une fois suffit.
+@@ ecrire-6 tri Après une réunion d'une heure, que garde le compte rendu ?
+= À garder : Décision : on reporte le lancement au 20 ; Action : Inès appelle l'hébergeur avant mardi ; Point ouvert : le budget publicité
+= À enlever : Paul est arrivé en retard ; Chacun a donné son avis pendant vingt minutes ; L'ambiance était bonne
+? Décisions, actions, points ouverts. Une personne absente doit savoir quoi faire en une minute.
+@@ ecrire-7 ordre Rédige une note de synthèse pour ta direction. Remets les parties dans l'ordre.
+Objet et question posée
+La réponse en deux phrases
+Les faits essentiels
+Les solutions possibles, avec avantages et limites
+La recommandation
+Les annexes
+? La direction lit le début. La réponse se trouve donc en haut, pas en conclusion.
+@@ ecrire-8 tri Avant d'envoyer un mail important, que vérifies-tu ?
+= Peut coûter cher : Le bon destinataire ; La pièce jointe ; Les montants et les dates ; Qui est en copie
+= Compte aussi : L'orthographe du nom ; Le ton de la première phrase
+= Sans importance : La police de caractères de la signature
+? On commence par ce qui ne se rattrape pas. Un truc simple : mettre le destinataire en dernier.
+@@ opendata-1 tri Où chercher chaque donnée ?
+= Insee : La population d'une commune ; Le taux de chômage
+= data.gouv.fr : La liste des bornes de recharge ; Les jeux de données des ministères
+= Site de la collectivité : Les horaires des piscines de la ville ; Les arbres plantés par la métropole
+= Météo-France : Les relevés de température
+? On part de qui produit la donnée. data.gouv.fr rassemble beaucoup de sources, mais pas toutes.
+@@ opendata-3 tri Licence ouverte Etalab ou ODbL : que peux-tu faire ?
+= Permis par les deux : Utiliser les données dans une appli payante ; Les croiser avec les tiennes ; Les afficher dans un rapport
+= Obligatoire avec les deux : Citer la source
+= Obligatoire avec ODbL : Partager sous la même licence une base que tu as améliorée et publiée
+= Interdit : Faire croire que l'organisme approuve ton travail
+? Citer la source, toujours. Et avec ODbL, une base dérivée que tu publies reste ouverte.
+@@ opendata-5 tri Un fichier s'affiche mal. Quelle est la cause ?
+= Mauvais encodage : « Ã©cole » au lieu de « école » ; Un losange noir à la place du é
+= Mauvais séparateur : Tout est dans la première colonne ; Les colonnes sont coupées au milieu des nombres
+= Mauvais type : Le code postal 01000 est devenu 1000 ; 3-12 est devenu 3 décembre
+? On passe par l'import de données, où l'on choisit UTF-8, le point-virgule et le type texte pour les codes.
+@@ opendata-7 erreurs Relis ces citations de sources. Lesquelles ne suffisent pas ?
+Source : Insee, recensement de la population, données 2022, consultées le 5 mars 2027
+! Source : Internet | Impossible à retrouver. Donne l'organisme et le nom du jeu de données.
+Source : Ville de Nantes, « Arbres en patrimoine », licence ODbL
+! Source : data.gouv.fr | C'est le lieu de publication. Ajoute le producteur et le titre.
+! Données officielles | Officielles de qui, et de quand ? Il manque tout.
+? Producteur, titre, date des données, licence et date de consultation.
+@@ opendata-8 ordre Raconte une découverte faite dans des données publiques. Remets ton récit dans l'ordre.
+La question que tu te posais
+D'où viennent les données et de quand
+Le constat principal, en une phrase
+Le graphique qui le montre
+Ce que les données ne disent pas
+Ce qu'on pourrait vérifier ensuite
+? Annoncer les limites rend ton constat plus crédible, pas moins.

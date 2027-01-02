@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Mes agents</title><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e0e10">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="style.css?v=77ec74261b">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="../icones/agents-180.png"><meta name="apple-mobile-web-app-title" content="Mes agents"><link rel="icon" type="image/png" href="../icones/agents-192.png"><script src="../installer.js?v=c8607cbb8a" data-agent="agents" data-nom="Mes agents" data-service="https://mes-agents-rappels.vercel.app/api/"></script>
+</head><body>
+<header><h1>Mes agents</h1><p id="date"></p></header>
+<main>
+<section id="tuiles" aria-label="Ouvrir un agent"></section>
+<section class="bloc" id="pas" hidden><h2>Mes petits pas du jour</h2><ul id="pas-liste"></ul></section>
+<section class="bloc" id="poser" hidden><h2>Sur ton écran d'accueil</h2><div id="poser-corps"></div></section>
+<section class="bloc" id="rappels"><h2>Mes rappels</h2><div id="rappels-corps"></div><p id="avis" role="status" aria-live="polite"></p></section>
+</main>
+<script src="../atlas/espace.js?v=47b3489271"></script><script src="liste.js?v=c4124e72f2"></script><script src="app.js?v=c2c40f8b83"></script>
+</body></html>
